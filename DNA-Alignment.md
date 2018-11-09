@@ -4,6 +4,8 @@
 
 [Docker DNA Alignment](https://github.com/genome/docker-dna-alignment)
 
+
+
 ## Setup
 ### Source Code and Test Data
 ```
@@ -168,3 +170,6 @@ Add mate cigar and mate quality tags
 ```
 /opt/samtools/bin/samtools index H_NJ-HCC1395-HCC1395_BL.cram
 ```
+
+For additional details and a WGS tutorial:
+[Precision Medicine Workshop: Alignment](https://pmbio.org/module-03-align/0003/02/01/Alignment/)
