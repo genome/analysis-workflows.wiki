@@ -1,5 +1,6 @@
 # DNA Alignment
 [Analysis Workflows](https://github.com/genome/analysis-workflows)
+[Docker DNA Alignment](https://github.com/genome/docker-dna-alignment)
 ## Setup
 ### Source Code and Test Data
 ```
