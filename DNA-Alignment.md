@@ -122,53 +122,79 @@ Add mate cigar and mate quality tags
 ```
 
 ### alignment_helper.sh
-**OPTIONAL:** Using "helper" script
+Align the normal sample again with the helper script. NOTE: This is the same process as previous steps but using unaligned BAM files directly as the input. See recommendation #10 from this article: https://jmd.amjpathol.org/article/S1525-1578(17)30373-2/fulltext
 ```
 /bin/bash /usr/bin/alignment_helper.sh 2895499399.bam "@RG\tID:2895499399\tPU:H7HY2CCXX.4.TGACCACG\tSM:H_NJ-HCC1395-HCC1395_BL\tLB:H_NJ-HCC1395-HCC1395_BL-lg21-lib1\tPL:Illumina\tCN:WUGSC" chr17_test.fa > 2895499399_alignment_helper.bam
 
 /bin/bash /usr/bin/alignment_helper.sh 2895499331.bam "@RG\tID:2895499331\tPU:H7HY2CCXX.3.TGACCACG\tSM:H_NJ-HCC1395-HCC1395_BL\tLB:H_NJ-HCC1395-HCC1395_BL-lg21-lib1\tPL:Illumina\tCN:WUGSC " chr17_test.fa > 2895499331_alignment_helper.bam
 ```
 
+Align a different sample, ex. tumor, using the helper script.
+```
+/bin/bash /usr/bin/alignment_helper.sh 2895499237.bam "@RG\tID:2895499237\tPU:H7HY2CCXX.4.ATCACGGT\tSM:H_NJ-HCC1395-HCC1395\tLB:H_NJ-HCC1395-HCC1395-lg24-lib1\tPL:Illumina\tCN:WUGSC" chr17_test.fa > 2895499237_alignment_helper.bam
+
+/bin/bash /usr/bin/alignment_helper.sh 2895499223.bam "@RG\tID:2895499223\tPU:H7HY2CCXX.3.ATCACGGT\tSM:H_NJ-HCC1395-HCC1395\tLB:H_NJ-HCC1395-HCC1395-lg24-lib1\tPL:Illumina\tCN:WUGSC" chr17_test.fa > 2895499223_alignment_helper.bam
+```
+
+
+
 ## Merge
 ### Merge Read Group BAMs
 ```
-/opt/samtools/bin/samtools merge H_NJ-HCC1395-HCC1395_BL_merged.bam 2895499399_mateTag.bam 2895499331_mateTag.bam
+/opt/samtools/bin/samtools merge H_NJ-HCC1395-HCC1395_BL_merged.bam 2895499399_alignment_helper.bam 2895499331_alignment_helper.bam
+
+/opt/samtools/bin/samtools merge H_NJ-HCC1395-HCC1395_merged.bam 2895499237_alignment_helper.bam 2895499223_alignment_helper.bam
 ```
 ## Duplicate Marking
 ### Query Name Sort
 ```
 /usr/bin/sambamba sort -t 2 -n -o H_NJ-HCC1395-HCC1395_BL_nameSorted.bam H_NJ-HCC1395-HCC1395_BL_merged.bam
+
+/usr/bin/sambamba sort -t 2 -n -o H_NJ-HCC1395-HCC1395_nameSorted.bam H_NJ-HCC1395-HCC1395_merged.bam
 ```
 
 ### Mark Duplicates
 ```
-/usr/bin/java -jar /opt/picard/picard.jar MarkDuplicates I=H_NJ-HCC1395-HCC1395_BL_nameSorted.bam O=H_NJ-HCC1395-HCC1395_BL_markDups.bam ASSUME_SORT_ORDER=queryname METRICS_FILE=mark_dups_metrics.txt QUIET=true COMPRESSION_LEVEL=0 VALIDATION_STRINGENCY=LENIENT
+/usr/bin/java -jar /opt/picard/picard.jar MarkDuplicates I=H_NJ-HCC1395-HCC1395_BL_nameSorted.bam O=H_NJ-HCC1395-HCC1395_BL_markDups.bam ASSUME_SORT_ORDER=queryname METRICS_FILE=H_NJ-HCC1395-HCC1395_BL_mark_dups_metrics.txt QUIET=true COMPRESSION_LEVEL=0 VALIDATION_STRINGENCY=LENIENT
+
+/usr/bin/java -jar /opt/picard/picard.jar MarkDuplicates I=H_NJ-HCC1395-HCC1395_nameSorted.bam O=H_NJ-HCC1395-HCC1395_markDups.bam ASSUME_SORT_ORDER=queryname METRICS_FILE=H_NJ-HCC1395-HCC1395_mark_dups_metrics.txt QUIET=true COMPRESSION_LEVEL=0 VALIDATION_STRINGENCY=LENIENT
 ```
 
 ### Coordinate Sort
 ```
 /usr/bin/sambamba sort -t 2 -o H_NJ-HCC1395-HCC1395_BL_coordSorted.bam H_NJ-HCC1395-HCC1395_BL_markDups.bam
+
+/usr/bin/sambamba sort -t 2 -o H_NJ-HCC1395-HCC1395_coordSorted.bam H_NJ-HCC1395-HCC1395_markDups.bam
 ```
 ## Base Quality Recalibration
 ### Calculate BQSR
 ```
 /usr/bin/java -jar /opt/GenomeAnalysisTK.jar -T BaseRecalibrator -o H_NJ-HCC1395-HCC1395_BL_bqsr.table --preserve_qscores_less_than 6 --disable_auto_index_creation_and_locking_when_reading_rods --disable_bam_indexing -dfrac .1 -nct 2 -R chr17_test.fa -I H_NJ-HCC1395-HCC1395_BL_coordSorted.bam -L chr17 -knownSites chr17_test_dbsnp.vcf.gz -knownSites chr17_test_known_indels.vcf.gz -knownSites chr17_test_mills.vcf.gz
+
+/usr/bin/java -jar /opt/GenomeAnalysisTK.jar -T BaseRecalibrator -o H_NJ-HCC1395-HCC1395_bqsr.table --preserve_qscores_less_than 6 --disable_auto_index_creation_and_locking_when_reading_rods --disable_bam_indexing -dfrac .1 -nct 2 -R chr17_test.fa -I H_NJ-HCC1395-HCC1395_coordSorted.bam -L chr17 -knownSites chr17_test_dbsnp.vcf.gz -knownSites chr17_test_known_indels.vcf.gz -knownSites chr17_test_mills.vcf.gz
 ```
 
 ### Apply BQSR
 ```
 /usr/bin/java -jar /opt/GenomeAnalysisTK.jar -T PrintReads -o H_NJ-HCC1395-HCC1395_BL_bqsr.bam -preserveQ 6 -SQQ 10 -SQQ 20 -SQQ 30 -nct 2 --disable_indel_quals -R chr17_test.fa -I H_NJ-HCC1395-HCC1395_BL_coordSorted.bam -BQSR H_NJ-HCC1395-HCC1395_BL_bqsr.table
+
+/usr/bin/java -jar /opt/GenomeAnalysisTK.jar -T PrintReads -o H_NJ-HCC1395-HCC1395_bqsr.bam -preserveQ 6 -SQQ 10 -SQQ 20 -SQQ 30 -nct 2 --disable_indel_quals -R chr17_test.fa -I H_NJ-HCC1395-HCC1395_coordSorted.bam -BQSR H_NJ-HCC1395-HCC1395_bqsr.table
 ```
 
 ## CRAM 
 ### Convert to CRAM
 ```
 /opt/samtools/bin/samtools view -C -T chr17_test.fa -o H_NJ-HCC1395-HCC1395_BL.cram H_NJ-HCC1395-HCC1395_BL_bqsr.bam
+
+/opt/samtools/bin/samtools view -C -T chr17_test.fa -o H_NJ-HCC1395-HCC1395.cram H_NJ-HCC1395-HCC1395_bqsr.bam
+
 ```
 
 ### Index CRAM
 ```
 /opt/samtools/bin/samtools index H_NJ-HCC1395-HCC1395_BL.cram
+
+/opt/samtools/bin/samtools index H_NJ-HCC1395-HCC1395.cram
 ```
 
 For additional details and a WGS tutorial:
