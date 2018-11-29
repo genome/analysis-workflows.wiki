@@ -91,3 +91,5 @@ grep -v '^#' H_NJ-HCC1395-HCC1395_annotated.coding_variant_filtered.vcf | wc -l
 /usr/local/bin/tabix H_NJ-HCC1395-HCC1395_BL_annotated.coding_variant_filtered.vcf.gz
 /usr/local/bin/tabix H_NJ-HCC1395-HCC1395_annotated.coding_variant_filtered.vcf.gz
 ```
+
+TODO: limit to target intervals (exons) and then filter by gnomAD AF.
