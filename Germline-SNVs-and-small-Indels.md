@@ -19,4 +19,11 @@ cd analysis-workflows/example_data/exome_workflow
 ```
 
 ### View GVCF Output
-```zgrep -v '^##' H_NJ-HCC1395-HCC1395_BL.g.vcf.gz | head```
+```
+zgrep -v '^##' H_NJ-HCC1395-HCC1395_BL.g.vcf.gz | head
+```
+
+Potential variant sites
+```
+zgrep -v '^##' H_NJ-HCC1395-HCC1395_BL.g.vcf.gz | grep ',<' | head
+```
