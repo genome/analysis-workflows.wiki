@@ -64,3 +64,11 @@ cd /analysis-workflows/example_data/exome_workflow
 ```
 grep -v '^##' H_NJ-HCC1395-HCC1395_BL_annotated.vcf | head -n 3
 ```
+
+### Binary compression and index
+```
+/usr/local/bin/bgzip H_NJ-HCC1395-HCC1395_annotated.vcf
+/usr/local/bin/bgzip H_NJ-HCC1395-HCC1395_BL_annotated.vcf
+/usr/local/bin/tabix -p vcf H_NJ-HCC1395-HCC1395_BL_annotated.vcf.gz
+/usr/local/bin/tabix -p vcf H_NJ-HCC1395-HCC1395_annotated.vcf.gz
+```
