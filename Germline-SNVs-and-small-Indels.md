@@ -27,3 +27,23 @@ Potential variant sites
 ```
 zgrep -v '^##' H_NJ-HCC1395-HCC1395_BL.g.vcf.gz | grep ',<' | head
 ```
+
+## GenotypeGVCFs
+```
+/usr/bin/java -Xmx8g -jar /opt/GenomeAnalysisTK.jar -T GenotypeGVCFs -R chr17_test.fa --variant H_NJ-HCC1395-HCC1395_BL.g.vcf.gz -o H_NJ-HCC1395-HCC1395_BL_genotype.vcf.gz
+
+/usr/bin/java -Xmx8g -jar /opt/GenomeAnalysisTK.jar -T GenotypeGVCFs -R chr17_test.fa --variant H_NJ-HCC1395-HCC1395.g.vcf.gz -o H_NJ-HCC1395-HCC1395_genotype.vcf.gz
+```
+
+### View VCF output with genotypes
+```
+zgrep -v '^##' H_NJ-HCC1395-HCC1395_BL_genotype.vcf.gz | head
+```
+How many potential variations in each sample?
+```
+zgrep -v '^##' H_NJ-HCC1395-HCC1395_BL_genotype.vcf.gz | wc -l
+
+zgrep -v '^##' H_NJ-HCC1395-HCC1395_genotype.vcf.gz | wc -l
+```
+
+THAT'S A LOT!!! Next, annotation and filtering.
