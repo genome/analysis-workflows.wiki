@@ -147,3 +147,15 @@ mkdir H_NJ-HCC1395-HCC1395_all_coding
 /usr/bin/python /usr/bin/add_annotations_to_table_helper.py H_NJ-HCC1395-HCC1395_BL_variants.tsv H_NJ-HCC1395-HCC1395_BL_annotated.coding_variant_filtered.target_interval_filtered.vcf.gz Consequence,SYMBOL,Feature_type,Feature,HGVSc,HGVSp,cDNA_position,CDS_position,Protein_position,Amino_acids,Codons,HGNC_ID,Existing_variation,gnomADe_AF,CLIN_SIG,SOMATIC,PHENO $PWD/H_NJ-HCC1395-HCC1395_BL
 
 ```
+
+### View the final variants for the tumor and normal sample
+```
+cat H_NJ-HCC1395-HCC1395_BL/variants.annotated.tsv
+
+cat H_NJ-HCC1395-HCC1395/variants.annotated.tsv
+```
+Variant ENSP00000269305.4:p.Arg175His in TP53 is likely a pathogenic somatic variant since it's only seen in the tumor sample.
+
+Variant ENSP00000418960.2:p.Arg1772Ter in BRCA1 is likely a pathogenic germline variant that shows up in both the tumor and the normal.
+
+Notice anything about the allele frequencies (AF) between the tumor and normal? What would explain this?
