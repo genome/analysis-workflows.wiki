@@ -32,8 +32,8 @@ ftp://ftp.ensembl.org/pub/release-${ens_version}/fasta/mus_musculus/cdna/Mus_mus
     /gscuser/cmiller/usr/bin/gtfToGenePred -genePredExt -geneNameAsName2 -ignoreGroupsWithoutExons Mus_musculus.GRCm38.${ens_version}.gtf /dev/stdout | awk 'BEGIN { OFS="\t"} {print $12, $1, $2, $3, $4, $5, $6, $7, $8, $9, $10}' 
 
     #make the ribosomal file
-    cut -f 1-3 all_sequences.dict >Mus_musculus.GRCm38.${ens_version}.ribo_intervals
-    grep rRNA Mus_musculus.GRCm38.${ens_version}.gtf | awk 'BEGIN{OFS="\t"}{print $1, $4-1, $5}' >>Mus_musculus.GRCm38.${ens_version}.ribo_intervals
+    cat all_sequences.dict >Mus_musculus.GRCm38.${ens_version}.ribo_intervals
+    grep 'gene_biotype "rRNA"' Mus_musculus.GRCm38.${ens_version}.gtf | awk '$3 == "exon"' | cut -f1,4,5,7,9 | perl -lane '/transcript_id "([^"]+)"/ or die "no transcript_id on $.";print join "\t", (@F[0,1,2,3], $1)' | sort -k1V -k2n -k3n >>Mus_musculus.GRCm38.${ens_version}.ribo_intervals
 
     #make a hisat index
     #NOTE - if you're just updating the ensembl build and not the reference, you can skip this step and copy the other index over!
