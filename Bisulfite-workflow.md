@@ -2,8 +2,8 @@
 Alignment and QC of bisulfite-treated DNA, where unmethylated Cs are converted to Ts.  
 
 ## Location
-Described in [definitions/pipelines/bisulfite.cwl](https://github.com/genome/analysis-workflows/blob/master/definitions/pipelines/bisulfite.cwl) 
-Processing Profile: 3f4f19947e0e466ca1111c30045b144e   Bisulfite Alignment May 2019 biscuit
+- Described in [definitions/pipelines/bisulfite.cwl](https://github.com/genome/analysis-workflows/blob/master/definitions/pipelines/bisulfite.cwl) 
+- Processing Profile: 3f4f19947e0e466ca1111c30045b144e   Bisulfite Alignment May 2019 biscuit
 
 ## Inputs
 - reference_index:  a biscuit-indexed genome fasta file
