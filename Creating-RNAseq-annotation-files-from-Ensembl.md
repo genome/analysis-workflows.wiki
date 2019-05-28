@@ -21,8 +21,7 @@ This is a rough script showing the necessary files and the commands to create th
     gunzip Mus_musculus.GRCm38.${ens_version}.gtf.gz
     
     #get the cDNA from ensembl
-    wget 
-ftp://ftp.ensembl.org/pub/release-${ens_version}/fasta/mus_musculus/cdna/Mus_musculus.GRCm38.cdna.all.fa.gz
+    wget ftp://ftp.ensembl.org/pub/release-${ens_version}/fasta/mus_musculus/cdna/Mus_musculus.GRCm38.cdna.all.fa.gz
     
     #create the kallisto index
     mkdir logs
