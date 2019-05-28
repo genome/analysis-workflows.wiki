@@ -38,5 +38,3 @@ This is a rough script showing the necessary files and the commands to create th
     #NOTE - if you're just updating the ensembl build and not the reference, you can skip this step and copy the other index over!
     cd hisat2.1.0_index
     bsub -M 16000000 -R 'select[mem>16000] span[hosts=1] rusage[mem=16000]' -p 8 -oo logs/hisat.log -q research-hpc -a "docker(mgibio/rnaseq)" -J hisat "/opt/hisat*/hisat2-build -p 8 $genome_ref_build_dir/all_sequences.fa hisat2.1.0_index/mm38"
-
-    cd 
