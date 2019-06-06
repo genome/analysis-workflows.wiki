@@ -20,6 +20,8 @@ Insert Pipeline Overview
 | candidateSmallIndels.vcf.gz.tbi | | | |
 | candidateSV.vcf.gz | | | |
 | candidateSV.vcf.gz.tbi | | | |
+| chr##.g.vcf.gz | | | |
+| chr##.g.vcf.gz.tbi | | | |
 | final.AlignmentSummaryMetrics.txt | | | |
 | final.antitargetcoverage.cnn | | | |
 | final.bam.bigwig | | | |
