@@ -6,7 +6,42 @@ Insert Pipeline Overview
 ## Workflow Definitions
 ### Steps
 ## Workflow Execution
-### Required Inputs
+### Inputs
+| Name | Description | Example | Required |
+|------|-------------|---------|----------|
+| bams ||||
+| cnvkit_reference_cnn ||||
+| custom_gnomad_vcf ||||
+| dbsnp_vcf ||||
+| emit_reference_confidence || GVCF ||
+| gvcf_gq_bands || NULL ||
+| intervals || chr1 .. chr22, chrX, chrY ||
+| known_indels ||||
+| merge_estimate_sv_distance || true ||
+| merge_max_distance || 1000 ||
+| merge_min_sv_size || 1 ||
+| merge_same_strand || true ||
+| merge_same_type || true ||
+| merge_sv_pop_freq_db ||||
+| mills ||||
+| omni_vcf ||||
+| per_base_intervals ||||
+| per_target_intervals ||||
+| picard_metric_accumulation_level ||||
+| qc_intervals ||||
+| readgroups ||||
+| reference ||||
+| smoove_exclude_regions ||||
+| summary_intervals ||||
+| sv_filter_interval_lists ||||
+| sv_variants_to_table_fields || CHROM, POS, ID, REF, ALT, SVLEN, CHR2, END, POPFREQ_AF, POPFREQ_VarID, NSAMP ||
+| sv_variants_to_table_genotype_fields || GT ||
+| variant_reporting_intervals ||||
+| variant_to_table_fields || CHROM, POS, ID, REF, ALT ||
+| vep_assembly || GRCh38 ||
+| vep_cache_dir ||||
+| vep_plugins || ExACpLI, LoFtool, SpliceREgion, dbNSFP ||
+
 ### Outputs
 |  Filename | Pipeline Step | Software | Description |
 |-----------|---------------|----------|-------------|
