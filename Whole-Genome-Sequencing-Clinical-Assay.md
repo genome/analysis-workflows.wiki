@@ -2,7 +2,7 @@
 The Whole Genome Sequencing (WGS) Clinical Assay combines the [DNA Alignment](https://github.com/genome/analysis-workflows/wiki/DNA-Alignment), [WGS Quality Control](https://github.com/genome/analysis-workflows/wiki/WGS-Quality-Control) [Germline SNVs and small Indels](https://github.com/genome/analysis-workflows/wiki/Germline-SNVs-and-small-Indels), and [Single Sample SVs](https://github.com/genome/analysis-workflows/wiki/Single-Sample-SVs) workflows into one WGS pipeline. The clinical assay includes additional Quality Control (QC) metrics and easily readable reports of all filtered, annotated variants as well as ACMG genes.
 
 # Tutorials
-
+![WGS Germline Pipeline](https://raw.githubusercontent.com/wiki/genome/analysis-workflows/img/BGA-43_WGS_CLE_germline-pipeline_DRAFT-A.png)
 ## Workflow Definitions
 ### Steps
 ## Workflow Execution
