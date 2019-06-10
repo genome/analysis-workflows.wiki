@@ -9,38 +9,56 @@ Insert Pipeline Overview
 ### Inputs
 | Name | Description | Example | Required |
 |------|-------------|---------|----------|
-| bams ||||
-| cnvkit_reference_cnn ||||
+| annotate_coding_only ||||
+| bams |||✓|
+| bqsr_intervals ||||
+| cnvkit_diagram |Create an ideogram of copy ratios on chromosomes as a pdf|false||
+| cnvkit_drop_low_coverage |Helps avoid false positive deletions in low quality tumor samples|false||
+| cnvkit_male_reference |Use/assume a male reference|false||
+| cnvkit_method |Sequencing protocol used|wgs||
+| cnvkit_reference_cnn |A copy number reference file against which potential copy number variants will be evaluated||✓|
+|cnvkit_scatter_plot |Create a whole genome copy ratio profile as a pdf scatter plot|||
+|cnvkit_vcf_name |custom name to use for the cnvkit output vcf|||
+|custom_clinvar_vcf ||||
 | custom_gnomad_vcf ||||
-| dbsnp_vcf ||||
-| emit_reference_confidence || GVCF ||
-| gvcf_gq_bands || NULL ||
-| intervals || chr1 .. chr22, chrX, chrY ||
-| known_indels ||||
-| merge_estimate_sv_distance || true ||
-| merge_max_distance || 1000 ||
-| merge_min_sv_size || 1 ||
-| merge_same_strand || true ||
-| merge_same_type || true ||
-| merge_sv_pop_freq_db ||||
-| mills ||||
-| omni_vcf ||||
-| per_base_intervals ||||
-| per_target_intervals ||||
-| picard_metric_accumulation_level ||||
-| qc_intervals ||||
-| readgroups ||||
-| reference ||||
+| dbsnp_vcf |||✓|
+| emit_reference_confidence || GVCF |✓|
+| gvcf_gq_bands || NULL |✓|
+| intervals || chr1 .. chr22, chrX, chrY |✓|
+| known_indels |||✓|
+| manta_call_regions ||||
+| manta_non_wgs ||||
+| manta_output_contigs ||||
+| maximum_sv_pop_freq ||||
+| merge_estimate_sv_distance || true |✓|
+| merge_max_distance || 1000 |✓|
+| merge_min_sv_size || 1 |✓|
+| merge_min_svs |||✓|
+| merge_same_strand || true |✓|
+| merge_same_type || true |✓|
+| merge_sv_pop_freq_db |||✓|
+| mills |||✓|
+| minimum_base_quality ||||
+| minimum_mapping_quality ||||
+| omni_vcf |||✓|
+| per_base_intervals |||✓|
+| per_target_intervals |||✓|
+| picard_metric_accumulation_level |||✓|
+| qc_intervals |||✓|
+| readgroups |||✓|
+| reference |||✓|
 | smoove_exclude_regions ||||
-| summary_intervals ||||
-| sv_filter_interval_lists ||||
+| summary_intervals |||✓|
+| sv_filter_interval_lists |||✓|
 | sv_variants_to_table_fields || CHROM, POS, ID, REF, ALT, SVLEN, CHR2, END, POPFREQ_AF, POPFREQ_VarID, NSAMP ||
 | sv_variants_to_table_genotype_fields || GT ||
-| variant_reporting_intervals ||||
-| variant_to_table_fields || CHROM, POS, ID, REF, ALT ||
-| vep_assembly || GRCh38 ||
-| vep_cache_dir ||||
-| vep_plugins || ExACpLI, LoFtool, SpliceREgion, dbNSFP ||
+| synonyms_file ||||
+| variant_reporting_intervals |||✓|
+| vep_cache_dir |Location of a local ensembl cache to be used by vep||✓|
+| vep_ensembl_assembly |Which species assembly version vep should use| GRCh38 |✓|
+| vep_ensembl_species |Which species vep should use|homo_sapiens|✓|
+| vep_ensembl_version |Which ensembl release vep should use|95|✓|
+
 
 ### Outputs
 |  Filename | Pipeline Step | Software | Description |
@@ -103,3 +121,4 @@ Insert Pipeline Overview
 
 
 # Known Issues
+This workflow currently only runs on Cromwell version 35 or lower. MGI users should use `registry.gsc.wustl.edu/apipe-builder/genome_perl_environment:7`
