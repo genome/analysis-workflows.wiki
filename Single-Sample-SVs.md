@@ -1,0 +1,38 @@
+# Introduction
+# Tutorials
+## Command Line
+## CWL Workflow
+### Steps
+### Inputs
+| Name | Description | Example | Required |
+|------|-------------|---------|----------|
+|bam|Aligned sequencing results to be analyzed for SVs||✓|
+|cnvkit_diagram|Create an ideogram of copy ratios on chromosomes as a pdf|false||
+|cnvkit_drop_low_coverage|Helps avoid false positive deletions in low quality tumor samples|false||
+|cnvkit_male_reference|Use/assume a male reference|false||
+|cnvkit_method|Sequencing protocol used|wgs||
+|cnvkit_reference_cnn|A copy number reference file against which potential copy number variants will be evaluated	||✓|
+|cnvkit_scatter_plot|Create a whole genome copy ratio profile as a pdf scatter plot|false||
+|cnvkit_vcf_name|Custom name to use for the cnvkit output vcf|cnvkit_output||
+|manta_call_regions|bgzip-compressed, tabix-indexed BED file specifiying regions to which variant analysis will be restricted|||
+|manta_non_wgs|When true, activates settings appropriate for whole exome sequencing|false||
+|manta_output_contigs|if true, outputs assembled contig sequences in final VCF files, in the INFO field CONTIG|true||
+|maximum_sv_pop_freq|Population frequency above which variants will be filtered out|||
+|merge_estimate_sv_distance|When evaluating variants to be merged, estimate distance based on the size of the sv||✓|
+|merge_max_distance|Maximum distance of variants to consider for merging||✓|
+|merge_min_sv_size|Minimum size of SVs to merge||✓|
+|merge_min_svs|Minimum number of sv calls needed to be merged||✓|
+|merge_same_strand|Require merged SVs to be on the same strand||✓|
+|merge_same_type|Require merged SVs to be of the same type||✓|
+|merge_sv_pop_freq_db|bed file containing allele frequencies for a population||✓|
+|reference|Reference sequence||✓|
+|smoove_exclude_regions|Regions to be ignored when calling SVs through smoove (a wrapper for lumpy)|||
+|sv_filter_interval_lists|One or more interval lists defining regions to keep in the output vcf, labeled with the source of the intervals||✓|
+|variants_to_table_fields|one or more of any standard VCF column (CHROM, ID, QUAL) or any binding in the INFO field (e.g., AC=10) to add to the tsv report|||
+|variants_to_table_genotype_fields|one or more of any binding in the FORMAT field (e.g., GQ, PL) to add to the tsv report|||
+|vep_cache_dir|Location of a local ensembl cache to be used by vep||✓|
+|vep_ensembl_assembly|Which (species) assembly vep should use|GRCh38|✓|
+|vep_ensembl_species|Which species vep should use|homo_sapiens|✓|
+|vep_ensembl_version|Which ensembl release vep should use|95|✓|
+|vep_to_table_fields|VEP CSQ annotation fields to add to the tsv report|||
+### Outputs
