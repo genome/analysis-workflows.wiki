@@ -43,11 +43,11 @@
 |cn_scatter_plot|CNVkit|whole genome copy ratio profile|
 |cnvkit_vcf|CNVkit|final cnvkit output, converted to vcf format|
 |filtered_vcfs|||
-|manta_all_candidates|Manta||
-|manta_diploid_variants|Manta||
-|manta_small_candidates|Manta||
-|manta_somatic_variants|Manta||
-|manta_tumor_only_variants|Manta||
+|manta_all_candidates|Manta|Unscored SV and indel candidates|
+|manta_diploid_variants|Manta|SVs and indels scored and genotyped under a diploid model |
+|manta_small_candidates|Manta|simple insertion and deletion variants less than the minimum scored variant size (50 by default)|
+|manta_somatic_variants|Manta|SVs and indels scored under a somatic variant model|
+|manta_tumor_only_variants|Manta|Subset of the candidateSV.vcf.gz file after removing redundant candidates and small indels less than the minimum scored variant size (50 by default)|
 |merged_annotated_svs|||
 |smoove_output_variants|Smoove (Lumpy)||
 |sv_pop_filtered_vcf|||
