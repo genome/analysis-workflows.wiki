@@ -36,3 +36,22 @@
 |vep_ensembl_version|Which ensembl release vep should use|95|✓|
 |vep_to_table_fields|VEP CSQ annotation fields to add to the tsv report|||
 ### Outputs
+| Name | Source | Description |
+|------|-------------|---------|
+|annotated_tsvs|GATK VariantsToTable|tsv files containing specified SV fields and annotations|
+|cn_diagram|CNVkit|ideogram of copy ratios on chromosomes|
+|cn_scatter_plot|CNVkit|whole genome copy ratio profile|
+|cnvkit_vcf|CNVkit|final cnvkit output, converted to vcf format|
+|filtered_vcfs|||
+|manta_all_candidates|Manta||
+|manta_diploid_variants|Manta||
+|manta_small_candidates|Manta||
+|manta_somatic_variants|Manta||
+|manta_tumor_only_variants|Manta||
+|merged_annotated_svs|||
+|smoove_output_variants|Smoove (Lumpy)||
+|sv_pop_filtered_vcf|||
+|tumor_antitarget_coverage|CNVkit|Coverage in the antitarget regions from bam read depths|
+|tumor_bin_level_ratios|CNVkit|table of copy number ratios|
+|tumor_segmented_ratios|CNVkit|discrete copy number segments from the above table|
+|tumor_target_coverage|CNVkit|Coverage in the target regions from bam read depths|
