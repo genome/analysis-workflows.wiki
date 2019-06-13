@@ -1,8 +1,11 @@
 # Introduction
 # Tutorials
 ## Command Line
+INSERT STEP-BY-STEP WALKTHROUGH
 ## CWL Workflow
+INSERT LINK TO DOCKER IMAGES/REPOS AND CWL
 ### Steps
+INSERT PROCESS DIAGRAM
 ### Inputs
 | Name | Description | Example | Required |
 |------|-------------|---------|----------|
