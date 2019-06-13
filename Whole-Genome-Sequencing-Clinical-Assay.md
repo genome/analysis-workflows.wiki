@@ -1,15 +1,21 @@
-# Background
-The Whole Genome Sequencing (WGS) Clinical Assay combines the [DNA Alignment](https://github.com/genome/analysis-workflows/wiki/DNA-Alignment), [WGS Quality Control](https://github.com/genome/analysis-workflows/wiki/WGS-Quality-Control), [Germline SNVs and small Indels](https://github.com/genome/analysis-workflows/wiki/Germline-SNVs-and-small-Indels), and [Single Sample SVs](https://github.com/genome/analysis-workflows/wiki/Single-Sample-SVs) workflows into one WGS pipeline. The clinical assay includes additional Quality Control (QC) metrics and easily readable reports of all filtered, annotated variants as well as ACMG genes.
+# Introduction
+
+The Whole Genome Sequencing (WGS) Clinical Assay combines the [DNA Alignment](https://github.com/genome/analysis-workflows/wiki/DNA-Alignment), [WGS Quality Control](https://github.com/genome/analysis-workflows/wiki/WGS-Quality-Control), [Germline SNVs and small Indels](https://github.com/genome/analysis-workflows/wiki/Germline-SNVs-and-small-Indels), and [Single Sample SVs](https://github.com/genome/analysis-workflows/wiki/Single-Sample-SVs) workflows into one WGS pipeline. Please see each linked Wiki above for additional details regarding each subworkflow.
 
 # Tutorials
-![WGS Germline Pipeline](https://raw.githubusercontent.com/wiki/genome/analysis-workflows/img/BGA-43_WGS_CLE_germline-pipeline_DRAFT-A.png)
+## Command Line
+Please see each subworkflow listed above for a command line tutorial that exemplifies each step that is run as part of the entire workflow.
+
 ## Workflow Definitions
+The Common Workflow Language (CWL) definitions for the entire workflow are contained in the [Analysis Workflows](https://github.com/genome/analysis-workflows) GitHub repository. Specifically, the [germline_wgs.cwl](https://github.com/genome/analysis-workflows/blob/master/definitions/pipelines/germline_wgs.cwl) is the pipeline definition that will run the entire process including each subworkflow listed above.
+
 ### Steps
-## Workflow Execution
+![WGS Germline Pipeline](https://raw.githubusercontent.com/wiki/genome/analysis-workflows/img/BGA-43_WGS_CLE_germline-pipeline_DRAFT-A.png)
+
 ### Inputs
-| Name | Description | Example | Required |
-|------|-------------|---------|----------|
-| annotate_coding_only ||||
+| Name | Description | Example | Subworkflow |
+|------|-------------|---------|-------------|
+| annotate_coding_only ||| [Germline SNVs and small Indels](https://github.com/genome/analysis-workflows/wiki/Germline-SNVs-and-small-Indels) |
 | bams |||✓|
 | bqsr_intervals ||||
 | cnvkit_diagram |Create an ideogram of copy ratios on chromosomes as a pdf|false||
