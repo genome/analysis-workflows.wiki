@@ -13,57 +13,58 @@ The Common Workflow Language (CWL) definitions for the entire workflow are conta
 ![WGS Germline Pipeline](https://raw.githubusercontent.com/wiki/genome/analysis-workflows/img/BGA-43_WGS_CLE_germline-pipeline_DRAFT-A.png)
 
 ### Inputs
-| Name | Description | Example | Subworkflow |
-|------|-------------|---------|-------------|
-| annotate_coding_only ||| [Germline SNVs and small Indels](https://github.com/genome/analysis-workflows/wiki/Germline-SNVs-and-small-Indels) |
-| bams |||✓|
-| bqsr_intervals ||||
-| cnvkit_diagram |Create an ideogram of copy ratios on chromosomes as a pdf|false||
-| cnvkit_drop_low_coverage |Helps avoid false positive deletions in low quality tumor samples|false||
-| cnvkit_male_reference |Use/assume a male reference|false||
-| cnvkit_method |Sequencing protocol used|wgs||
-| cnvkit_reference_cnn |A copy number reference file against which potential copy number variants will be evaluated||✓|
-|cnvkit_scatter_plot |Create a whole genome copy ratio profile as a pdf scatter plot|||
-|cnvkit_vcf_name |custom name to use for the cnvkit output vcf|||
-|custom_clinvar_vcf ||||
-| custom_gnomad_vcf ||||
-| dbsnp_vcf |||✓|
-| emit_reference_confidence || GVCF |✓|
-| gvcf_gq_bands || NULL |✓|
-| intervals || chr1 .. chr22, chrX, chrY |✓|
-| known_indels |||✓|
-| manta_call_regions ||||
-| manta_non_wgs ||||
-| manta_output_contigs ||||
-| maximum_sv_pop_freq ||||
-| merge_estimate_sv_distance || true |✓|
-| merge_max_distance || 1000 |✓|
-| merge_min_sv_size || 1 |✓|
-| merge_min_svs |||✓|
-| merge_same_strand || true |✓|
-| merge_same_type || true |✓|
-| merge_sv_pop_freq_db |||✓|
-| mills |||✓|
-| minimum_base_quality ||||
-| minimum_mapping_quality ||||
-| omni_vcf |||✓|
-| per_base_intervals |||✓|
-| per_target_intervals |||✓|
-| picard_metric_accumulation_level |||✓|
-| qc_intervals |||✓|
-| readgroups |||✓|
-| reference |||✓|
-| smoove_exclude_regions ||||
-| summary_intervals |||✓|
-| sv_filter_interval_lists |||✓|
-| sv_variants_to_table_fields || CHROM, POS, ID, REF, ALT, SVLEN, CHR2, END, POPFREQ_AF, POPFREQ_VarID, NSAMP ||
-| sv_variants_to_table_genotype_fields || GT ||
-| synonyms_file ||||
-| variant_reporting_intervals |||✓|
-| vep_cache_dir |Location of a local ensembl cache to be used by vep||✓|
-| vep_ensembl_assembly |Which species assembly version vep should use| GRCh38 |✓|
-| vep_ensembl_species |Which species vep should use|homo_sapiens|✓|
-| vep_ensembl_version |Which ensembl release vep should use|95|✓|
+
+| Name                                 | Description                                                                                 | Example                                                                      | Subworkflow                                                                           |
+|--------------------------------------|---------------------------------------------------------------------------------------------|------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| bams                                 |                                                                                             |                                                                              | DNA Alignment                                                                         |
+| bqsr_intervals                       |                                                                                             |                                                                              | DNA Alignment                                                                         |
+| dbsnp_vcf                            |                                                                                             |                                                                              | DNA Alignment                                                                         |
+| known_indels                         |                                                                                             |                                                                              | DNA Alignment                                                                         |
+| mills                                |                                                                                             |                                                                              | DNA Alignment                                                                         |
+| readgroups                           |                                                                                             |                                                                              | DNA Alignment                                                                         |
+| reference                            |                                                                                             |                                                                              | DNA Alignment, WGS Quality Control, Germline SNVs and small Indels, Single Sample SVs |
+| annotate_coding_only                 |                                                                                             |                                                                              | Germline SNVs and small Indels                                                        |
+| emit_reference_confidence            |                                                                                             | GVCF                                                                         | Germline SNVs and small Indels                                                        |
+| gvcf_gq_bands                        |                                                                                             | NULL                                                                         | Germline SNVs and small Indels                                                        |
+| intervals                            |                                                                                             | chr1 .. chr22, chrX, chrY                                                    | Germline SNVs and small Indels                                                        |
+| synonyms_file                        |                                                                                             |                                                                              | Germline SNVs and small Indels                                                        |
+| variant_reporting_intervals          |                                                                                             |                                                                              | Germline SNVs and small Indels                                                        |
+| vep_cache_dir                        | Location of a local ensembl cache to be used by vep                                         |                                                                              | Germline SNVs and small Indels, Single Sample SVs                                     |
+| vep_ensembl_assembly                 | Which species assembly version vep should use                                               | GRCh38                                                                       | Germline SNVs and small Indels, Single Sample SVs                                     |
+| vep_ensembl_species                  | Which species vep should use                                                                | homo_sapiens                                                                 | Germline SNVs and small Indels, Single Sample SVs                                     |
+| vep_ensembl_version                  | Which ensembl release vep should use                                                        | 95                                                                           | Germline SNVs and small Indels, Single Sample SVs                                     |
+| cnvkit_diagram                       | Create an ideogram of copy ratios on chromosomes as a pdf                                   | FALSE                                                                        | Single Sample SVs                                                                     |
+| cnvkit_drop_low_coverage             | Helps avoid false positive deletions in low quality tumor samples                           | FALSE                                                                        | Single Sample SVs                                                                     |
+| cnvkit_male_reference                | Use/assume a male reference                                                                 | FALSE                                                                        | Single Sample SVs                                                                     |
+| cnvkit_method                        | Sequencing protocol used                                                                    | wgs                                                                          | Single Sample SVs                                                                     |
+| cnvkit_reference_cnn                 | A copy number reference file against which potential copy number variants will be evaluated |                                                                              | Single Sample SVs                                                                     |
+| cnvkit_scatter_plot                  | Create a whole genome copy ratio profile as a pdf scatter plot                              |                                                                              | Single Sample SVs                                                                     |
+| cnvkit_vcf_name                      | custom name to use for the cnvkit output vcf                                                |                                                                              | Single Sample SVs                                                                     |
+| manta_call_regions                   |                                                                                             |                                                                              | Single Sample SVs                                                                     |
+| manta_non_wgs                        |                                                                                             |                                                                              | Single Sample SVs                                                                     |
+| manta_output_contigs                 |                                                                                             |                                                                              | Single Sample SVs                                                                     |
+| maximum_sv_pop_freq                  |                                                                                             |                                                                              | Single Sample SVs                                                                     |
+| merge_estimate_sv_distance           |                                                                                             | TRUE                                                                         | Single Sample SVs                                                                     |
+| merge_max_distance                   |                                                                                             | 1000                                                                         | Single Sample SVs                                                                     |
+| merge_min_sv_size                    |                                                                                             | 1                                                                            | Single Sample SVs                                                                     |
+| merge_min_svs                        |                                                                                             |                                                                              | Single Sample SVs                                                                     |
+| merge_same_strand                    |                                                                                             | TRUE                                                                         | Single Sample SVs                                                                     |
+| merge_same_type                      |                                                                                             | TRUE                                                                         | Single Sample SVs                                                                     |
+| merge_sv_pop_freq_db                 |                                                                                             |                                                                              | Single Sample SVs                                                                     |
+| smoove_exclude_regions               |                                                                                             |                                                                              | Single Sample SVs                                                                     |
+| sv_filter_interval_lists             |                                                                                             |                                                                              | Single Sample SVs                                                                     |
+| sv_variants_to_table_fields          |                                                                                             | CHROM, POS, ID, REF, ALT, SVLEN, CHR2, END, POPFREQ_AF, POPFREQ_VarID, NSAMP | Single Sample SVs                                                                     |
+| sv_variants_to_table_genotype_fields |                                                                                             | GT                                                                           | Single Sample SVs                                                                     |
+| custom_clinvar_vcf                   |                                                                                             |                                                                              | WGS Quality Control                                                                   |
+| custom_gnomad_vcf                    |                                                                                             |                                                                              | WGS Quality Control                                                                   |
+| minimum_base_quality                 |                                                                                             |                                                                              | WGS Quality Control                                                                   |
+| minimum_mapping_quality              |                                                                                             |                                                                              | WGS Quality Control                                                                   |
+| omni_vcf                             |                                                                                             |                                                                              | WGS Quality Control                                                                   |
+| per_base_intervals                   |                                                                                             |                                                                              | WGS Quality Control                                                                   |
+| per_target_intervals                 |                                                                                             |                                                                              | WGS Quality Control                                                                   |
+| picard_metric_accumulation_level     |                                                                                             |                                                                              | WGS Quality Control                                                                   |
+| qc_intervals                         |                                                                                             |                                                                              | WGS Quality Control                                                                   |
+| summary_intervals                    |                                                                                             |                                                                              | WGS Quality Control                                                                   |
 
 
 ### Outputs
