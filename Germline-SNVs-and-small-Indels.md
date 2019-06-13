@@ -1,16 +1,18 @@
-# Germline SNVs and small Indels
+# Introduction
+# Tutorials
+## Command Line
 
-## Setup
-### Docker Environment
+### Setup
+#### Docker Environment
 ```
 docker run -v `pwd`:/analysis-workflows -it mgibio/gatk-cwl:3.5.0 /bin/bash -l
 ```
 
-### Change working directory
+#### Change working directory
 ```
 cd analysis-workflows/example_data/exome_workflow
 ```
-## Haplotype Caller
+### Haplotype Caller
 ```
 /usr/bin/java -Xmx8g -jar /opt/GenomeAnalysisTK.jar -T HaplotypeCaller -R chr17_test.fa -I H_NJ-HCC1395-HCC1395_BL.cram -ERC GVCF -L chr17_test_genes.interval_list -o H_NJ-HCC1395-HCC1395_BL.g.vcf.gz
 
@@ -18,7 +20,7 @@ cd analysis-workflows/example_data/exome_workflow
 
 ```
 
-### View GVCF Output
+#### View GVCF Output
 ```
 zgrep -v '^##' H_NJ-HCC1395-HCC1395_BL.g.vcf.gz | head
 ```
@@ -28,14 +30,14 @@ Potential variant sites
 zgrep -v '^##' H_NJ-HCC1395-HCC1395_BL.g.vcf.gz | grep ',<' | head
 ```
 
-## GenotypeGVCFs
+### GenotypeGVCFs
 ```
 /usr/bin/java -Xmx8g -jar /opt/GenomeAnalysisTK.jar -T GenotypeGVCFs -R chr17_test.fa --variant H_NJ-HCC1395-HCC1395_BL.g.vcf.gz -o H_NJ-HCC1395-HCC1395_BL_genotype.vcf.gz
 
 /usr/bin/java -Xmx8g -jar /opt/GenomeAnalysisTK.jar -T GenotypeGVCFs -R chr17_test.fa --variant H_NJ-HCC1395-HCC1395.g.vcf.gz -o H_NJ-HCC1395-HCC1395_genotype.vcf.gz
 ```
 
-### View VCF output with genotypes
+#### View VCF output with genotypes
 ```
 zgrep -v '^##' H_NJ-HCC1395-HCC1395_BL_genotype.vcf.gz | head
 ```
@@ -48,27 +50,27 @@ zgrep -v '^##' H_NJ-HCC1395-HCC1395_genotype.vcf.gz | wc -l
 
 THAT'S A LOT!!! Next, annotation and filtering.
 
-## Annotation
+### Annotation
 
-### Setup VEP
+#### Setup VEP
 ```
 exit
 docker run -v `pwd`:/analysis-workflows -it mgibio/vep_helper-cwl:1.0.0 /bin/bash -l
 cd /analysis-workflows/example_data/exome_workflow
 ```
 
-### Run VEP
+#### Run VEP
 ```
 /usr/bin/perl -I /opt/lib/perl/VEP/Plugins /usr/bin/variant_effect_predictor.pl --format vcf --vcf --plugin Downstream --plugin Wildtype --symbol --term SO --flag_pick --transcript_version --tsl --offline --cache --dir $PWD --check_existing --custom chr17_test_gnomADe.vcf.gz,gnomADe,vcf,exact,0,AF,AF_AFR,AF_AMR,AF_ASJ,AF_EAS,AF_FIN,AF_NFE,AF_OTH,AF_SAS --hgvs --fasta chr17_test.fa --synonyms chromAlias.ensembl.txt -o H_NJ-HCC1395-HCC1395_BL_annotated.vcf -i H_NJ-HCC1395-HCC1395_BL_genotype.vcf.gz
 
 /usr/bin/perl -I /opt/lib/perl/VEP/Plugins /usr/bin/variant_effect_predictor.pl --format vcf --vcf --plugin Downstream --plugin Wildtype --symbol --term SO --flag_pick --transcript_version --tsl --offline --cache --dir $PWD --check_existing --custom chr17_test_gnomADe.vcf.gz,gnomADe,vcf,exact,0,AF,AF_AFR,AF_AMR,AF_ASJ,AF_EAS,AF_FIN,AF_NFE,AF_OTH,AF_SAS --hgvs --fasta chr17_test.fa --synonyms chromAlias.ensembl.txt -o H_NJ-HCC1395-HCC1395_annotated.vcf -i H_NJ-HCC1395-HCC1395_genotype.vcf.gz
 ```
 
-### View the annotated VCF
+#### View the annotated VCF
 ```
 grep -v '^##' H_NJ-HCC1395-HCC1395_BL_annotated.vcf | head -n 3
 ```
-### Binary compression and index
+#### Binary compression and index
 ```
 /usr/local/bin/bgzip H_NJ-HCC1395-HCC1395_annotated.vcf
 /usr/local/bin/bgzip H_NJ-HCC1395-HCC1395_BL_annotated.vcf
@@ -76,8 +78,8 @@ grep -v '^##' H_NJ-HCC1395-HCC1395_BL_annotated.vcf | head -n 3
 /usr/local/bin/tabix -p vcf H_NJ-HCC1395-HCC1395_annotated.vcf.gz
 ```
 
-## Filter Variants
-### Coding Only Variant Filter
+### Filter Variants
+#### Coding Only Variant Filter
 ```
 /usr/bin/perl /opt/vep/src/ensembl-vep/filter_vep --format vcf --ontology --filter "Consequence is coding_sequence_variant" -o H_NJ-HCC1395-HCC1395_BL_annotated.coding_variant_filtered.vcf -i H_NJ-HCC1395-HCC1395_BL_annotated.vcf.gz
 
@@ -89,7 +91,7 @@ grep -v '^#' H_NJ-HCC1395-HCC1395_BL_annotated.coding_variant_filtered.vcf | wc 
 grep -v '^#' H_NJ-HCC1395-HCC1395_annotated.coding_variant_filtered.vcf | wc -l
 ```
 
-### Remove common alleles based on gnomADe population allele frequencies
+#### Remove common alleles based on gnomADe population allele frequencies
 ```
 /usr/bin/perl /opt/vep/src/ensembl-vep/filter_vep --format vcf --filter "gnomADe_AF < 0.001 or not gnomADe_AF" -i H_NJ-HCC1395-HCC1395_BL_annotated.coding_variant_filtered.vcf.gz -o H_NJ-HCC1395-HCC1395_BL_annotated.coding_variant_filtered.gnomADe_AF_filtered.vcf
 
@@ -100,7 +102,7 @@ How many were filtered?
 zgrep -v '^#' H_NJ-HCC1395-HCC1395_annotated.coding_variant_filtered.gnomADe_AF_filtered.vcf | wc -l
 zgrep -v '^#' H_NJ-HCC1395-HCC1395_BL_annotated.coding_variant_filtered.gnomADe_AF_filtered.vcf | wc -l
 ```
-### Compress and index
+#### Compress and index
 ```
 /usr/local/bin/bgzip H_NJ-HCC1395-HCC1395_BL_annotated.coding_variant_filtered.gnomADe_AF_filtered.vcf
 /usr/local/bin/bgzip H_NJ-HCC1395-HCC1395_annotated.coding_variant_filtered.gnomADe_AF_filtered.vcf
@@ -108,21 +110,21 @@ zgrep -v '^#' H_NJ-HCC1395-HCC1395_BL_annotated.coding_variant_filtered.gnomADe_
 /usr/local/bin/tabix H_NJ-HCC1395-HCC1395_annotated.coding_variant_filtered.gnomADe_AF_filtered.vcf.gz
 ```
 
-### Setup GATK SelectVariants
+#### Setup GATK SelectVariants
 ```
 exit
 docker run -v `pwd`:/analysis-workflows -it mgibio/gatk-cwl:3.6.0 /bin/bash -l
 cd /analysis-workflows/example_data/exome_workflow
 ```
-### Run SelectVariants with Target Regions, ie. Exons
+#### Run SelectVariants with Target Regions, ie. Exons
 ```
 /usr/bin/java -jar /opt/GenomeAnalysisTK.jar -T SelectVariants -R chr17_test.fa -L chr17_test_target.interval_list --excludeFiltered --variant H_NJ-HCC1395-HCC1395_BL_annotated.coding_variant_filtered.gnomADe_AF_filtered.vcf.gz -o H_NJ-HCC1395-HCC1395_BL_annotated.coding_variant_filtered.gnomADe_AF_filtered.target_interval_filtered.vcf.gz
 
 /usr/bin/java -jar /opt/GenomeAnalysisTK.jar -T SelectVariants -R chr17_test.fa -L chr17_test_target.interval_list --excludeFiltered --variant H_NJ-HCC1395-HCC1395_annotated.coding_variant_filtered.gnomADe_AF_filtered.vcf.gz -o H_NJ-HCC1395-HCC1395_annotated.coding_variant_filtered.gnomADe_AF_filtered.target_interval_filtered.vcf.gz
 ```
 
-## Reporting
-### VariantsToTable
+### Reporting
+#### VariantsToTable
 ```
 /usr/bin/java -jar /opt/GenomeAnalysisTK.jar -T VariantsToTable -R chr17_test.fa -F CHROM -F POS -F REF -F ALT -GF GT -GF AD -F AF -GF DP --variant H_NJ-HCC1395-HCC1395_annotated.coding_variant_filtered.gnomADe_AF_filtered.target_interval_filtered.vcf.gz -o H_NJ-HCC1395-HCC1395_variants.tsv
 
@@ -130,7 +132,7 @@ cd /analysis-workflows/example_data/exome_workflow
 
 /usr/bin/java -jar /opt/GenomeAnalysisTK.jar -T VariantsToTable -R chr17_test.fa -F CHROM -F POS -F REF -F ALT -GF GT -GF AD -F AF -GF DP --variant H_NJ-HCC1395-HCC1395_annotated.coding_variant_filtered.vcf.gz -o H_NJ-HCC1395-HCC1395_all_coding_variants.tsv
 ```
-### Add VEP fields to table
+#### Add VEP fields to table
 ```
 exit
 docker run -v `pwd`:/analysis-workflows -it mgibio/annotation_table-cwl:1.0.0 /bin/bash -l
@@ -148,7 +150,7 @@ mkdir H_NJ-HCC1395-HCC1395_all_coding
 
 ```
 
-### View the final variants for the tumor and normal sample
+#### View the final Germline variants for the tumor and normal sample
 ```
 cat H_NJ-HCC1395-HCC1395_BL/variants.annotated.tsv
 
@@ -159,3 +161,11 @@ Variant ENSP00000269305.4:p.Arg175His in TP53 is likely a pathogenic somatic var
 Variant ENSP00000418960.2:p.Arg1772Ter in BRCA1 is likely a pathogenic germline variant that shows up in both the tumor and the normal.
 
 Notice anything about the allele frequencies (AF) between the tumor and normal? What would explain this?
+
+## CWL Workflow
+### Steps
+INSERT PROCESS DIAGRAM
+### Inputs
+### Outupts
+
+## Known Issues
