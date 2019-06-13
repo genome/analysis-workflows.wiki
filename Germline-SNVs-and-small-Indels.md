@@ -166,6 +166,6 @@ Notice anything about the allele frequencies (AF) between the tumor and normal? 
 ### Steps
 INSERT PROCESS DIAGRAM
 ### Inputs
-### Outupts
+### Outputs
 
-## Known Issues
+# Known Issues
