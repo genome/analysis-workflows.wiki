@@ -7,7 +7,7 @@ The Whole Genome Sequencing (WGS) Clinical Assay combines the [DNA Alignment](ht
 Please see each subworkflow listed above for a command line tutorial that exemplifies each step that is run as part of the entire workflow.
 
 ## Workflow Definitions
-The Common Workflow Language (CWL) definitions for the entire workflow are contained in the [Analysis Workflows](https://github.com/genome/analysis-workflows) GitHub repository. Specifically, the [germline_wgs.cwl](https://github.com/genome/analysis-workflows/blob/master/definitions/pipelines/germline_wgs.cwl) is the pipeline definition that will run the entire process including each subworkflow listed above.
+The Common Workflow Language (CWL) definitions for the entire workflow are contained in the [Analysis Workflows](https://github.com/genome/analysis-workflows) GitHub repository. Specifically, the [germline_wgs.cwl](https://github.com/genome/analysis-workflows/blob/master/definitions/pipelines/germline_wgs.cwl) is the pipeline definition that will run the entire process including each subworkflow listed in the Introduction.
 
 ### Steps
 ![WGS Germline Pipeline](https://raw.githubusercontent.com/wiki/genome/analysis-workflows/img/BGA-43_WGS_CLE_germline-pipeline_DRAFT-A.png)
