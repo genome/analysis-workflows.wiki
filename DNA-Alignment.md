@@ -201,5 +201,16 @@ For additional details and a WGS tutorial:
 ### Steps
 INSERT PROCESS DIAGRAM
 ### Inputs
+
+| Name           | Description | Example | Required |
+|----------------|-------------|---------|----------|
+| bqsr_intervals |             |         |          |
+| bams           |             |         | ✓        |
+| dbsnp_vcf      |             |         | ✓        |
+| known_indels   |             |         | ✓        |
+| mills          |             |         | ✓        |
+| readgroups     |             |         | ✓        |
+| reference      |             |         | ✓        |
+
 ### Outputs
 # Known Issues
