@@ -2,10 +2,11 @@ This is a rough script showing the necessary files and the commands to create th
 
     ens_version=95
     genome_ref_build_dir=/gscmnt/gc2560/core/model_data/01b6db5e23924e738efc3e398838bf12/build0b5a8d3795254ae9bd6fa80420656257/
-    
+    dirname=GRC-mouse-build38_mouse_${ens_version}_38
+
     # make a directory structure to hold the results:
-    mkdir -p GRC-mouse-build38_mouse_${ens_version}_38/rna_seq_annotation/hisat2.1.0_index
-    cd GRC-mouse-build38_mouse_${ens_version}_38
+    mkdir -p $dirname/rna_seq_annotation/hisat2.1.0_index
+    cd $dirname
     for i in all_sequences.fa all_sequences.fa.fai all_sequences.dict all_sequences.genome;do 
       if [[ -s $genome_ref_build_dir/$i ]];then 
         #linked twice for convenience, more than anything else
