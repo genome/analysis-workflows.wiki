@@ -43,4 +43,4 @@ This is a rough script showing the necessary files and the commands to create th
 
     #kallisto gene translation table
     #from an image with biomart/R like 'docker(chrisamiller/docker-genomic-analysis)':
-    Rscript ~/oneoffs/ensembl_transcript_to_gene_table.R http://jan2019.archive.ensembl.org/ mmusculus ensembl95.transcriptToGene.tsv
+    Rscript ~cmiller/oneoffs/ensembl_transcript_to_gene_table.R http://jan2019.archive.ensembl.org/ mmusculus ensembl95.transcriptToGene.tsv
