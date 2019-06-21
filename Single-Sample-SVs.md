@@ -1,7 +1,20 @@
 # Introduction
 # Tutorials
 ## Command Line
-INSERT STEP-BY-STEP WALKTHROUGH
+
+Sample commands:
+
+run_cnvkit -> cnvkit_main (docker: etal/cnvkit)
+/usr/bin/python /usr/local/bin/cnvkit.py batch -r <cnvkit_reference_cnn> <bam> --method wgs
+
+run_cnvkit -> cns_to_vcf (docker: etal/cnvkit)
+/usr/bin/python /usr/local/bin/cnvkit.py call <cnvkit_main output cns> -o adjusted.tumor.cns && /usr/bin/python /usr/local/bin/cnvkit.py export vcf adjusted.tumor.cns --cnr <cnvkit_main output cnr> -o cnvkit.vcf
+
+run_manta (docker: mgibio/manta_somatic-cwl)
+/usr/bin/python /usr/bin/manta/bin/configManta.py --referenceFasta <reference> --tumorBam <bam> --runDir <current dir> && /usr/bin/python runWorkflow.py -m local -j 12
+
+run_smoove (docker: brentp/smoove)
+/usr/local/bin/smoove call --processes 4 -F --genotype <tumor bam> --name SV --fasta <reference> --exclude <smoove_exclude_regions>
 ## CWL Workflow
 INSERT LINK TO DOCKER IMAGES/REPOS AND CWL
 ### Steps
