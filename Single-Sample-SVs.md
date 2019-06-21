@@ -27,26 +27,26 @@ INSERT PROCESS DIAGRAM
 |cnvkit_drop_low_coverage|Helps avoid false positive deletions in low quality tumor samples|false||
 |cnvkit_male_reference|Use/assume a male reference|false||
 |cnvkit_method|Sequencing protocol used|wgs||
-|cnvkit_reference_cnn|A copy number reference file against which potential copy number variants will be evaluated	||✓|
+|cnvkit_reference_cnn|A copy number reference file against which potential copy number variants will be evaluated	|/gscmnt/gc2560/core/cnvkit_pon/v1/reference.cnn|✓|
 |cnvkit_scatter_plot|Create a whole genome copy ratio profile as a pdf scatter plot|false||
 |cnvkit_vcf_name|Custom name to use for the cnvkit output vcf|cnvkit_output||
 |manta_call_regions|bgzip-compressed, tabix-indexed BED file specifiying regions to which variant analysis will be restricted|||
 |manta_non_wgs|When true, activates settings appropriate for whole exome sequencing|false||
 |manta_output_contigs|if true, outputs assembled contig sequences in final VCF files, in the INFO field CONTIG|true||
 |maximum_sv_pop_freq|Population frequency above which variants will be filtered out|||
-|merge_estimate_sv_distance|When evaluating variants to be merged, estimate distance based on the size of the sv||✓|
-|merge_max_distance|Maximum distance of variants to consider for merging||✓|
-|merge_min_sv_size|Minimum size of SVs to merge||✓|
-|merge_min_svs|Minimum number of sv calls needed to be merged||✓|
-|merge_same_strand|Require merged SVs to be on the same strand||✓|
-|merge_same_type|Require merged SVs to be of the same type||✓|
-|merge_sv_pop_freq_db|bed file containing allele frequencies for a population||✓|
-|reference|Reference sequence||✓|
+|merge_estimate_sv_distance|When evaluating variants to be merged, estimate distance based on the size of the sv|true|✓|
+|merge_max_distance|Maximum distance of variants to consider for merging|1000|✓|
+|merge_min_sv_size|Minimum size of SVs to merge|1|✓|
+|merge_min_svs|Minimum number of sv calls needed to be merged|1|✓|
+|merge_same_strand|Require merged SVs to be on the same strand|true|✓|
+|merge_same_type|Require merged SVs to be of the same type|true|✓|
+|merge_sv_pop_freq_db|bed file containing allele frequencies for a population|/gscmnt/gc2560/core/cwl/inputs/hall_lab_B38_SV_public_callset/sv.bedpe.gz|✓|
+|reference|Reference sequence|example_data/exome_workflow/chr17_test.fa|✓|
 |smoove_exclude_regions|Regions to be ignored when calling SVs through smoove (a wrapper for lumpy)|||
-|sv_filter_interval_lists|One or more interval lists defining regions to keep in the output vcf, labeled with the source of the intervals||✓|
+|sv_filter_interval_lists|One or more interval lists defining regions to keep in the output vcf, labeled with the source of the intervals|/gscmnt/gc2560/core/model_data/interval-list/db8c25932fd94d2a8a073a2e20449878/a35b64d628b94df194040032d53b5616.interval_list, /gscmnt/gc2560/core/model_data/interval-list/1eea27120d294db49826cef2e79b618c/3a61ffd42f074fe1b8a20742f6dfb32e.interval_list, /gscmnt/gc2560/core/model_data/interval-list/86494a288c3c4d7a89842ed2f1d6e36a/f54639200d364231bd5e1c39266ccfac.interval_list|✓|
 |variants_to_table_fields|one or more of any standard VCF column (CHROM, ID, QUAL) or any binding in the INFO field (e.g., AC=10) to add to the tsv report|||
 |variants_to_table_genotype_fields|one or more of any binding in the FORMAT field (e.g., GQ, PL) to add to the tsv report|||
-|vep_cache_dir|Location of a local ensembl cache to be used by vep||✓|
+|vep_cache_dir|Location of a local ensembl cache to be used by vep|example_data/exome_workflow/|✓|
 |vep_ensembl_assembly|Which (species) assembly vep should use|GRCh38|✓|
 |vep_ensembl_species|Which species vep should use|homo_sapiens|✓|
 |vep_ensembl_version|Which ensembl release vep should use|95|✓|
