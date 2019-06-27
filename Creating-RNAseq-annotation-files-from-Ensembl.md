@@ -20,14 +20,19 @@ This is a rough script showing the necessary files and the commands to create th
     #get the GTF from ensembl
     wget ftp://ftp.ensembl.org/pub/release-${ens_version}/gtf/mus_musculus/Mus_musculus.GRCm38.${ens_version}.gtf.gz
     gunzip Mus_musculus.GRCm38.${ens_version}.gtf.gz
-    
+
+    #ONLY if this is human, then we need to do this step (converting 1 -> chr1, etc)
+    # inputs are the dict, the synonyms file from the appropriate vep cache, and the gtf
+    perl ~cmiller/oneoffs/convertEnsemblGTF.pl all_sequences.dict /gscmnt/gc2560/core/cwl/inputs/VEP_cache/homo_sapiens/95_GRCh38/chr_synonyms.txt Homo_sapiens.GRCh38.95.gtf >zz && mv zz Homo_sapiens.GRCh38.95.gtf
+
     #get the cDNA from ensembl
     wget ftp://ftp.ensembl.org/pub/release-${ens_version}/fasta/mus_musculus/cdna/Mus_musculus.GRCm38.cdna.all.fa.gz
     
     #create the kallisto index
     mkdir logs
     bsub -M 16000000 -R 'select[mem>16000] span[hosts=1] rusage[mem=16000]' -oo logs/kallisto_index.log -q research-hpc -a "docker(mgibio/rnaseq)" -J kallisto "kallisto index -i Mus_musculus.GRCm38.cdna.all.fa.kallisto.idx Mus_musculus.GRCm38.cdna.all.fa.gz"
- 
+
+
     #make the refflat file
     /gscuser/cmiller/usr/bin/gtfToGenePred -genePredExt -geneNameAsName2 -ignoreGroupsWithoutExons Mus_musculus.GRCm38.${ens_version}.gtf /dev/stdout | awk 'BEGIN { OFS="\t"} {print $12, $1, $2, $3, $4, $5, $6, $7, $8, $9, $10}' >Mus_musculus.GRCm38.95.refFlat.txt
 
