@@ -45,7 +45,11 @@ This is a rough script showing the necessary files and the commands to create th
     cd hisat2.1.0_index
     bsub -M 16000000 -R 'select[mem>16000] span[hosts=1] rusage[mem=16000]' -p 8 -oo logs/hisat.log -q research-hpc -a "docker(mgibio/rnaseq)" -J hisat "/opt/hisat*/hisat2-build -p 8 $genome_ref_build_dir/all_sequences.fa hisat2.1.0_index/mm38"
     cd ../
-
+    
+    #make STAR index
+    #NOTE - STAR version 2.7.0f
+    LSF_DOCKER_PRESERVE_ENVIRONMENT=false bsub -J star_index -n 10 -q research-hpc -oo star_index.o -eo star.index.e -R"select[mem>64000] rusage[mem=64000]" -M 64000000 -a "docker(mgibio/star)" /bin/bash -c "STAR --runMode genomeGenerate --runThreadN 10 --genomeDir star/human_38_95 --genomeFastaFiles Homo_sapiens.GRCh38.dna.primary_assembly.fa --sjdbGTFfile Homo_sapiens.GRCh38.95.gtf --sjdbOverhang 100"
+    
     #kallisto gene translation table
     #from an image with biomart/R like 'docker(chrisamiller/docker-genomic-analysis)':
     Rscript ~cmiller/oneoffs/ensembl_transcript_to_gene_table.R http://jan2019.archive.ensembl.org/ mmusculus ensembl95.transcriptToGene.tsv
