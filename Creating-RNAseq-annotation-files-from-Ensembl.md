@@ -42,13 +42,12 @@ This is a rough script showing the necessary files and the commands to create th
 
     #make a hisat index
     #NOTE - if you're just updating the ensembl build and not the reference, you can skip this step and copy the other index over!
-    cd hisat2.1.0_index
-    bsub -M 16000000 -R 'select[mem>16000] span[hosts=1] rusage[mem=16000]' -p 8 -oo logs/hisat.log -q research-hpc -a "docker(mgibio/rnaseq)" -J hisat "/opt/hisat*/hisat2-build -p 8 $genome_ref_build_dir/all_sequences.fa hisat2.1.0_index/mm38"
-    cd ../
+    echo "This is a placeholder file to pass to CWL to refer to all the index files and be a parameter to HISAT2." >hisat2.1.0_index/mm38
+    bsub -M 16000000 -R 'select[mem>16000] span[hosts=1] rusage[mem=16000]' -p 8 -oo logs/hisat.log -q research-hpc -a "docker(mgibio/rnaseq)" -J hisat "/opt/hisat2/hisat2*/hisat2-build -p 8 $genome_ref_build_dir/all_sequences.fa hisat2.1.0_index/mm38"
     
     #make STAR index
     #NOTE - STAR version 2.7.0f
-    LSF_DOCKER_PRESERVE_ENVIRONMENT=false bsub -J star_index -n 10 -q research-hpc -oo star_index.o -eo star.index.e -R"select[mem>64000] rusage[mem=64000]" -M 64000000 -a "docker(mgibio/star)" /bin/bash -c "STAR --runMode genomeGenerate --runThreadN 10 --genomeDir star/human_38_95 --genomeFastaFiles Homo_sapiens.GRCh38.dna.primary_assembly.fa --sjdbGTFfile Homo_sapiens.GRCh38.95.gtf --sjdbOverhang 100"
+    LSF_DOCKER_PRESERVE_ENVIRONMENT=false bsub -J star_index -n 10 -q research-hpc -oo logs/star_index.log -R "select[mem>64000] rusage[mem=64000]" -M 64000000 -a "docker(mgibio/star)" /bin/bash -c "STAR --runMode genomeGenerate --runThreadN 10 --genomeDir star_2.7.0f_index --genomeFastaFiles all_sequences.fa --sjdbGTFfile Mus_musculus.GRCm38.95.gtf --sjdbOverhang 100"
     
     #kallisto gene translation table
     #from an image with biomart/R like 'docker(chrisamiller/docker-genomic-analysis)':
