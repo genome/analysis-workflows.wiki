@@ -10,7 +10,6 @@ To create them yourself, follow the links below, each labelled with key pipeline
 * <abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr> - Somatic variant calling (exome/WGS)
 * <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr> - RNAseq (bulk)
 * <abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr> Bisulfite
-* [C] - Single cell RNAseq
 
 Before running any snippets, make a directory where you'd like this cache to be stored, and set the `BASEDIR` variable to point to it:
 ```BASEDIR=/path/to/annotation_data_grch38_ens95```
