@@ -94,15 +94,28 @@ print("hello world!")
 
 #### VEP cache [R][S][G]
 <details><summary>human</summary>
-<p>Select the most recent docker image from your desired VEP version here:
-https://hub.docker.com/r/ensemblorg/ensembl-vep/tags
+<p>Make a temporary directory for the outputs. Select the most recent [docker image from your desired ensembl version](https://hub.docker.com/r/ensemblorg/ensembl-vep/tags).  Our current release uses `ensemblorg/ensembl-vep:release_95.0`
+Inside that container, run the following, substituting your desired directory:
+
 ```
-#python
-print("hello world!")
+/usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR <temp_dir> --AUTO cf --SPECIES homo_sapiens --ASSEMBLY GRCh38
 ```
 
+If for some reason the desired cache version and docker image version in use do not match, add `--CACHE_VERSION <version>`
 </p>
 </details>
+<details><summary>mouse</summary>
+<p>Make a temporary directory for the outputs. Select the most recent [docker image from your desired ensembl version](https://hub.docker.com/r/ensemblorg/ensembl-vep/tags).  Our current release uses `ensemblorg/ensembl-vep:release_95.0`
+Inside that container, run the following, substituting your desired directory:
+
+```
+/usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR <temp_dir> --AUTO cf --SPECIES mus_musculus --ASSEMBLY GRCm38
+```
+
+If for some reason the desired cache version and docker image version in use do not match, add `--CACHE_VERSION <version>`
+</p>
+</details>
+
 #### Genes/Transcripts GTF [R]
 
 #### Transcriptome cDNA reference [R]
