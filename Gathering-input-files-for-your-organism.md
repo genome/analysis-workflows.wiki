@@ -1,4 +1,4 @@
-There are dozens of input files needed for these pipelines that include things like reference genomes, aligner indices, gene annotations, and known variants.   This guide aims to be a comprehensive walkthrough of where to find those files and/or how to create them. Code snippets will be included for both mouse and human.  (We welcome contributions of additional species)
+There are dozens of input files needed for these pipelines.  These include things like reference genomes, aligner indices, gene annotations, and known variants.   This guide aims to be a comprehensive walkthrough of where to find those files and/or how to create them. Code snippets will be included for both mouse and human.  (We welcome contributions of additional species)
 
 If you just want to grab a pre-built blob containing all of these files, visit the links below
 (work in progress)
@@ -7,37 +7,114 @@ To create them yourself, follow the links below, each labelled with key pipeline
 
 (make these pretty colored squares)
 A - Alignment
-S - Somatic Exome/Whole Genome
-R - RNAseq
+G - Germline variant calling
+S - Somatic variant calling (exome/WGS)
+R - RNAseq (bulk)
 B - Bisulfite
+C - Single cell RNAseq
 
-
-Reference genome 
-    - fasta
-      - <details><summary>human</summary>
+## Reference genome 
+#### fasta [A][G][S][R][B]
+<details>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<summary>human</summary>
 <p>
+
 ```python
 print("hello world!")
 ```
+
 </p>
 </details>
-      - <details><summary>mouse</summary>
+<details>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<summary>mouse</summary>
 <p>
+
 ```python
 print("hello world!")
 ```
+
 </p>
 </details>
-    - fasta index
-      - human example
-      - mouse example
-    - bwa-mem index
-      - human example
-      - mouse example
-    - biscuit index (for bisulfite sequencing)
-      - human example
-      - mouse example
-    -         
+
+#### fasta index [A][G][S][R][B]
+<details><summary>human</summary>
+<p>
+
+```python
+print("hello world!")
+```
+
+</p>
+</details>
+<details><summary>mouse</summary>
+<p>
+
+```python
+print("hello world!")
+```
+
+</p>
+</details>
+
+#### bwa-mem index [A][G][S]
+<details><summary>human</summary>
+<p>
+
+```python
+print("hello world!")
+```
+
+</p>
+</details>
+<details><summary>mouse</summary>
+<p>
+
+```python
+print("hello world!")
+```
+
+</p>
+</details>
+
+#### biscuit index [B]
+<details><summary>human</summary>
+<p>
+
+```python
+print("hello world!")
+```
+
+</p>
+</details>
+<details><summary>mouse</summary>
+<p>
+
+```python
+print("hello world!")
+```
+
+</p>
+</details>
+
+## Ensembl annotation files
+
+#### VEP cache [R][S][G]
+
+#### Genes/Transcripts GTF [R]
+
+#### Transcriptome cDNA reference [R]
+
+## Other Transcriptome files
+
+#### STAR-fusion indices [R]
+
+#### Kallisto transcriptome index [R]
+
+#### Kallisto gene translation table [R]
+
+#### Refflat genes [R]
+
+#### Ribosomal genes [R]
+
+#### HISAT Index (for older pipeline versions only) [R]
 
 
 
