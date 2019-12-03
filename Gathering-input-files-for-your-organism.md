@@ -21,7 +21,7 @@ Before running any snippets, make a directory where you'd like this cache to be 
 <details><summary>human</summary>
 <p>
 Note that we used a slightly modified version of the GRCh38 reference which N-masks a single contig. That contig contained a duplication of the U2AF1 gene locus, resulting in multi-mapping and loss of variant calls in that important cancer gene.  The coordinate system is preserved and alignments should be otherwise unaffected.
-```wget -o $BASEDIR/reference_genome/all_sequences.fa ...
+```wget -O $BASEDIR/reference_genome/all_sequences.fa ...
 ```
 
 </p>
@@ -29,7 +29,7 @@ Note that we used a slightly modified version of the GRCh38 reference which N-ma
 <details><summary>mouse</summary>
 <p>
 
-```wget -o $BASEDIR/reference_genome/all_sequences.fa ...
+```wget -O $BASEDIR/reference_genome/all_sequences.fa ...
 ```
 
 </p>
@@ -131,6 +131,18 @@ done
 
 #### Mills
 
+<details><summary>human</summary>
+<p>
+
+```
+mkdir $BASEDIR/known_variants/
+wget ...
+```
+
+</p>
+</details>
+
+
 #### known_indels
 
 #### dbSNP
@@ -138,6 +150,13 @@ done
 #### omni vcf
 
 #### DoCM cancer variants 
+<details><summary>human</summary>
+<p>
+
+```wget -O $BASEDIR/known_variants/docm.vcf "http://www.docm.info/api/v1/variants.vcf?undefined=&version=Current+(3.2)&mutation_types=&genes=&publications=&batches=&diseases=&tags=&amino_acids=&chromosomes=&position_start=&position_stop="
+```
+</p>
+</details>
 
 #### Gnomad population frequencies [G][S]
 (Alex P) 
@@ -147,7 +166,7 @@ done
 <p>
 
 ```
-wget -o $BASEDIR/known_variants/somalier_GRCh38.vcf.gz https://github.com/brentp/somalier/files/3412456/sites.hg38.vcf.gz
+wget -O $BASEDIR/known_variants/somalier_GRCh38.vcf.gz https://github.com/brentp/somalier/files/3412456/sites.hg38.vcf.gz
 ```
 
 </p>
@@ -188,13 +207,13 @@ If for some reason the desired cache version and docker image version in use do 
 ```
 mkdir -p $BASEDIR/rna_seq_annotation
 cd $BASEDIR/rna_seq_annotation
-wget ftp://ftp.ensembl.org/pub/release-95/gtf/homo_sapiens/Homo_sapiens.GRCh38.95.gtf.gz
+wget -O $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.gz ftp://ftp.ensembl.org/pub/release-95/gtf/homo_sapiens/Homo_sapiens.GRCh38.95.gtf.gz
 gunzip Homo_sapiens.GRCh38.95.gtf.gz
 ```
 
 The reference uses "chr" prefixes (chr1, chr2, chr3), while the Ensembl gtf does not (1, 2, 3), so we need to convert the gtf: 
 
-```cd $BASEDIR
+```cd $BASEDIR/rna_seq_annotation/
 wget https://raw.githubusercontent.com/chrisamiller/convertEnsemblGTF/master/convertEnsemblGTF.pl
 mv $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig
 perl convertEnsemblGTF.pl $BASEDIR/reference/all_sequences.fa.dict $BASEDIR/VEP_cache/homo_sapiens/95_GRCh38/chr_synonyms.txt 
@@ -208,7 +227,7 @@ $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig >$BASEDIR/rna_seq_an
 
 ```
 mkdir -p $BASEDIR/rna_seq_annotation
-wget ftp://ftp.ensembl.org/pub/release-95/gtf/mus_musculus/Mus_musculus.GRCm38.95.gtf.gz -o $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz
+wget -O $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz ftp://ftp.ensembl.org/pub/release-95/gtf/mus_musculus/Mus_musculus.GRCm38.95.gtf.gz -o $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz
 ```
 
 </p>
@@ -220,7 +239,7 @@ wget ftp://ftp.ensembl.org/pub/release-95/gtf/mus_musculus/Mus_musculus.GRCm38.9
 Note that we're not going to convert these coordinates from [1,2,3] to [chr1,chr2,chr3], since Kallisto doesn't include coordinates in it's output.  If pseudobams from kallisto are desired, that conversion would need to be done.
 
 ```
-wget -o $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.cdna.all.fa.gz http://ftp.ensembl.org/pub/release-95/fasta/homo_sapiens/cdna/Homo_sapiens.GRCh38.cdna.all.fa.gz
+wget -O $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.cdna.all.fa.gz http://ftp.ensembl.org/pub/release-95/fasta/homo_sapiens/cdna/Homo_sapiens.GRCh38.cdna.all.fa.gz
 ```
 
 </p>
@@ -229,7 +248,7 @@ wget -o $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.cdna.all.fa.gz http://ft
 <p>
 
 ```
-wget -o $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.gz ftp://ftp.ensembl.org/pub/release-95/fasta/mus_musculus/cdna/Mus_musculus.GRCm38.cdna.all.fa.gz
+wget -O $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.gz ftp://ftp.ensembl.org/pub/release-95/fasta/mus_musculus/cdna/Mus_musculus.GRCm38.cdna.all.fa.gz
 ```
 
 </p>
