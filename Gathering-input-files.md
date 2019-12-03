@@ -6,18 +6,18 @@ If you just want to grab a pre-built blob containing all of these files, visit t
 To create them yourself, follow the links below, each labelled with key pipelines for which they're needed (or access all snippets in one large script here:  human   mouse)
 
 (make these pretty colored squares)
-* [A] - Alignment
-* [G] - Germline variant calling
-* [S] - Somatic variant calling (exome/WGS)
-* [R] - RNAseq (bulk)
-* [B] - Bisulfite
+* <abbr title="Aligment"><abbr title="Aligment">![Alignment](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/a_sm.png)</abbr></abbr> Alignment
+* <abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr> - Germline variant calling
+* <abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr> - Somatic variant calling (exome/WGS)
+* <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr> - RNAseq (bulk)
+* <abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr> Bisulfite
 * [C] - Single cell RNAseq
 
 Before running any snippets, make a directory where you'd like this cache to be stored, and set the `BASEDIR` variable to point to it:
 ```BASEDIR=/path/to/annotation_data_grch38_ens95```
 
 ## Reference genome 
-#### fasta [A][G][S][R][B]
+#### fasta <abbr title="Aligment">![Alignment](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/a_sm.png)</abbr><abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr><abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr><abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
 Note that we used a slightly modified version of the GRCh38 reference which N-masks a single contig. That contig contained a duplication of the U2AF1 gene locus, resulting in multi-mapping and loss of variant calls in that important cancer gene.  The coordinate system is preserved and alignments should be otherwise unaffected.
@@ -38,7 +38,7 @@ wget -O $BASEDIR/reference_genome/all_sequences.fa ...
 </p>
 </details>
 
-#### fasta index [A][G][S][R][B]
+#### fasta index <abbr title="Aligment">![Alignment](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/a_sm.png)</abbr><abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr><abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr><abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 <details><summary>human or mouse</summary>
 <p>
 From docker image `mgibio/samtools-cwl:1.0.0`
@@ -62,7 +62,7 @@ java -jar picard.jar CreateSequenceDictionary R=$BASEDIR/reference_genome/all_se
 </p>
 </details>
 
-#### Contig lengths [B]
+#### Contig lengths <abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr>
 <details><summary>human or mouse</summary>
 <p>
 
@@ -74,7 +74,7 @@ java -jar picard.jar CreateSequenceDictionary R=$BASEDIR/reference_genome/all_se
 </details>
 
 ## Aligner indices
-#### bwa mem index [A][G][S]
+#### bwa mem index <abbr title="Aligment">![Alignment](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/a_sm.png)</abbr><abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr>
 
 <details><summary>human or mouse</summary>
 <p>From docker image: `mgibio/alignment_helper-cwl:1.0.0`
@@ -91,10 +91,10 @@ done
 </p>
 </details>
 
-#### STAR-fusion index [R]
+#### STAR-fusion index <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 (sridhar)
 
-#### HISAT Index (for older pipeline versions only) [R]
+#### HISAT Index (for older pipeline versions only) <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 
 <details><summary>human or mouse</summary>
 <p> NOTE - if you're just updating the ensembl build and not the reference, you can skip this step and copy the other index over - it is not dependent on the transcriptome, only the genome. 
@@ -113,7 +113,7 @@ echo "This is a placeholder file to pass to CWL to refer to all the index files 
 </p>
 </details>
 
-#### biscuit index [B]
+#### biscuit index <abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr>
 
 <details><summary>human or mouse</summary>
 <p>From docker image: `mgibio/biscuit:0.3.8`
@@ -199,10 +199,10 @@ wget -O $BASEDIR/known_variants/docm.vcf "http://www.docm.info/api/v1/variants.v
 </p>
 </details>
 
-#### Gnomad population frequencies [G][S]
+#### Gnomad population frequencies <abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr>
 (Alex P) 
 
-#### Common SNPs for somalier concordance [S]
+#### Common SNPs for somalier concordance <abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
 
@@ -215,7 +215,7 @@ wget -O $BASEDIR/known_variants/somalier_GRCh38.vcf.gz https://github.com/brentp
 
 ## Ensembl/VEP annotation files
 
-#### VEP cache [R][S][G]
+#### VEP cache <abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr><abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p>Select the most recent [docker image from your desired ensembl version](https://hub.docker.com/r/ensemblorg/ensembl-vep/tags).  Our current release uses `ensemblorg/ensembl-vep:release_95.0`
 Inside that container, run the following (mount the appropriate volumes if needed):
@@ -241,7 +241,7 @@ If for some reason the desired cache version and docker image version in use do 
 </p>
 </details>
 
-#### Genes/Transcripts GTF [R]
+#### Genes/Transcripts GTF <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
 
@@ -274,7 +274,7 @@ wget -O $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz ftp://ftp.ense
 </p>
 </details>
 
-#### Transcriptome cDNA reference [R]
+#### Transcriptome cDNA reference <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
 Note that we're not going to convert these coordinates from [1,2,3] to [chr1,chr2,chr3], since Kallisto doesn't include coordinates in it's output.  If pseudobams from kallisto are desired, that conversion would need to be done.
@@ -297,7 +297,7 @@ wget -O $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.gz ftp://ftp
 ## Other Transcriptome files
 
 
-#### Kallisto transcriptome index [R]
+#### Kallisto transcriptome index <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
 From docker image `mgibio/rnaseq`
@@ -319,11 +319,11 @@ kallisto index -i $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.cdna.all.fa.ka
 </p>
 </details>
 
-#### Kallisto gene translation table [R]
+#### Kallisto gene translation table <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 
-#### Refflat genes [R]
+#### Refflat genes <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 
-#### Ribosomal genes [R]
+#### Ribosomal genes <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 
 
 ## Bisulfite specific
@@ -347,11 +347,7 @@ print("hello world!")
 </p>
 </details>
 
-#### Illumina adapters [B]
+#### Illumina adapters <abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr>
 
-#### QC annotation files [B]
-
-
- 
-
+#### QC annotation files <abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr>
 
