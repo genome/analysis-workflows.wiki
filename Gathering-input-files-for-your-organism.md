@@ -133,6 +133,13 @@ mkdir -p $BASEDIR/rna_seq_annotation
 cd $BASEDIR/rna_seq_annotation
 wget ftp://ftp.ensembl.org/pub/release-95/gtf/homo_sapiens/Homo_sapiens.GRCh38.95.gtf.gz
 gunzip Homo_sapiens.GRCh38.95.gtf.gz```
+The reference uses "chr" prefixes (chr1, chr2, chr3), while the Ensembl gtf does not (1, 2, 3), so we need to convert the gtf: 
+
+```cd $BASEDIR
+wget https://raw.githubusercontent.com/chrisamiller/convertEnsemblGTF/master/convertEnsemblGTF.pl
+mv $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig
+perl convertEnsemblGTF.pl $BASEDIR/reference/all_sequences.fa.dict $BASEDIR/VEP_cache/homo_sapiens/95_GRCh38/chr_synonyms.txt 
+$BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig >$BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf && rm -f $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig
 </p>
 </details>
 <details><summary>mouse</summary>
