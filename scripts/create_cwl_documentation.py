@@ -20,7 +20,7 @@ for subfolder in ['pipelines', 'subworkflow']:
         r = requests.get(file_url)
         content = yaml.load(r.content, Loader=yaml.FullLoader)
 
-        mdFile = MdUtils(file_name=os.path.join("..", filename), title='Documentation for {}'.format(filename))
+        mdFile = MdUtils(file_name=os.path.join("..", "{}_{}".format(subfolder, filename)), title='Documentation for {}'.format(filename))
 
         mdFile.new_paragraph("**This page is auto-generated. Do not edit.**")
 
