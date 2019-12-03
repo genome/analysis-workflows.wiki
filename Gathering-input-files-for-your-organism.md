@@ -72,8 +72,9 @@ java -jar picard.jar CreateSequenceDictionary R=$BASEDIR/reference_genome/all_se
 
 ## Aligner indices
 #### bwa mem index [A][G][S]
+
 <details><summary>human or mouse</summary>
-<p> From docker image: `mgibio/alignment_helper-cwl:1.0.0`
+<p>From docker image: `mgibio/alignment_helper-cwl:1.0.0`
 
 ```
 mkdir -p $BASEDIR/aligner_indices/bwamem_0.7.15 
@@ -86,19 +87,47 @@ done
 
 </p>
 </details>
-<details><summary>mouse</summary>
-<p>
 
-```python
-print("hello world!")
+#### STAR-fusion index [R]
+(sridhar)
+
+#### HISAT Index (for older pipeline versions only) [R]
+
+<details><summary>human or mouse</summary>
+<p> NOTE - if you're just updating the ensembl build and not the reference, you can skip this step and copy the other index over - it is not dependent on the transcriptome, only the genome. 
+
+From docker image: `mgibio/rnaseq`
+
+```
+mkdir -p $BASEDIR/aligner_indices/hisat_2.1.0
+cd $BASEDIR/aligner_indices/hisat_2.1.0
+for i in all_sequences.fa all_sequences.fa.fai all_sequences.dict all_sequences.genome;do 
+    ln -s $BASEDIR/reference_genome/$i .
+done
+echo "This is a placeholder file to pass to CWL to refer to all the index files and be a parameter to HISAT2." >GRCm38
+/opt/hisat2/hisat2.1.0/hisat2-build -p 8 all_sequences.fa GRCm38"
+```
+</p>
+</details>
+
+#### biscuit index [B]
+
+<details><summary>human or mouse</summary>
+<p>From docker image: `mgibio/biscuit:0.3.8`
+
+```
+mkdir -p $BASEDIR/aligner_indices/biscuit_0.3.8
+cd $BASEDIR/aligner_indices/biscuit_0.3.8
+for i in all_sequences.fa all_sequences.fa.fai all_sequences.dict all_sequences.genome;do 
+    ln -s $BASEDIR/reference_genome/$i .
+done
+/usr/bin/biscuit all_sequences.fa"
 ```
 
 </p>
 </details>
 
-
-
-## Known Variants - these are all human-only
+## Known Variants (these are all human-only)
 
 #### Mills
 
@@ -124,7 +153,7 @@ wget -o $BASEDIR/known_variants/somalier_GRCh38.vcf.gz https://github.com/brentp
 </p>
 </details>
 
-## Ensembl annotation files
+## Ensembl/VEP annotation files
 
 #### VEP cache [R][S][G]
 <details><summary>human</summary>
@@ -207,7 +236,6 @@ wget -o $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.gz ftp://ftp
 </details>
 ## Other Transcriptome files
 
-#### STAR-fusion indices [R]
 
 #### Kallisto transcriptome index [R]
 
@@ -217,12 +245,9 @@ wget -o $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.gz ftp://ftp
 
 #### Ribosomal genes [R]
 
-#### HISAT Index (for older pipeline versions only) [R]
-
 
 ## Bisulfite specific
 
-#### biscuit index [B]
 <details><summary>human</summary>
 <p>
 
