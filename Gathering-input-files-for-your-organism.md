@@ -18,55 +18,70 @@ Before running any snippets, make a directory where you'd like this cache to be 
 
 ## Reference genome 
 #### fasta [A][G][S][R][B]
-<details>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<summary>human</summary>
+<details><summary>human</summary>
 <p>
-
-```python
-print("hello world!")
+Note that we used a slightly modified version of the GRCh38 reference which N-masks a single contig. That contig contained a duplication of the U2AF1 gene locus, resulting in multi-mapping and loss of variant calls in that important cancer gene.  The coordinate system is preserved and alignments should be otherwise unaffected.
+```wget -o $BASEDIR/reference_genome/all_sequences.fa ...
 ```
 
 </p>
 </details>
-<details>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<summary>mouse</summary>
+<details><summary>mouse</summary>
 <p>
 
-```python
-print("hello world!")
+```wget -o $BASEDIR/reference_genome/all_sequences.fa ...
 ```
 
 </p>
 </details>
 
 #### fasta index [A][G][S][R][B]
-<details><summary>human</summary>
+<details><summary>human or mouse</summary>
 <p>
+From docker image `mgibio/samtools-cwl:1.0.0`
 
-```python
-print("hello world!")
 ```
-
-</p>
-</details>
-<details><summary>mouse</summary>
-<p>
-
-```python
-print("hello world!")
+/opt/samtools/bin/samtools faidx $BASEDIR/reference_genome/all_sequences.fa
 ```
 
 </p>
 </details>
 
 #### Sequence dictionary
+<details><summary>human or mouse</summary>
+<p>
+From docker image mgibio/picard-cwl:2.18.1
 
-#### Contig lengths
+```
+java -jar picard.jar CreateSequenceDictionary R=$BASEDIR/reference_genome/all_sequences.fa O=$BASEDIR/reference_genome/all_sequences.fa.dict
+```
 
-#### bwa-mem index [A][G][S]
-<details><summary>human</summary>
+</p>
+</details>
+
+#### Contig lengths [B]
+<details><summary>human or mouse</summary>
 <p>
 
-```python
-print("hello world!")
+```
+ perl -ne 'print "$1\t$2\n" if $_ =~ /SN:([^\s]+).+LN:(\d+)/' $BASEDIR/reference_genome/all_sequences.dict >$BASEDIR/reference_genome/all_sequences.genome
+```
+
+</p>
+</details>
+
+## Aligner indices
+#### bwa mem index [A][G][S]
+<details><summary>human or mouse</summary>
+<p> From docker image: `mgibio/alignment_helper-cwl:1.0.0`
+
+```
+mkdir -p $BASEDIR/aligner_indices/bwamem_0.7.15 
+cd $BASEDIR/aligner_indices/bwamem_0.7.15
+for i in all_sequences.fa all_sequences.fa.fai all_sequences.dict all_sequences.genome;do 
+    ln -s $BASEDIR/reference_genome/$i .
+done
+/usr/local/bin/bwa index all_sequences.fa
 ```
 
 </p>
@@ -83,7 +98,7 @@ print("hello world!")
 
 
 
-## Known Variants
+## Known Variants - these are all human-only
 
 #### Mills
 
@@ -93,9 +108,21 @@ print("hello world!")
 
 #### omni vcf
 
-#### DoCM cancer variants
+#### DoCM cancer variants 
 
-#### Common SNPs for somalier concordance
+#### Gnomad population frequencies [G][S]
+(Alex P) 
+
+#### Common SNPs for somalier concordance [S]
+<details><summary>human</summary>
+<p>
+
+```
+wget -o $BASEDIR/known_variants/somalier_GRCh38.vcf.gz https://github.com/brentp/somalier/files/3412456/sites.hg38.vcf.gz
+```
+
+</p>
+</details>
 
 ## Ensembl annotation files
 
