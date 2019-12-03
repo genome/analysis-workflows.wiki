@@ -1,4 +1,4 @@
-There are dozens of input files needed for these pipelines.  These include things like reference genomes, aligner indices, gene annotations, and known variants.   This guide aims to be a comprehensive walkthrough of where to find those files and/or how to create them. Code snippets will be included for both mouse and human.  (We welcome contributions of additional species)
+There are dozens of input files needed for these pipelines.  These include things like reference genomes, aligner indices, gene annotations, and known variants.   This guide aims to be a comprehensive walkthrough of where to find those files and/or how to create them. Code snippets are included for both mouse and human, using GRCh38/GRCm38 and Ensembl version 95.  (We welcome contributions of additional species)
 
 If you just want to grab a pre-built blob containing all of these files, visit the links below
 (work in progress)
@@ -93,7 +93,16 @@ print("hello world!")
 ## Ensembl annotation files
 
 #### VEP cache [R][S][G]
+<details><summary>human</summary>
+<p>Select the most recent docker image from your desired VEP version here:
+https://hub.docker.com/r/ensemblorg/ensembl-vep/tags
+```
+#python
+print("hello world!")
+```
 
+</p>
+</details>
 #### Genes/Transcripts GTF [R]
 
 #### Transcriptome cDNA reference [R]
