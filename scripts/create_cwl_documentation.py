@@ -22,7 +22,7 @@ for subfolder in ['pipelines', 'subworkflows']:
         r = requests.get(file_url)
         content = yaml.load(r.content, Loader=yaml.FullLoader)
 
-        mdFile = MdUtils(file_name=os.path.join("..", "{}_{}".format(subfolder, filename)), title='Documentation for {}'.format(filename))
+        mdFile = MdUtils(file_name=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "{}_{}".format(subfolder, filename)), title='Documentation for {}'.format(filename))
 
         mdFile.new_paragraph("**This page is auto-generated. Do not edit.**")
 
@@ -61,7 +61,7 @@ for subfolder in ['pipelines', 'subworkflows']:
         mdFile.create_md_file()
 
 for (subfolder, files) in filelist.items():
-    mdFile = MdUtils(file_name=os.path.join("..", subfolder), title='List of {} CWLs'.format(subfolder))
+    mdFile = MdUtils(file_name=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", subfolder), title='List of {} CWLs'.format(subfolder))
 
     mdFile.new_paragraph("**This list is auto-generated. Do not edit.**")
     mdFile.new_paragraph()
