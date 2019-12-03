@@ -21,7 +21,9 @@ Before running any snippets, make a directory where you'd like this cache to be 
 <details><summary>human</summary>
 <p>
 Note that we used a slightly modified version of the GRCh38 reference which N-masks a single contig. That contig contained a duplication of the U2AF1 gene locus, resulting in multi-mapping and loss of variant calls in that important cancer gene.  The coordinate system is preserved and alignments should be otherwise unaffected.
-```wget -O $BASEDIR/reference_genome/all_sequences.fa ...
+
+```
+wget -O $BASEDIR/reference_genome/all_sequences.fa ...
 ```
 
 </p>
@@ -29,7 +31,8 @@ Note that we used a slightly modified version of the GRCh38 reference which N-ma
 <details><summary>mouse</summary>
 <p>
 
-```wget -O $BASEDIR/reference_genome/all_sequences.fa ...
+```
+wget -O $BASEDIR/reference_genome/all_sequences.fa ...
 ```
 
 </p>
@@ -50,7 +53,7 @@ From docker image `mgibio/samtools-cwl:1.0.0`
 #### Sequence dictionary
 <details><summary>human or mouse</summary>
 <p>
-From docker image mgibio/picard-cwl:2.18.1
+From docker image `mgibio/picard-cwl:2.18.1`
 
 ```
 java -jar picard.jar CreateSequenceDictionary R=$BASEDIR/reference_genome/all_sequences.fa O=$BASEDIR/reference_genome/all_sequences.fa.dict
