@@ -57,6 +57,10 @@ print("hello world!")
 </p>
 </details>
 
+#### Sequence dictionary
+
+#### Contig lengths
+
 #### bwa-mem index [A][G][S]
 <details><summary>human</summary>
 <p>
@@ -97,21 +101,23 @@ print("hello world!")
 
 #### VEP cache [R][S][G]
 <details><summary>human</summary>
-<p>Make a temporary directory for the outputs. Select the most recent [docker image from your desired ensembl version](https://hub.docker.com/r/ensemblorg/ensembl-vep/tags).  Our current release uses `ensemblorg/ensembl-vep:release_95.0`
-Inside that container, run the following, substituting your desired directory:
+<p>Select the most recent [docker image from your desired ensembl version](https://hub.docker.com/r/ensemblorg/ensembl-vep/tags).  Our current release uses `ensemblorg/ensembl-vep:release_95.0`
+Inside that container, run the following (mount the appropriate volumes if needed):
 
 ```
-/usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR <temp_dir> --AUTO cf --SPECIES homo_sapiens --ASSEMBLY GRCh38
+mkdir $BASEDIR/VEP_cache
+/usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR $BASEDIR/VEP_cache --AUTO cf --SPECIES homo_sapiens --ASSEMBLY GRCh38
 ```
 
 If for some reason the desired cache version and docker image version in use do not match, add `--CACHE_VERSION <version>`
 </p>
 </details>
 <details><summary>mouse</summary>
-<p>Make a temporary directory for the outputs. Select the most recent [docker image from your desired ensembl version](https://hub.docker.com/r/ensemblorg/ensembl-vep/tags).  Our current release uses `ensemblorg/ensembl-vep:release_95.0`
-Inside that container, run the following, substituting your desired directory:
+<p>Select the most recent [docker image from your desired ensembl version](https://hub.docker.com/r/ensemblorg/ensembl-vep/tags).  Our current release uses `ensemblorg/ensembl-vep:release_95.0`
+Inside that container, run the following (mount the appropriate volumes if needed):
 
 ```
+mkdir $BASEDIR/VEP_cache
 /usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR <temp_dir> --AUTO cf --SPECIES mus_musculus --ASSEMBLY GRCm38
 ```
 
@@ -120,6 +126,15 @@ If for some reason the desired cache version and docker image version in use do 
 </details>
 
 #### Genes/Transcripts GTF [R]
+<details><summary>human</summary>
+<p>
+```
+mkdir -p $BASEDIR/rna_seq_annotation
+cd $BASEDIR/rna_seq_annotation
+wget ftp://ftp.ensembl.org/pub/release-95/gtf/homo_sapiens/Homo_sapiens.GRCh38.95.gtf.gz
+gunzip Homo_sapiens.GRCh38.95.gtf.gz```
+</p>
+</details>
 <details><summary>mouse</summary>
 <p>
 ```
