@@ -1,0 +1,27 @@
+
+Documentation for gatk_haplotypecaller_iterator.cwl
+===================================================
+
+
+**This page is auto-generated. Do not edit.**
+# Overview
+
+
+scatter GATK HaplotypeCaller over intervals
+# Inputs
+
+|Name|Label|Description|Type|Secondary Files|
+| :--- | :--- | :--- | :--- | :--- |
+|reference|||['string', 'File']|['.fai', '^.dict']|
+|bam|||File|['^.bai']|
+|emit_reference_confidence|||string||
+|gvcf_gq_bands|||string[]||
+|intervals|||{'type': 'array', 'items': {'type': 'array', 'items': 'string'}}||
+|dbsnp_vcf|||File?|['.tbi']|
+|contamination_fraction|||string?||
+
+# Outputs
+
+|Name|Label|Description|Type|Secondary Files|
+| :--- | :--- | :--- | :--- | :--- |
+|gvcf|||File[]|['.tbi']|

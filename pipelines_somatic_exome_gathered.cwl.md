@@ -1,0 +1,72 @@
+
+Documentation for somatic_exome_gathered.cwl
+============================================
+
+
+**This page is auto-generated. Do not edit.**
+# Overview
+
+
+gathered exome alignment and somatic variant detection
+# Inputs
+
+|Name|Label|Description|Type|Secondary Files|
+| :--- | :--- | :--- | :--- | :--- |
+|reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa', '.index']|
+|tumor_sequence|||../types/sequence_data.yml#sequence_data[]||
+|tumor_cram_name|||string?||
+|normal_sequence|||../types/sequence_data.yml#sequence_data[]||
+|normal_cram_name|||string?||
+|mills|||File|['.tbi']|
+|known_indels|||File|['.tbi']|
+|dbsnp_vcf|||File|['.tbi']|
+|bqsr_intervals|||string[]||
+|bait_intervals|||File||
+|target_intervals|||File||
+|per_base_intervals|||../types/labelled_file.yml#labelled_file[]||
+|per_target_intervals|||../types/labelled_file.yml#labelled_file[]||
+|summary_intervals|||../types/labelled_file.yml#labelled_file[]||
+|omni_vcf|||File|['.tbi']|
+|picard_metric_accumulation_level|||string||
+|qc_minimum_mapping_quality|||int?||
+|qc_minimum_base_quality|||int?||
+|interval_list|||File||
+|cosmic_vcf|||File?|['.tbi']|
+|panel_of_normals_vcf|||File?|['.tbi']|
+|strelka_cpu_reserved|||int?||
+|mutect_scatter_count|||int||
+|mutect_artifact_detection_mode|||boolean||
+|mutect_max_alt_allele_in_normal_fraction|||float?||
+|mutect_max_alt_alleles_in_normal_count|||int?||
+|varscan_strand_filter|||int?||
+|varscan_min_coverage|||int?||
+|varscan_min_var_freq|||float?||
+|varscan_p_value|||float?||
+|varscan_max_normal_freq|||float?||
+|pindel_insert_size|||int||
+|docm_vcf|||File|['.tbi']|
+|filter_docm_variants|||boolean?||
+|vep_cache_dir|||string?||
+|vep_ensembl_assembly||genome assembly to use in vep. Examples: GRCh38 or GRCm38|string||
+|vep_ensembl_version||ensembl version - Must be present in the cache directory. Example: 95|string||
+|vep_ensembl_species||ensembl species - Must be present in the cache directory. Examples: homo_sapiens or mus_musculus|string||
+|synonyms_file|||File?||
+|annotate_coding_only|||boolean?||
+|hgvs_annotation|||boolean?||
+|vep_pick|||['null', {'type': 'enum', 'symbols': ['pick', 'flag_pick', 'pick_allele', 'per_gene', 'pick_allele_gene', 'flag_pick_allele', 'flag_pick_allele_gene']}]||
+|cle_vcf_filter|||boolean||
+|variants_to_table_fields|||string[]||
+|variants_to_table_genotype_fields|||string[]||
+|vep_to_table_fields|||string[]||
+|vep_custom_annotations||custom type, check types directory for input format|../types/vep_custom_annotation.yml#vep_custom_annotation[]||
+|output_dir|||string||
+|somalier_vcf|||File||
+|tumor_sample_name|||string||
+|normal_sample_name|||string||
+|known_variants||Previously discovered variants to be flagged in this pipelines's output vcf|File?|['.tbi']|
+
+# Outputs
+
+|Name|Label|Description|Type|Secondary Files|
+| :--- | :--- | :--- | :--- | :--- |
+|final_outputs|||string[]||
