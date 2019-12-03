@@ -6,7 +6,7 @@ import os
 
 api_url = "https://api.github.com/repos/genome/analysis-workflows/contents/definitions"
 
-for subfolder in ['pipelines', 'subworkflow']:
+for subfolder in ['pipelines', 'subworkflows']:
     url = os.path.join(api_url, subfolder)
     r = requests.get(url)
     content = yaml.load(r.content, Loader=yaml.FullLoader)
