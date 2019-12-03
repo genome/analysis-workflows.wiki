@@ -145,16 +145,54 @@ wget ...
 
 #### known_indels
 
+<details><summary>human</summary>
+(description?)
+<p>
+
+```
+wget -O $BASEDIR/known_variants/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz
+wget -O $BASEDIR/known_variants/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz.tbi ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz.tbi
+```
+
+</p>
+</details>
+
 #### dbSNP
 
+<details><summary>human</summary>
+<p>
+
+```
+wget -O $BASEDIR/known_variants/dbsnp_146.hg38.vcf.gz ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/dbsnp_146.hg38.vcf.gz
+wget -O $BASEDIR/known_variants/dbsnp_146.hg38.vcf.gz.tbi ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/dbsnp_146.hg38.vcf.gz.tbi
+```
+
+</p>
+</details>
+
 #### omni vcf
+
+<details><summary>human</summary>
+(description?)
+<p>
+
+```
+wget -O $BASEDIR/known_variants/1000G_omni2.5.hg38.vcf.gz ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/1000G_omni2.5.hg38.vcf.gz
+wget -O $BASEDIR/known_variants/1000G_omni2.5.hg38.vcf.gz.tbi ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/1000G_omni2.5.hg38.vcf.gz.tbi
+```
+
+</p>
+</details>
 
 #### DoCM cancer variants 
 <details><summary>human</summary>
 <p>
+Variants from the [Database of Canonical Mutations](http://docm.info) used for hotspot checking in somatic pipelines
 
-```wget -O $BASEDIR/known_variants/docm.vcf "http://www.docm.info/api/v1/variants.vcf?undefined=&version=Current+(3.2)&mutation_types=&genes=&publications=&batches=&diseases=&tags=&amino_acids=&chromosomes=&position_start=&position_stop="
 ```
+wget -O $BASEDIR/known_variants/docm.vcf "http://www.docm.info/api/v1/variants.vcf?undefined=&version=Current+(3.2)&mutation_types=&genes=&publications=&batches=&diseases=&tags=&amino_acids=&chromosomes=&position_start=&position_stop="
+```
+
 </p>
 </details>
 
