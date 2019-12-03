@@ -20,6 +20,8 @@ for file_hash in content:
 
     mdFile = MdUtils(file_name=os.path.join("..", filename), title='Documentation for {}'.format(filename))
 
+    mdFile.new_paragraph("**This page is auto-generated. Do not edit.**")
+
     mdFile.new_header(level=1, title="Inputs")
     input_docs = ["Name", "Label", "Description", "Type", "Secondary Files"]
     column_length = len(input_docs)
