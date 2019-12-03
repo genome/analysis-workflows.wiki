@@ -13,6 +13,9 @@ To create them yourself, follow the links below, each labelled with key pipeline
 * [B] - Bisulfite
 * [C] - Single cell RNAseq
 
+Before running any snippets, make a directory where you'd like this cache to be stored, and set the `BASEDIR` variable to point to it:
+```BASEDIR=/path/to/annotation_data_grch38_ens95```
+
 ## Reference genome 
 #### fasta [A][G][S][R][B]
 <details>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<summary>human</summary>
@@ -117,6 +120,15 @@ If for some reason the desired cache version and docker image version in use do 
 </details>
 
 #### Genes/Transcripts GTF [R]
+<details><summary>mouse</summary>
+<p>
+```
+mkdir -p $BASEDIR/rna_seq_annotation
+cd $BASEDIR/rna_seq_annotation
+wget ftp://ftp.ensembl.org/pub/release-95/gtf/mus_musculus/Mus_musculus.GRCm38.95.gtf.gz
+gunzip Mus_musculus.GRCm38.95.gtf.gz```
+</p>
+</details>
 
 #### Transcriptome cDNA reference [R]
 
