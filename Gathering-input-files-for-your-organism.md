@@ -152,16 +152,32 @@ $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig >$BASEDIR/rna_seq_an
 
 ```
 mkdir -p $BASEDIR/rna_seq_annotation
-cd $BASEDIR/rna_seq_annotation
-wget ftp://ftp.ensembl.org/pub/release-95/gtf/mus_musculus/Mus_musculus.GRCm38.95.gtf.gz
-gunzip Mus_musculus.GRCm38.95.gtf.gz
+wget ftp://ftp.ensembl.org/pub/release-95/gtf/mus_musculus/Mus_musculus.GRCm38.95.gtf.gz -o $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz
 ```
 
 </p>
 </details>
 
 #### Transcriptome cDNA reference [R]
+<details><summary>human</summary>
+<p>
+Note that we're not going to convert these coordinates from [1,2,3] to [chr1,chr2,chr3], since Kallisto doesn't include coordinates in it's output.  If pseudobams from kallisto are desired, that conversion would need to be done.
 
+```
+wget -o $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.cdna.all.fa.gz http://ftp.ensembl.org/pub/release-95/fasta/homo_sapiens/cdna/Homo_sapiens.GRCh38.cdna.all.fa.gz
+```
+
+</p>
+</details>
+<details><summary>mouse</summary>
+<p>
+
+```
+wget -o $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.gz ftp://ftp.ensembl.org/pub/release-95/fasta/mus_musculus/cdna/Mus_musculus.GRCm38.cdna.all.fa.gz
+```
+
+</p>
+</details>
 ## Other Transcriptome files
 
 #### STAR-fusion indices [R]
