@@ -221,7 +221,7 @@ wget -O $BASEDIR/known_variants/somalier_GRCh38.vcf.gz https://github.com/brentp
 Inside that container, run the following (mount the appropriate volumes if needed):
 
 ```
-mkdir $BASEDIR/VEP_cache
+mkdir $BASEDIR/vep_cache
 /usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR $BASEDIR/VEP_cache --AUTO cf --SPECIES homo_sapiens --ASSEMBLY GRCh38
 ```
 
@@ -233,7 +233,7 @@ If for some reason the desired cache version and docker image version in use do 
 Inside that container, run the following (mount the appropriate volumes if needed):
 
 ```
-mkdir $BASEDIR/VEP_cache
+mkdir $BASEDIR/vep_cache
 /usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR <temp_dir> --AUTO cf --SPECIES mus_musculus --ASSEMBLY GRCm38
 ```
 
@@ -257,7 +257,7 @@ The reference uses "chr" prefixes (chr1, chr2, chr3), while the Ensembl gtf does
 ```cd $BASEDIR/rna_seq_annotation/
 wget https://raw.githubusercontent.com/chrisamiller/convertEnsemblGTF/master/convertEnsemblGTF.pl
 mv $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig
-perl convertEnsemblGTF.pl $BASEDIR/reference/all_sequences.fa.dict $BASEDIR/VEP_cache/homo_sapiens/95_GRCh38/chr_synonyms.txt 
+perl convertEnsemblGTF.pl $BASEDIR/reference/all_sequences.fa.dict $BASEDIR/vep_cache/homo_sapiens/95_GRCh38/chr_synonyms.txt 
 $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig >$BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf && rm -f $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig
 ```
 
@@ -298,6 +298,26 @@ wget -O $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.gz ftp://ftp
 
 
 #### Kallisto transcriptome index [R]
+<details><summary>human</summary>
+<p>
+From docker image `mgibio/rnaseq`
+
+```
+kallisto index -i $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.kallisto.idx $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.gz"
+
+```
+
+</p>
+</details>
+<details><summary>mouse</summary>
+<p>
+
+```
+kallisto index -i $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.cdna.all.fa.kallisto.idx $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.cdna.all.fa.gz"
+```
+
+</p>
+</details>
 
 #### Kallisto gene translation table [R]
 
