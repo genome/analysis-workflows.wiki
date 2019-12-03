@@ -6,12 +6,12 @@ If you just want to grab a pre-built blob containing all of these files, visit t
 To create them yourself, follow the links below, each labelled with key pipelines for which they're needed (or access all snippets in one large script here:  human   mouse)
 
 (make these pretty colored squares)
-A - Alignment
-G - Germline variant calling
-S - Somatic variant calling (exome/WGS)
-R - RNAseq (bulk)
-B - Bisulfite
-C - Single cell RNAseq
+* [A] - Alignment
+* [G] - Germline variant calling
+* [S] - Somatic variant calling (exome/WGS)
+* [R] - RNAseq (bulk)
+* [B] - Bisulfite
+* [C] - Single cell RNAseq
 
 ## Reference genome 
 #### fasta [A][G][S][R][B]
@@ -74,25 +74,19 @@ print("hello world!")
 </p>
 </details>
 
-#### biscuit index [B]
-<details><summary>human</summary>
-<p>
 
-```python
-print("hello world!")
-```
 
-</p>
-</details>
-<details><summary>mouse</summary>
-<p>
+## Known Variants
 
-```python
-print("hello world!")
-```
+#### Mills
 
-</p>
-</details>
+#### known_indels
+
+#### dbSNP
+
+#### omni vcf
+
+#### DoCM cancer variants
 
 ## Ensembl annotation files
 
@@ -117,5 +111,33 @@ print("hello world!")
 #### HISAT Index (for older pipeline versions only) [R]
 
 
+## Bisulfite specific
+
+#### biscuit index [B]
+<details><summary>human</summary>
+<p>
+
+```python
+print("hello world!")
+```
+
+</p>
+</details>
+<details><summary>mouse</summary>
+<p>
+
+```python
+print("hello world!")
+```
+
+</p>
+</details>
+
+#### Illumina adapters [B]
+
+#### QC annotation files [B]
+
+
+ 
 
 
