@@ -1,0 +1,44 @@
+import requests
+import yaml
+from collections import defaultdict
+from mdutils.mdutils import MdUtils
+import os
+
+api_url = "https://api.github.com/repos/genome/analysis-workflows/contents/definitions"
+pipelines_url = os.path.join(api_url, "pipelines")
+r = requests.get(pipelines_url)
+content = yaml.load(r.content, Loader=yaml.FullLoader)
+
+for file_hash in content:
+    filename = file_hash['name']
+    if not filename.endswith('.cwl'):
+        continue
+    file_url = file_hash['download_url']
+
+    r = requests.get(file_url)
+    content = yaml.load(r.content, Loader=yaml.FullLoader)
+
+    mdFile = MdUtils(file_name=os.path.join("..", filename), title='Documentation for {}'.format(filename))
+
+    mdFile.new_header(level=1, title="Inputs")
+    input_docs = ["Name", "Label", "Description", "Type", "Secondary Files"]
+    column_length = len(input_docs)
+    for (input_name, definitions) in content['inputs'].items():
+        try:
+            definitions = defaultdict(lambda: "", definitions)
+        except:
+            type = definitions
+            definitions = defaultdict(lambda: "")
+            definitions['type'] = type
+        input_docs.extend([input_name, definitions['label'], definitions['doc'], str(definitions['type']), str(definitions['secondaryFiles'])])
+    mdFile.new_table(columns=column_length, rows=int(len(input_docs)/column_length), text=input_docs, text_align="left")
+
+    mdFile.new_header(level=1, title="Outputs")
+    output_docs = ["Name", "Label", "Description", "Type", "Secondary Files"]
+    column_length = len(output_docs)
+    for (output_name, definitions) in content['outputs'].items():
+        definitions = defaultdict(lambda: "", definitions)
+        output_docs.extend([output_name, definitions['label'], definitions['doc'], str(definitions['type']), str(definitions['secondaryFiles'])])
+    mdFile.new_table(columns=column_length, rows=int(len(output_docs)/column_length), text=output_docs, text_align="left")
+
+    mdFile.create_md_file()
