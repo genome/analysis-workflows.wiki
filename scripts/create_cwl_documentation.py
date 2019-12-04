@@ -24,14 +24,15 @@ def parse_file(file_url):
 
 def generate_pipelines_and_subworkflows_documentation():
     filelist = {'pipelines': [], 'subworkflows': []}
-    for subfolder in ['pipelines', 'subworkflows']:
+    for subfolder in filelist.keys():
         for (filename, file_url) in get_file_list_of_folder(subfolder):
             if not filename.endswith('.cwl'):
                 continue
 
             content = parse_file(file_url)
 
-            mdFile = MdUtils(file_name=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "{}_{}".format(subfolder, filename)), title='Documentation for {}'.format(filename))
+            output_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "{}_{}".format(subfolder, filename))
+            mdFile = MdUtils(file_name=output_file, title='Documentation for {}'.format(filename))
 
             mdFile.new_paragraph("**This page is auto-generated. Do not edit.**")
 
@@ -46,29 +47,34 @@ def generate_pipelines_and_subworkflows_documentation():
                 mdFile.new_header(level=1, title="Introduction")
                 mdFile.new_paragraph(content['doc'])
 
-            mdFile.new_header(level=1, title="Inputs")
-            input_docs = ["Name", "Label", "Description", "Type", "Secondary Files"]
-            column_length = len(input_docs)
-            for (input_name, definitions) in content['inputs'].items():
-                try:
-                    definitions = defaultdict(lambda: "", definitions)
-                except:
-                    type = definitions
-                    definitions = defaultdict(lambda: "")
-                    definitions['type'] = type
-                input_docs.extend([input_name, definitions['label'], definitions['doc'], str(definitions['type']), str(definitions['secondaryFiles'])])
-            mdFile.new_table(columns=column_length, rows=int(len(input_docs)/column_length), text=input_docs, text_align="left")
-
-            mdFile.new_header(level=1, title="Outputs")
-            output_docs = ["Name", "Label", "Description", "Type", "Secondary Files"]
-            column_length = len(output_docs)
-            for (output_name, definitions) in content['outputs'].items():
-                definitions = defaultdict(lambda: "", definitions)
-                output_docs.extend([output_name, definitions['label'], definitions['doc'], str(definitions['type']), str(definitions['secondaryFiles'])])
-            mdFile.new_table(columns=column_length, rows=int(len(output_docs)/column_length), text=output_docs, text_align="left")
+            generate_inputs_table(content, mdFile)
+            generate_outputs_table(content, mdFile)
 
             mdFile.create_md_file()
     return filelist
+
+def generate_inputs_table(content, mdFile):
+    mdFile.new_header(level=1, title="Inputs")
+    input_docs = ["Name", "Label", "Description", "Type", "Secondary Files"]
+    column_length = len(input_docs)
+    for (input_name, definitions) in content['inputs'].items():
+        try:
+            definitions = defaultdict(lambda: "", definitions)
+        except:
+            type = definitions
+            definitions = defaultdict(lambda: "")
+            definitions['type'] = type
+        input_docs.extend([input_name, definitions['label'], definitions['doc'], str(definitions['type']), str(definitions['secondaryFiles'])])
+    mdFile.new_table(columns=column_length, rows=int(len(input_docs)/column_length), text=input_docs, text_align="left")
+
+def generate_outputs_table(content, mdFile):
+    mdFile.new_header(level=1, title="Outputs")
+    output_docs = ["Name", "Label", "Description", "Type", "Secondary Files"]
+    column_length = len(output_docs)
+    for (output_name, definitions) in content['outputs'].items():
+        definitions = defaultdict(lambda: "", definitions)
+        output_docs.extend([output_name, definitions['label'], definitions['doc'], str(definitions['type']), str(definitions['secondaryFiles'])])
+    mdFile.new_table(columns=column_length, rows=int(len(output_docs)/column_length), text=output_docs, text_align="left")
 
 def generate_index_files(filelist):
     for (subfolder, files) in filelist.items():
@@ -85,7 +91,6 @@ def generate_index_files(filelist):
         mdFile.new_table(columns=2, rows=int(len(cwl_list)/2), text=cwl_list, text_align="left")
 
         mdFile.create_md_file()
-
 
 if __name__ == '__main__':
     main()
