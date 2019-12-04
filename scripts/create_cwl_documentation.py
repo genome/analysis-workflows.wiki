@@ -55,6 +55,9 @@ def generate_pipelines_and_subworkflows_documentation():
             generate_inputs_table(content, mdFile)
             generate_outputs_table(content, mdFile)
 
+            if subfolder != 'tools':
+                generate_steps_table(content, mdFile, subfolder)
+
             mdFile.create_md_file()
             filelist[subfolder].append((filename, label, docker_requirement))
     return filelist
@@ -97,6 +100,29 @@ def generate_outputs_table(content, mdFile):
         definitions = defaultdict(lambda: "", definitions)
         output_docs.extend([output_name, definitions['label'], definitions['doc'], str(definitions['type']), str(definitions['secondaryFiles'])])
     mdFile.new_table(columns=column_length, rows=int(len(output_docs)/column_length), text=output_docs, text_align="left")
+
+def generate_steps_table(content, mdFile, subfolder):
+    mdFile.new_header(level=1, title="Steps")
+    steps_docs = ["Name", "CWL Run"]
+    column_length = len(steps_docs)
+    for (output_name, definitions) in content['steps'].items():
+        cwl = definitions['run']
+        if type(cwl) == str:
+            parts = cwl.split("/")
+            if len(parts) == 1:
+                target_folder = subfolder
+            elif len(parts) == 3:
+                target_folder = parts[1]
+                cwl = parts[2]
+            else:
+                raise Exception("run target {} of step {} cannot be parsed".format(cwl, output_name))
+            cwl_path = os.path.join(target_folder, cwl)
+            documentation_filename = "{}_{}".format(target_folder, cwl)
+            documentation_filepath = os.path.join("https://github.com/genome/analysis-workflows/wiki/", documentation_filename)
+            steps_docs.extend([output_name, "[{}]({})".format(cwl_path, documentation_filepath)])
+        else:
+            steps_docs.extend([output_name, ""])
+    mdFile.new_table(columns=column_length, rows=int(len(steps_docs)/column_length), text=steps_docs, text_align="left")
 
 def generate_index_files(filelist):
     for (subfolder, files) in filelist.items():
