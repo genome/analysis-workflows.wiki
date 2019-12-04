@@ -23,7 +23,7 @@ def parse_file(file_url):
     return yaml.load(r.content, Loader=yaml.FullLoader)
 
 def generate_pipelines_and_subworkflows_documentation():
-    filelist = {'pipelines': [], 'subworkflows': []}
+    filelist = {'pipelines': [], 'subworkflows': [], 'tools': []}
     for subfolder in filelist.keys():
         for (filename, file_url) in get_file_list_of_folder(subfolder):
             if not filename.endswith('.cwl'):
@@ -39,19 +39,41 @@ def generate_pipelines_and_subworkflows_documentation():
             if 'label' in content:
                 mdFile.new_header(level=1, title="Overview")
                 mdFile.new_paragraph(content['label'])
-                filelist[subfolder].append((filename, content['label']))
+                label = content['label']
             else:
-                filelist[subfolder].append((filename, ""))
+                label = ""
 
             if 'doc' in content:
                 mdFile.new_header(level=1, title="Introduction")
                 mdFile.new_paragraph(content['doc'])
 
+            if subfolder == 'tools':
+                docker_requirement = generate_docker_requirement_documentation(content, mdFile)
+            else:
+                docker_requirement = ""
+
             generate_inputs_table(content, mdFile)
             generate_outputs_table(content, mdFile)
 
             mdFile.create_md_file()
+            filelist[subfolder].append((filename, label, docker_requirement))
     return filelist
+
+def generate_docker_requirement_documentation(content, mdFile):
+    requirements = content['requirements']
+    docker_requirement = ""
+    if type(requirements) == list:
+        docker_requirements = list(filter(lambda requirement: requirement['class'] == 'DockerRequirement', requirements))
+        if len(docker_requirements) > 0:
+            docker_requirement = docker_requirements[0]['dockerPull']
+    elif type(requirements) == dict:
+        if 'DockerRequirement' in requirements:
+            docker_requirement = requirements['DockerRequirement']['dockerPull']
+
+    if docker_requirement != "":
+        mdFile.new_header(level=1, title="Docker Requirement")
+        mdFile.new_paragraph(docker_requirement)
+    return docker_requirement
 
 def generate_inputs_table(content, mdFile):
     mdFile.new_header(level=1, title="Inputs")
@@ -83,12 +105,18 @@ def generate_index_files(filelist):
         mdFile.new_paragraph("**This list is auto-generated. Do not edit.**")
         mdFile.new_paragraph()
 
-        cwl_list = ["CWL", "Description"]
-        for (filename, description) in files:
+        if subfolder == 'tools':
+            cwl_list = ["CWL", "Description", "Docker Requirement"]
+        else:
+            cwl_list = ["CWL", "Description"]
+        column_length = len(cwl_list)
+        for (filename, description, docker_requirement) in files:
             documentation_filename = "{}_{}".format(subfolder, filename.replace(".md", ""))
             documentation_filepath = os.path.join("https://github.com/genome/analysis-workflows/wiki/", documentation_filename)
             cwl_list.extend(["[{}]({})".format(filename, documentation_filepath), description])
-        mdFile.new_table(columns=2, rows=int(len(cwl_list)/2), text=cwl_list, text_align="left")
+            if subfolder == 'tools':
+                cwl_list.append(docker_requirement)
+        mdFile.new_table(columns=column_length, rows=int(len(cwl_list)/column_length), text=cwl_list, text_align="left")
 
         mdFile.create_md_file()
 
