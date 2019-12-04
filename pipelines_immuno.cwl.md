@@ -28,7 +28,7 @@ Immunotherapy Workflow
 |strand|||['null', {'type': 'enum', 'symbols': ['first', 'second', 'unstranded']}]||
 |refFlat|||File||
 |ribosomal_intervals|||File?||
-|reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa', '.index']|
+|reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
 |tumor_sequence|||../types/sequence_data.yml#sequence_data[]||
 |tumor_name|||string?||
 |normal_sequence|||../types/sequence_data.yml#sequence_data[]||

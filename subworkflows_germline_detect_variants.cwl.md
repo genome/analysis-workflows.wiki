@@ -12,7 +12,7 @@ exome alignment and germline variant detection
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|reference|||['string', 'File']|['.fai', '^.dict', '.index']|
+|reference|||['string', 'File']|['.fai', '^.dict']|
 |bam|||File|['^.bai']|
 |emit_reference_confidence|||string||
 |gvcf_gq_bands|||string[]||

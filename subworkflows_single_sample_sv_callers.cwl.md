@@ -13,7 +13,7 @@ Subworkflow to allow calling different SV callers which require bam files as inp
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |bam|||File|['.bai', '^.bai']|
-|reference|||['string', 'File']|['.fai', '^.dict', '.index']|
+|reference|||['string', 'File']|['.fai', '^.dict']|
 |cnvkit_diagram|||boolean?||
 |cnvkit_drop_low_coverage|||boolean?||
 |cnvkit_method|||string?||

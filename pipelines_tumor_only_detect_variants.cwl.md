@@ -12,7 +12,7 @@ Tumor-Only Detect Variants workflow
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|reference|||['string', 'File']|['.fai', '^.dict', '.index']|
+|reference|||['string', 'File']|['.fai', '^.dict']|
 |bam|||File|['^.bai', '.bai']|
 |interval_list|||File||
 |varscan_strand_filter|||int?||

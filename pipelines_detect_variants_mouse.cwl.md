@@ -12,7 +12,7 @@ Detect Variants workflow
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|reference|||['string', 'File']|['.fai', '^.dict', '.index']|
+|reference|||['string', 'File']|['.fai', '^.dict']|
 |tumor_bam|||File|['.bai', '^.bai']|
 |normal_bam|||File|['.bai', '^.bai']|
 |interval_list|||File||

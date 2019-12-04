@@ -12,7 +12,7 @@ gathered exome alignment and somatic variant detection
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa', '.index']|
+|reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
 |tumor_sequence|||../types/sequence_data.yml#sequence_data[]||
 |tumor_cram_name|||string?||
 |normal_sequence|||../types/sequence_data.yml#sequence_data[]||

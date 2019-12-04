@@ -12,7 +12,7 @@ exome alignment and somatic variant detection
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa', '.index']|
+|reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
 |tumor_bams|||File[]||
 |tumor_readgroups|||string[]||
 |tumor_name|||string?||
