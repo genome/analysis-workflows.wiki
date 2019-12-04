@@ -4,10 +4,15 @@ from collections import defaultdict
 from mdutils.mdutils import MdUtils
 import os
 import sys
+import glob
 
 def main(args_input = sys.argv[1:]):
     filelist = generate_pipelines_and_subworkflows_documentation()
     generate_index_files(filelist)
+
+def remove_existing_files(pattern):
+    for f in glob.glob("{}_*.md".format(pattern)):
+        os.remove(f)
 
 def api_url():
     return "https://api.github.com/repos/genome/analysis-workflows/contents/definitions"
@@ -25,6 +30,8 @@ def parse_file(file_url):
 def generate_pipelines_and_subworkflows_documentation():
     filelist = {'pipelines': [], 'subworkflows': [], 'tools': []}
     for subfolder in filelist.keys():
+        remove_existing_files(subfolder)
+
         for (filename, file_url) in get_file_list_of_folder(subfolder):
             if not filename.endswith('.cwl'):
                 continue
