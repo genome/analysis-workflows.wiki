@@ -25,3 +25,13 @@ mutect parallel workflow
 | :--- | :--- | :--- | :--- | :--- |
 |unfiltered_vcf|||File|['.tbi']|
 |filtered_vcf|||File|['.tbi']|
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|split_interval_list|[tools/split_interval_list.cwl](https://github.com/genome/analysis-workflows/wiki/tools_split_interval_list.cwl)|
+|mutect|[tools/mutect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mutect.cwl)|
+|merge|[tools/merge_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_vcf.cwl)|
+|index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
+|filter|[subworkflows/fp_filter.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_fp_filter.cwl)|

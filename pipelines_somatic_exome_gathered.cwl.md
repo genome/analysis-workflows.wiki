@@ -70,3 +70,10 @@ gathered exome alignment and somatic variant detection
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |final_outputs|||string[]||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|somatic_exome|[pipelines/somatic_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome.cwl)|
+|gatherer|[tools/gatherer.cwl](https://github.com/genome/analysis-workflows/wiki/tools_gatherer.cwl)|

@@ -63,3 +63,10 @@ exome alignment and germline variant detection, with optitype for HLA typing
 |vep_summary|||File||
 |optitype_tsv|||File||
 |optitype_plot|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|germline_exome|[pipelines/germline_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_exome.cwl)|
+|optitype|[tools/optitype_dna.cwl](https://github.com/genome/analysis-workflows/wiki/tools_optitype_dna.cwl)|

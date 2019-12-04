@@ -25,3 +25,12 @@ Filter single sample sv vcf from depth callers(cnvkit/cnvnator)
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |filtered_vcf|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|size_filter|[tools/filter_sv_vcf_size.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_size.cwl)|
+|depth_filter|[tools/filter_sv_vcf_depth.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_depth.cwl)|
+|filtered_vcf_bgzip|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|
+|filtered_vcf_index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|

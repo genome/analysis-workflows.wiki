@@ -191,3 +191,18 @@ In general for a WES exome reagent bait_intervals and target_intervals are the s
 |tumor_only_variants|||File?|['.tbi']|
 |somalier_concordance_metrics|||File||
 |somalier_concordance_statistics|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|tumor_alignment_and_qc|[pipelines/alignment_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome.cwl)|
+|normal_alignment_and_qc|[pipelines/alignment_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome.cwl)|
+|concordance|[tools/concordance.cwl](https://github.com/genome/analysis-workflows/wiki/tools_concordance.cwl)|
+|detect_variants|[pipelines/detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants.cwl)|
+|cnvkit|[tools/cnvkit_batch.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cnvkit_batch.cwl)|
+|manta|[tools/manta_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_manta_somatic.cwl)|
+|tumor_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
+|tumor_index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|
+|normal_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
+|normal_index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|

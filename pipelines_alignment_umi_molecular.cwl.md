@@ -29,3 +29,12 @@ umi molecular alignment fastq workflow
 |aligned_cram|||File|['.crai', '^.crai']|
 |adapter_histogram|||File[]||
 |duplex_seq_metrics|||File[]||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|fastq_to_bam|[tools/fastq_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_fastq_to_bam.cwl)|
+|alignment_workflow|[subworkflows/molecular_alignment.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_molecular_alignment.cwl)|
+|bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
+|index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|

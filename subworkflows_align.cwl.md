@@ -21,3 +21,9 @@ Unaligned to aligned BAM
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |tagged_bam|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|align_and_tag|[tools/align_and_tag.cwl](https://github.com/genome/analysis-workflows/wiki/tools_align_and_tag.cwl)|

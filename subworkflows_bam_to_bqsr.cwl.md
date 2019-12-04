@@ -27,3 +27,15 @@ Unaligned BAM to BQSR
 | :--- | :--- | :--- | :--- | :--- |
 |final_bam|||File|['.bai', '^.bai']|
 |mark_duplicates_metrics_file|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|align|[subworkflows/align.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_align.cwl)|
+|merge|[tools/merge_bams_samtools.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams_samtools.cwl)|
+|name_sort|[tools/name_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_name_sort.cwl)|
+|mark_duplicates_and_sort|[tools/mark_duplicates_and_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_duplicates_and_sort.cwl)|
+|bqsr|[tools/bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bqsr.cwl)|
+|apply_bqsr|[tools/apply_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/tools_apply_bqsr.cwl)|
+|index_bam|[tools/index_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_bam.cwl)|

@@ -25,3 +25,9 @@ scatter GATK HaplotypeCaller over intervals
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |gvcf|||File[]|['.tbi']|
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|haplotype_caller|[tools/gatk_haplotype_caller.cwl](https://github.com/genome/analysis-workflows/wiki/tools_gatk_haplotype_caller.cwl)|

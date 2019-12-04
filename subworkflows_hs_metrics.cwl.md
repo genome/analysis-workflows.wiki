@@ -29,3 +29,11 @@ HS Metrics workflow
 |per_target_coverage_metrics|||File[]||
 |per_target_hs_metrics|||File[]||
 |summary_hs_metrics|||File[]||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|collect_summary_hs_metrics|[tools/collect_hs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_hs_metrics.cwl)|
+|collect_per_base_hs_metrics|[tools/collect_hs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_hs_metrics.cwl)|
+|collect_per_target_hs_metrics|[tools/collect_hs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_hs_metrics.cwl)|

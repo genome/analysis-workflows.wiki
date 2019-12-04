@@ -30,3 +30,16 @@ umi duplex alignment workflow
 |aligned_bam|||File|['^.bai']|
 |adapter_histogram|||File[]||
 |duplex_seq_metrics|||File[]||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|align|[subworkflows/umi_alignment.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_umi_alignment.cwl)|
+|merge|[tools/merge_bams.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams.cwl)|
+|group_reads_by_umi|[tools/group_reads.cwl](https://github.com/genome/analysis-workflows/wiki/tools_group_reads.cwl)|
+|call_duplex_consensus|[tools/call_duplex_consensus.cwl](https://github.com/genome/analysis-workflows/wiki/tools_call_duplex_consensus.cwl)|
+|align_consensus|[tools/realign.cwl](https://github.com/genome/analysis-workflows/wiki/tools_realign.cwl)|
+|filter_consensus|[tools/filter_consensus.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_consensus.cwl)|
+|clip_overlap|[tools/clip_overlap.cwl](https://github.com/genome/analysis-workflows/wiki/tools_clip_overlap.cwl)|
+|collect_duplex_seq_metrics|[tools/duplex_seq_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_duplex_seq_metrics.cwl)|

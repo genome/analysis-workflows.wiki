@@ -23,3 +23,12 @@ Detect DoCM variants
 | :--- | :--- | :--- | :--- | :--- |
 |unfiltered_vcf|||File||
 |filtered_vcf|||File|['.tbi']|
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|gatk_haplotypecaller|[tools/docm_gatk_haplotype_caller.cwl](https://github.com/genome/analysis-workflows/wiki/tools_docm_gatk_haplotype_caller.cwl)|
+|docm_filter|[tools/single_sample_docm_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_single_sample_docm_filter.cwl)|
+|bgzip|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|
+|index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|

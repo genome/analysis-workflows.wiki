@@ -126,3 +126,17 @@ Whole genome alignment and somatic variant detection
 |tumor_only_variants|||File?|['.tbi']|
 |somalier_concordance_metrics|||File||
 |somalier_concordance_statistics|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|tumor_alignment_and_qc|[pipelines/alignment_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_wgs.cwl)|
+|normal_alignment_and_qc|[pipelines/alignment_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_wgs.cwl)|
+|concordance|[tools/concordance.cwl](https://github.com/genome/analysis-workflows/wiki/tools_concordance.cwl)|
+|detect_variants|[pipelines/detect_variants_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_wgs.cwl)|
+|manta|[tools/manta_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_manta_somatic.cwl)|
+|tumor_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
+|tumor_index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|
+|normal_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
+|normal_index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|

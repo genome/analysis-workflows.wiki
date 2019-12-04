@@ -26,3 +26,10 @@ bam to trimmed fastqs
 |fastqs|||File[]||
 |fastq1|||File||
 |fastq2|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|bam_to_fastq|[tools/bam_to_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_fastq.cwl)|
+|trim_fastq|[tools/trim_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_trim_fastq.cwl)|

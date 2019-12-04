@@ -118,3 +118,25 @@ wgs alignment and germline variant detection
 |bcftools_merged_vcf|||File||
 |bcftools_merged_annotated_tsv|||File||
 |bcftools_merged_filtered_annotated_tsv|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|alignment_and_qc|[pipelines/alignment_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_wgs.cwl)|
+|extract_freemix||
+|detect_variants|[subworkflows/germline_detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_germline_detect_variants.cwl)|
+|add_disclaimer_filtered_vcf|[tools/add_string_at_line_bgzipped.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line_bgzipped.cwl)|
+|index_disclaimer_filtered_vcf|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
+|add_disclaimer_final_vcf|[tools/add_string_at_line_bgzipped.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line_bgzipped.cwl)|
+|index_disclaimer_final_vcf|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
+|add_disclaimer_filtered_tsv|[tools/add_string_at_line.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line.cwl)|
+|add_disclaimer_final_tsv|[tools/add_string_at_line.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line.cwl)|
+|sv_detect_variants|[subworkflows/single_sample_sv_callers.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_single_sample_sv_callers.cwl)|
+|add_disclaimer_survivor_sv_vcf|[tools/add_string_at_line_bgzipped.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line_bgzipped.cwl)|
+|add_disclaimer_bcftools_sv_vcf|[tools/add_string_at_line_bgzipped.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line_bgzipped.cwl)|
+|add_disclaimer_survivor_sv_tsv|[tools/add_string_at_line.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line.cwl)|
+|add_disclaimer_bcftools_sv_tsv|[tools/add_string_at_line.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line.cwl)|
+|add_disclaimer_bcftools_filtered_sv_tsv|[tools/add_string_at_line.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line.cwl)|
+|bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
+|index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|

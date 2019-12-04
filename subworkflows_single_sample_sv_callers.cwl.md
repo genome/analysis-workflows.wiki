@@ -69,3 +69,21 @@ Subworkflow to allow calling different SV callers which require bam files as inp
 |bcftools_merged_vcf|||File||
 |bcftools_merged_annotated_tsv|||File||
 |bcftools_merged_filtered_annotated_tsv|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|run_cnvkit|[subworkflows/cnvkit_single_sample.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_cnvkit_single_sample.cwl)|
+|run_cnvkit_raw_bgzip|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|
+|run_cnvkit_raw_index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
+|run_cnvkit_filter|[subworkflows/sv_depth_caller_filter.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sv_depth_caller_filter.cwl)|
+|run_cnvnator|[tools/cnvnator.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cnvnator.cwl)|
+|run_cnvnator_raw_bgzip|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|
+|run_cnvnator_raw_index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
+|run_cnvnator_filter|[subworkflows/sv_depth_caller_filter.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sv_depth_caller_filter.cwl)|
+|run_manta|[tools/manta_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_manta_somatic.cwl)|
+|run_manta_filter|[subworkflows/sv_paired_read_caller_filter.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sv_paired_read_caller_filter.cwl)|
+|run_smoove|[tools/smoove.cwl](https://github.com/genome/analysis-workflows/wiki/tools_smoove.cwl)|
+|run_smoove_filter|[subworkflows/sv_paired_read_caller_filter.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sv_paired_read_caller_filter.cwl)|
+|run_merge|[subworkflows/merge_svs.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_merge_svs.cwl)|

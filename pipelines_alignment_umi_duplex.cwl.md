@@ -29,3 +29,10 @@ umi duplex alignment fastq workflow
 |aligned_bam|||File|['^.bai']|
 |adapter_histogram|||File[]||
 |duplex_seq_metrics|||File[]||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|fastq_to_bam|[tools/fastq_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_fastq_to_bam.cwl)|
+|alignment_workflow|[subworkflows/duplex_alignment.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_duplex_alignment.cwl)|

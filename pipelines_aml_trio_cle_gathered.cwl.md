@@ -78,3 +78,10 @@ gather AML trio outputs
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |final_outputs|||string[]||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|aml_trio|[pipelines/aml_trio_cle.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_aml_trio_cle.cwl)|
+|gatherer|[tools/gatherer.cwl](https://github.com/genome/analysis-workflows/wiki/tools_gatherer.cwl)|

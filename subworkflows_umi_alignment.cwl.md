@@ -22,3 +22,11 @@ umi per-lane alignment subworkflow
 | :--- | :--- | :--- | :--- | :--- |
 |aligned_bam|||File|['^.bai']|
 |adapter_metrics|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|extract_umis|[tools/extract_umis.cwl](https://github.com/genome/analysis-workflows/wiki/tools_extract_umis.cwl)|
+|mark_illumina_adapters|[tools/mark_illumina_adapters.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_illumina_adapters.cwl)|
+|align|[tools/umi_align.cwl](https://github.com/genome/analysis-workflows/wiki/tools_umi_align.cwl)|

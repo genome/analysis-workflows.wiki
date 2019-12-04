@@ -24,3 +24,9 @@ Some workflow engines won't stage files in our nested structure, so parse it out
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |aligned_bam|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|align_and_tag|[tools/sequence_align_and_tag.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sequence_align_and_tag.cwl)|

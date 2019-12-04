@@ -40,3 +40,11 @@ varscan somatic workflow
 |germline_indels|||File||
 |loh_hc_indels|||File||
 |loh_indels|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|somatic|[tools/varscan_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_varscan_somatic.cwl)|
+|process_somatic_snvs|[tools/varscan_process_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_varscan_process_somatic.cwl)|
+|process_somatic_indels|[tools/varscan_process_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_varscan_process_somatic.cwl)|

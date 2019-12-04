@@ -65,3 +65,26 @@ Detect Variants workflow
 |tumor_indel_bam_readcount_tsv|||File||
 |normal_snv_bam_readcount_tsv|||File||
 |normal_indel_bam_readcount_tsv|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|mutect|[subworkflows/mutect.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_mutect.cwl)|
+|strelka|[subworkflows/strelka_and_post_processing.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_strelka_and_post_processing.cwl)|
+|varscan|[subworkflows/varscan_pre_and_post_processing.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_varscan_pre_and_post_processing.cwl)|
+|pindel|[subworkflows/pindel.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_pindel.cwl)|
+|combine|[tools/combine_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_combine_variants.cwl)|
+|decompose|[tools/vt_decompose.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vt_decompose.cwl)|
+|decompose_index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
+|annotate_variants|[tools/vep.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vep.cwl)|
+|tumor_bam_readcount|[tools/bam_readcount.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_readcount.cwl)|
+|normal_bam_readcount|[tools/bam_readcount.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_readcount.cwl)|
+|add_tumor_bam_readcount_to_vcf|[subworkflows/vcf_readcount_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_vcf_readcount_annotator.cwl)|
+|add_normal_bam_readcount_to_vcf|[subworkflows/vcf_readcount_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_vcf_readcount_annotator.cwl)|
+|index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
+|filter_vcf|[subworkflows/filter_vcf_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_filter_vcf_mouse.cwl)|
+|annotated_filter_bgzip|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|
+|annotated_filter_index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
+|variants_to_table|[tools/variants_to_table.cwl](https://github.com/genome/analysis-workflows/wiki/tools_variants_to_table.cwl)|
+|add_vep_fields_to_table|[tools/add_vep_fields_to_table.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_vep_fields_to_table.cwl)|

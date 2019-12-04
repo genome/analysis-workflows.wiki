@@ -39,3 +39,15 @@ WGS QC workflow mouse
 |per_target_hs_metrics|||File[]||
 |summary_hs_metrics|||File[]||
 |bamcoverage_bigwig|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|collect_insert_size_metrics|[tools/collect_insert_size_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_insert_size_metrics.cwl)|
+|collect_alignment_summary_metrics|[tools/collect_alignment_summary_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_alignment_summary_metrics.cwl)|
+|collect_gc_bias_metrics|[tools/collect_gc_bias_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_gc_bias_metrics.cwl)|
+|collect_wgs_metrics|[tools/collect_wgs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_wgs_metrics.cwl)|
+|samtools_flagstat|[tools/samtools_flagstat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_flagstat.cwl)|
+|collect_hs_metrics|[subworkflows/hs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_hs_metrics.cwl)|
+|deeptools_bamcoverage|[tools/deeptools_bamcoverage.cwl](https://github.com/genome/analysis-workflows/wiki/tools_deeptools_bamcoverage.cwl)|

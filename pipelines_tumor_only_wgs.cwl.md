@@ -65,3 +65,12 @@ wgs alignment and tumor-only variant detection
 |per_target_coverage_metrics|||File[]||
 |per_target_hs_metrics|||File[]||
 |summary_hs_metrics|||File[]||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|alignment_and_qc|[pipelines/alignment_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_wgs.cwl)|
+|detect_variants|[pipelines/tumor_only_detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_tumor_only_detect_variants.cwl)|
+|bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
+|index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|

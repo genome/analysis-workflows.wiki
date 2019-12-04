@@ -43,3 +43,12 @@ Chipseq alignment for mouse with qc and creating homer tag directory
 |summary_hs_metrics|||File[]||
 |per_target_hs_metrics|||File[]||
 |bamcoverage_bigwig|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|alignment|[subworkflows/sequence_to_bqsr_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr_mouse.cwl)|
+|bam_to_sam|[tools/bam_to_sam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_sam.cwl)|
+|homer_tag_directory|[tools/homer_tag_directory.cwl](https://github.com/genome/analysis-workflows/wiki/tools_homer_tag_directory.cwl)|
+|qc|[subworkflows/qc_wgs_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_wgs_mouse.cwl)|

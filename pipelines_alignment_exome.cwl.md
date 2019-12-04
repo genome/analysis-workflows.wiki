@@ -47,3 +47,10 @@ exome alignment with qc
 |flagstats|||File||
 |verify_bam_id_metrics|||File||
 |verify_bam_id_depth|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|alignment|[subworkflows/sequence_to_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr.cwl)|
+|qc|[subworkflows/qc_exome.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_exome.cwl)|

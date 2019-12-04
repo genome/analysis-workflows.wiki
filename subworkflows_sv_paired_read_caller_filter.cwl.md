@@ -29,3 +29,13 @@ Filter single sample sv vcf from paired read callers(Manta/Smoove)
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |filtered_vcf|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|read_support_filter|[tools/filter_sv_vcf_read_support.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_read_support.cwl)|
+|duphold_annotate|[tools/duphold.cwl](https://github.com/genome/analysis-workflows/wiki/tools_duphold.cwl)|
+|depth_filter|[tools/filter_sv_vcf_depth.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_depth.cwl)|
+|filtered_vcf_bgzip|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|
+|filtered_vcf_index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|

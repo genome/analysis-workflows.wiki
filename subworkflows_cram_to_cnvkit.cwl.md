@@ -37,3 +37,11 @@ Subworkflow to allow calling cnvkit with cram instead of bam files
 |tumor_target_coverage|||File||
 |tumor_bin_level_ratios|||File||
 |tumor_segmented_ratios|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|normal_cram_to_bam|[tools/cram_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cram_to_bam.cwl)|
+|tumor_cram_to_bam|[tools/cram_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cram_to_bam.cwl)|
+|run_cnvkit|[tools/cnvkit_batch.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cnvkit_batch.cwl)|

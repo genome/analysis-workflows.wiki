@@ -19,3 +19,10 @@ bgzip and index VCF
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |indexed_vcf|||File|['.tbi']|
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|bgzip|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|
+|index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|

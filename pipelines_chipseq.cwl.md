@@ -50,3 +50,12 @@ Chipseq alignment with qc and creating homer tag directory
 |per_target_hs_metrics|||File[]||
 |summary_hs_metrics|||File[]||
 |tag_directory|||Directory||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|alignment|[subworkflows/sequence_to_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr.cwl)|
+|bam_to_sam|[tools/bam_to_sam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_sam.cwl)|
+|homer_tag_directory|[tools/homer_tag_directory.cwl](https://github.com/genome/analysis-workflows/wiki/tools_homer_tag_directory.cwl)|
+|qc|[subworkflows/qc_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_wgs.cwl)|

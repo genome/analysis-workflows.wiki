@@ -49,3 +49,10 @@ wgs alignment with qc
 |per_target_coverage_metrics|||File[]||
 |per_target_hs_metrics|||File[]||
 |summary_hs_metrics|||File[]||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|alignment|[subworkflows/sequence_to_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr.cwl)|
+|qc|[subworkflows/qc_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_wgs.cwl)|

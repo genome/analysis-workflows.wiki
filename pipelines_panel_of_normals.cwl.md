@@ -25,3 +25,10 @@ mutect panel-of-normals workflow
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |pon_vcf|||File|['.tbi']|
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|mutect|[subworkflows/mutect.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_mutect.cwl)|
+|combine|[tools/pon_combine_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pon_combine_variants.cwl)|

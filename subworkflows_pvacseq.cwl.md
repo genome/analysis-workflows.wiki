@@ -66,3 +66,16 @@ Workflow to run pVACseq from detect_variants and rnaseq pipeline outputs
 |combined_all_epitopes|||File?||
 |combined_filtered_epitopes|||File?||
 |combined_ranked_epitopes|||File?||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|tumor_rna_bam_readcount|[subworkflows/bam_readcount.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_readcount.cwl)|
+|add_tumor_rna_bam_readcount_to_vcf|[subworkflows/vcf_readcount_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_vcf_readcount_annotator.cwl)|
+|add_gene_expression_data_to_vcf|[tools/vcf_expression_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_expression_annotator.cwl)|
+|add_transcript_expression_data_to_vcf|[tools/vcf_expression_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_expression_annotator.cwl)|
+|index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
+|pvacseq|[tools/pvacseq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacseq.cwl)|
+|variants_to_table|[tools/variants_to_table.cwl](https://github.com/genome/analysis-workflows/wiki/tools_variants_to_table.cwl)|
+|add_vep_fields_to_table|[tools/add_vep_fields_to_table.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_vep_fields_to_table.cwl)|

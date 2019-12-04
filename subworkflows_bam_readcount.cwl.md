@@ -26,3 +26,11 @@ bam_readcount workflow
 |normalized_vcf|||File||
 |snv_bam_readcount_tsv|||File||
 |indel_bam_readcount_tsv|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|normalize_variants|[tools/normalize_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_normalize_variants.cwl)|
+|decompose_variants|[tools/vt_decompose.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vt_decompose.cwl)|
+|bam_readcount|[tools/bam_readcount.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_readcount.cwl)|

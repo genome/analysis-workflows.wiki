@@ -50,3 +50,23 @@ Tumor-Only Detect Variants workflow
 |vep_summary|||File||
 |tumor_snv_bam_readcount_tsv|||File||
 |tumor_indel_bam_readcount_tsv|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|varscan|[subworkflows/varscan_germline.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_varscan_germline.cwl)|
+|docm|[subworkflows/docm_germline.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_docm_germline.cwl)|
+|combine_variants|[tools/germline_combine_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_germline_combine_variants.cwl)|
+|decompose|[tools/vt_decompose.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vt_decompose.cwl)|
+|annotate_variants|[tools/vep.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vep.cwl)|
+|bam_readcount|[tools/bam_readcount.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_readcount.cwl)|
+|add_bam_readcount_to_vcf|[subworkflows/vcf_readcount_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_vcf_readcount_annotator.cwl)|
+|index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
+|hard_filter|[tools/select_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_select_variants.cwl)|
+|af_filter|[tools/filter_vcf_custom_allele_freq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_custom_allele_freq.cwl)|
+|coding_variant_filter|[tools/filter_vcf_coding_variant.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_coding_variant.cwl)|
+|bgzip_filtered|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|
+|index_filtered|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
+|variants_to_table|[tools/variants_to_table.cwl](https://github.com/genome/analysis-workflows/wiki/tools_variants_to_table.cwl)|
+|add_vep_fields_to_table|[tools/add_vep_fields_to_table.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_vep_fields_to_table.cwl)|

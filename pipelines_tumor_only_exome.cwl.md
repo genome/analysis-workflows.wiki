@@ -75,3 +75,12 @@ exome alignment and tumor-only variant detection
 |vep_summary|||File||
 |tumor_snv_bam_readcount_tsv|||File||
 |tumor_indel_bam_readcount_tsv|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|alignment_and_qc|[pipelines/alignment_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome.cwl)|
+|detect_variants|[pipelines/tumor_only_detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_tumor_only_detect_variants.cwl)|
+|bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
+|index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|

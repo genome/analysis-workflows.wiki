@@ -25,3 +25,10 @@ Per-region pindel
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |per_region_pindel_out|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|pindel|[tools/pindel.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pindel.cwl)|
+|cat|[tools/cat_out.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cat_out.cwl)|

@@ -40,3 +40,15 @@ Exome QC workflow
 |flagstats|||File||
 |verify_bam_id_metrics|||File||
 |verify_bam_id_depth|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|collect_insert_size_metrics|[tools/collect_insert_size_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_insert_size_metrics.cwl)|
+|collect_alignment_summary_metrics|[tools/collect_alignment_summary_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_alignment_summary_metrics.cwl)|
+|collect_roi_hs_metrics|[tools/collect_hs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_hs_metrics.cwl)|
+|collect_detailed_hs_metrics|[subworkflows/hs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_hs_metrics.cwl)|
+|samtools_flagstat|[tools/samtools_flagstat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_flagstat.cwl)|
+|select_variants|[tools/select_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_select_variants.cwl)|
+|verify_bam_id|[tools/verify_bam_id.cwl](https://github.com/genome/analysis-workflows/wiki/tools_verify_bam_id.cwl)|

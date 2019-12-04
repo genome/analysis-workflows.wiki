@@ -32,3 +32,15 @@ Merge, annotate, and generate a TSV for SVs
 |bcftools_merged_filtered_annotated_tsv|||File||
 |survivor_merged_sv_vcf|||File||
 |survivor_merged_annotated_tsv|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|survivor_merge_sv_vcfs|[tools/survivor.cwl](https://github.com/genome/analysis-workflows/wiki/tools_survivor.cwl)|
+|survivor_annotate_variants|[tools/annotsv.cwl](https://github.com/genome/analysis-workflows/wiki/tools_annotsv.cwl)|
+|survivor_bgzip_merged_sv_vcf|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|
+|bcftools_merge_sv_vcfs|[tools/bcftools_merge.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bcftools_merge.cwl)|
+|bcftools_annotate_variants|[tools/annotsv.cwl](https://github.com/genome/analysis-workflows/wiki/tools_annotsv.cwl)|
+|bcftools_annotsv_filter|[tools/annotsv_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_annotsv_filter.cwl)|
+|bcftools_bgzip_merged_sv_vcf|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|

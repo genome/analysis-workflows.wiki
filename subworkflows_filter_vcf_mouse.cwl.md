@@ -27,3 +27,13 @@ Apply filters to VCF file
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |filtered_vcf|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|filter_vcf_mapq0|[tools/filter_vcf_mapq0.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_mapq0.cwl)|
+|filter_vcf_cle|[tools/filter_vcf_cle.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_cle.cwl)|
+|filter_vcf_depth|[tools/filter_vcf_depth.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_depth.cwl)|
+|filter_vcf_somatic_llr|[tools/filter_vcf_somatic_llr.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_somatic_llr.cwl)|
+|set_final_vcf_name|[tools/staged_rename.cwl](https://github.com/genome/analysis-workflows/wiki/tools_staged_rename.cwl)|

@@ -34,3 +34,16 @@ Bisulfite alignment and QC
 |cpgs|||File[]||
 |cpg_bigwig|||File[]||
 |gathered_directory|||Directory||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|bam_to_trimmed_fastq_and_biscuit_alignments|[subworkflows/bam_to_trimmed_fastq_and_biscuit_alignments.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq_and_biscuit_alignments.cwl)|
+|merge|[tools/merge_bams.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams.cwl)|
+|pileup|[tools/biscuit_pileup.cwl](https://github.com/genome/analysis-workflows/wiki/tools_biscuit_pileup.cwl)|
+|bisulfite_qc|[subworkflows/bisulfite_qc.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bisulfite_qc.cwl)|
+|vcf2bed|[tools/bisulfite_vcf2bed.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bisulfite_vcf2bed.cwl)|
+|bedgraph_to_bigwig|[tools/bedgraph_to_bigwig.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bedgraph_to_bigwig.cwl)|
+|bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
+|index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|

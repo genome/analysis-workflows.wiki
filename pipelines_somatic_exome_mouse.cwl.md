@@ -92,3 +92,15 @@ exome alignment and somatic variant detection
 |tumor_indel_bam_readcount_tsv|||File||
 |normal_snv_bam_readcount_tsv|||File||
 |normal_indel_bam_readcount_tsv|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|tumor_alignment_and_qc|[pipelines/alignment_exome_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome_mouse.cwl)|
+|normal_alignment_and_qc|[pipelines/alignment_exome_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome_mouse.cwl)|
+|detect_variants|[pipelines/detect_variants_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_mouse.cwl)|
+|tumor_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
+|tumor_index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|
+|normal_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
+|normal_index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|

@@ -41,3 +41,10 @@ exome alignment with qc, no bqsr, no verify_bam_id
 |per_base_hs_metrics|||File[]||
 |summary_hs_metrics|||File[]||
 |flagstats|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|alignment|[subworkflows/align_sort_markdup.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_align_sort_markdup.cwl)|
+|qc|[subworkflows/qc_exome_no_verify_bam.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_exome_no_verify_bam.cwl)|

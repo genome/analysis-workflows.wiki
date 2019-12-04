@@ -219,3 +219,14 @@ Immunotherapy Workflow
 |combined_all_epitopes|||File?||
 |combined_filtered_epitopes|||File?||
 |combined_ranked_epitopes|||File?||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|rnaseq|[pipelines/rnaseq.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_rnaseq.cwl)|
+|somatic|[pipelines/somatic_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome.cwl)|
+|germline|[pipelines/germline_exome_hla_typing.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_exome_hla_typing.cwl)|
+|phase_vcf|[subworkflows/phase_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_phase_vcf.cwl)|
+|extract_alleles|[tools/extract_hla_alleles.cwl](https://github.com/genome/analysis-workflows/wiki/tools_extract_hla_alleles.cwl)|
+|pvacseq|[subworkflows/pvacseq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_pvacseq.cwl)|

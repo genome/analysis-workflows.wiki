@@ -29,3 +29,12 @@ Varscan Workflow
 | :--- | :--- | :--- | :--- | :--- |
 |unfiltered_vcf|||File|['.tbi']|
 |filtered_vcf|||File|['.tbi']|
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|intervals_to_bed|[tools/intervals_to_bed.cwl](https://github.com/genome/analysis-workflows/wiki/tools_intervals_to_bed.cwl)|
+|varscan|[tools/varscan_germline.cwl](https://github.com/genome/analysis-workflows/wiki/tools_varscan_germline.cwl)|
+|bgzip_and_index|[subworkflows/bgzip_and_index.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bgzip_and_index.cwl)|
+|filter|[subworkflows/fp_filter.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_fp_filter.cwl)|

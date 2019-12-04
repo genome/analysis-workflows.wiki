@@ -67,3 +67,10 @@ gathered exome alignment and somatic variant detection for cle purpose
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |final_outputs|||string[]||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|somatic_exome|[pipelines/somatic_exome_cle.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome_cle.cwl)|
+|gatherer|[tools/gatherer.cwl](https://github.com/genome/analysis-workflows/wiki/tools_gatherer.cwl)|

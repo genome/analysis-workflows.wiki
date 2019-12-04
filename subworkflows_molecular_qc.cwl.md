@@ -45,3 +45,10 @@ umi molecular alignment workflow
 |flagstats|||File||
 |verify_bam_id_metrics|||File||
 |verify_bam_id_depth|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|alignment|[subworkflows/molecular_alignment.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_molecular_alignment.cwl)|
+|qc|[subworkflows/qc_exome.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_exome.cwl)|

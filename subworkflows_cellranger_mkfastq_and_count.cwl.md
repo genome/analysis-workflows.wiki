@@ -25,3 +25,10 @@ running cellranger mkfastq and count
 |counts_out_dir|||Directory||
 |fastqs|||Directory||
 |samplesheet|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|mkfastq|[tools/cellranger_mkfastq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellranger_mkfastq.cwl)|
+|count|[tools/cellranger_count.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellranger_count.cwl)|

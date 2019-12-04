@@ -26,3 +26,10 @@ Running cellranger count and lineage inference
 | :--- | :--- | :--- | :--- | :--- |
 |counts_out_dir|||Directory||
 |lineage_cellmatch_lineage_out_dir|||Directory||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|count|[tools/cellranger_count.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellranger_count.cwl)|
+|lineage|[tools/cellmatch_lineage.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellmatch_lineage.cwl)|

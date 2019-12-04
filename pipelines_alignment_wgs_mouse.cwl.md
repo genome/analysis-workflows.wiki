@@ -42,3 +42,10 @@ alignment for mouse with qc
 |summary_hs_metrics|||File[]||
 |per_target_hs_metrics|||File[]||
 |bamcoverage_bigwig|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|alignment|[subworkflows/sequence_to_bqsr_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr_mouse.cwl)|
+|qc|[subworkflows/qc_wgs_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_wgs_mouse.cwl)|

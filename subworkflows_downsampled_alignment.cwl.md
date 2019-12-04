@@ -26,3 +26,10 @@ downsample unaligned BAM and align
 | :--- | :--- | :--- | :--- | :--- |
 |bam|||File|['.bai', '^.bai']|
 |mark_duplicates_metrics_file|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|downsample|[tools/downsample.cwl](https://github.com/genome/analysis-workflows/wiki/tools_downsample.cwl)|
+|align_workflow|[subworkflows/bam_to_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_bqsr.cwl)|

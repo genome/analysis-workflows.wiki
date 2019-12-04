@@ -26,3 +26,13 @@ bam to trimmed fastqs and biscuit alignments
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |aligned_bam|||File||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|bam_to_fastq|[tools/bam_to_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_fastq.cwl)|
+|trim_fastq|[tools/trim_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_trim_fastq.cwl)|
+|biscuit_align|[tools/biscuit_align.cwl](https://github.com/genome/analysis-workflows/wiki/tools_biscuit_align.cwl)|
+|index_bam|[tools/index_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_bam.cwl)|
+|biscuit_markdup|[tools/biscuit_markdup.cwl](https://github.com/genome/analysis-workflows/wiki/tools_biscuit_markdup.cwl)|

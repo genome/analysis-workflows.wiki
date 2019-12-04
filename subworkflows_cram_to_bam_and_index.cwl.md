@@ -20,3 +20,10 @@ cram_to_bam workflow
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |bam|||File|['.bai']|
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|cram_to_bam|[tools/cram_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cram_to_bam.cwl)|
+|index_bam|[tools/index_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_bam.cwl)|
