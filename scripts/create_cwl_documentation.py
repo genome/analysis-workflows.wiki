@@ -93,10 +93,11 @@ def generate_inputs_table(content, mdFile):
         try:
             definitions = defaultdict(lambda: "", definitions)
         except:
-            type = definitions
+            input_type = definitions
             definitions = defaultdict(lambda: "")
-            definitions['type'] = type
-        input_docs.extend([input_name, definitions['label'], definitions['doc'], str(definitions['type']), str(definitions['secondaryFiles'])])
+            definitions['type'] = input_type
+        docs = definitions['doc'].replace("\n", " ")
+        input_docs.extend([input_name, definitions['label'], docs, str(definitions['type']), str(definitions['secondaryFiles'])])
     mdFile.new_table(columns=column_length, rows=int(len(input_docs)/column_length), text=input_docs, text_align="left")
 
 def generate_outputs_table(content, mdFile):
@@ -105,7 +106,8 @@ def generate_outputs_table(content, mdFile):
     column_length = len(output_docs)
     for (output_name, definitions) in content['outputs'].items():
         definitions = defaultdict(lambda: "", definitions)
-        output_docs.extend([output_name, definitions['label'], definitions['doc'], str(definitions['type']), str(definitions['secondaryFiles'])])
+        docs = definitions['doc'].replace("\n", " ")
+        output_docs.extend([output_name, definitions['label'], docs, str(definitions['type']), str(definitions['secondaryFiles'])])
     mdFile.new_table(columns=column_length, rows=int(len(output_docs)/column_length), text=output_docs, text_align="left")
 
 def generate_steps_table(content, mdFile, subfolder):
