@@ -11,7 +11,7 @@ pizzly gene fusion detector
 # Docker Requirement
 
 
-mgibio/pizzly-cwl
+mgibio/pizzly-cwl:0.37.3
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

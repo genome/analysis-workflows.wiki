@@ -15,6 +15,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 |instrument_data_bams|||File[]||
 |outsam_attrrg_line|||string[]||
 |star_genome_dir|||Directory||
+|star_fusion_genome_dir|||Directory||
 |gtf_file|||File||
 |trimming_adapters|||File||
 |trimming_adapter_trim_end|||string||
@@ -35,6 +36,9 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 |final_bam|||File|['.bai']|
 |star_fusion_out|||File||
 |star_junction_out|||File||
+|star_fusion_log|||File||
+|star_fusion_predict|||File||
+|star_fusion_abridge|||File||
 |stringtie_transcript_gtf|||File||
 |stringtie_gene_expression_tsv|||File||
 |transcript_abundance_tsv|||File||
@@ -50,6 +54,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 | :--- | :--- |
 |bam_to_trimmed_fastq|[subworkflows/bam_to_trimmed_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq.cwl)|
 |star_align_fusion|[tools/star_align_fusion.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_align_fusion.cwl)|
+|star_fusion_detect|[tools/star_fusion_detect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_fusion_detect.cwl)|
 |kallisto|[tools/kallisto.cwl](https://github.com/genome/analysis-workflows/wiki/tools_kallisto.cwl)|
 |transcript_to_gene|[tools/transcript_to_gene.cwl](https://github.com/genome/analysis-workflows/wiki/tools_transcript_to_gene.cwl)|
 |sort_bam|[tools/samtools_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_sort.cwl)|

@@ -11,7 +11,7 @@ filter consensus reads
 # Docker Requirement
 
 
-mgibio/dna-alignment
+mgibio/dna-alignment:1.0.0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

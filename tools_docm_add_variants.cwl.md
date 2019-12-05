@@ -11,7 +11,7 @@ CombineVariants (GATK 3.6)
 # Docker Requirement
 
 
-mgibio/cle
+mgibio/cle:v1.4.2
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
