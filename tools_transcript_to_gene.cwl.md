@@ -11,7 +11,7 @@ Kallisto: TranscriptToGene
 # Docker Requirement
 
 
-mgibio/rnaseq
+mgibio/rnaseq:1.0.0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
