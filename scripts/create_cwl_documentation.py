@@ -1,4 +1,5 @@
 import requests
+from requests.adapters import HTTPAdapter
 import yaml
 from collections import defaultdict
 from mdutils.mdutils import MdUtils
@@ -18,13 +19,17 @@ def api_url():
     return "https://api.github.com/repos/genome/analysis-workflows/contents/definitions"
 
 def get_file_list_of_folder(subfolder):
+    s = requests.Session()
+    s.mount("https://api.github.com", HTTPAdapter(max_retries=5))
     url = os.path.join(api_url(), subfolder)
-    r = requests.get(url)
+    r = s.get(url)
     file_hashes = yaml.load(r.content, Loader=yaml.FullLoader)
     return map(lambda file_hash : (file_hash['name'], file_hash['download_url']), file_hashes)
 
 def parse_file(file_url):
-    r = requests.get(file_url)
+    s = requests.Session()
+    s.mount("https://api.github.com", HTTPAdapter(max_retries=5))
+    r = s.get(file_url)
     return yaml.load(r.content, Loader=yaml.FullLoader)
 
 def generate_pipelines_and_subworkflows_documentation():
