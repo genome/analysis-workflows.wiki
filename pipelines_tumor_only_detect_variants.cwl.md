@@ -26,12 +26,12 @@ Tumor-Only Detect Variants workflow
 |vep_ensembl_version||ensembl version - Must be present in the cache directory. Example: 95|string||
 |vep_ensembl_species||ensembl species - Must be present in the cache directory. Examples: homo_sapiens or mus_musculus|string||
 |synonyms_file|||File?||
-|annotate_coding_only|||boolean?||
+|annotate_coding_only|||boolean||
 |vep_pick|||['null', {'type': 'enum', 'symbols': ['pick', 'flag_pick', 'pick_allele', 'per_gene', 'pick_allele_gene', 'flag_pick_allele', 'flag_pick_allele_gene']}]||
-|variants_to_table_fields|||string[]?||
-|variants_to_table_genotype_fields|||string[]?||
-|vep_to_table_fields|||string[]?||
-|vep_plugins|||string[]?||
+|variants_to_table_fields|||string[]||
+|variants_to_table_genotype_fields|||string[]||
+|vep_to_table_fields|||string[]||
+|vep_plugins|||string[]||
 |sample_name|||string||
 |docm_vcf|||File|['.tbi']|
 |vep_custom_annotations||custom type, check types directory for input format|../types/vep_custom_annotation.yml#vep_custom_annotation[]||

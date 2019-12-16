@@ -15,9 +15,9 @@ Chipseq alignment for mouse with qc and creating homer tag directory
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
 |final_name|||string?||
 |chipseq_sequence|||../types/sequence_data.yml#sequence_data[]||
-|per_base_intervals|||../types/labelled_file.yml#labelled_file[]?||
-|per_target_intervals|||../types/labelled_file.yml#labelled_file[]?||
-|summary_intervals|||../types/labelled_file.yml#labelled_file[]?||
+|per_base_intervals|||../types/labelled_file.yml#labelled_file[]||
+|per_target_intervals|||../types/labelled_file.yml#labelled_file[]||
+|summary_intervals|||../types/labelled_file.yml#labelled_file[]||
 |picard_metric_accumulation_level|||string||
 |minimum_mapping_quality|||int?||
 |minimum_base_quality|||int?||

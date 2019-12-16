@@ -20,7 +20,7 @@ Detect Variants workflow
 |strelka_cpu_reserved|||int?||
 |readcount_minimum_base_quality|||int?||
 |readcount_minimum_mapping_quality|||int?||
-|mutect_scatter_count|||int?||
+|mutect_scatter_count|||int||
 |varscan_strand_filter|||int?||
 |varscan_min_coverage|||int?||
 |varscan_min_var_freq|||float?||
@@ -28,7 +28,7 @@ Detect Variants workflow
 |varscan_max_normal_freq|||float?||
 |pindel_insert_size|||int||
 |docm_vcf|||File|['.tbi']|
-|filter_docm_variants|||boolean?||
+|filter_docm_variants|||boolean||
 |vep_cache_dir|||string||
 |vep_ensembl_assembly||genome assembly to use in vep. Examples: GRCh38 or GRCm38|string||
 |vep_ensembl_version||ensembl version - Must be present in the cache directory. Example: 95|string||
@@ -36,15 +36,15 @@ Detect Variants workflow
 |synonyms_file|||File?||
 |annotate_coding_only|||boolean?||
 |vep_pick|||['null', {'type': 'enum', 'symbols': ['pick', 'flag_pick', 'pick_allele', 'per_gene', 'pick_allele_gene', 'flag_pick_allele', 'flag_pick_allele_gene']}]||
-|vep_plugins|||string[]?||
-|filter_gnomADe_maximum_population_allele_frequency|||float?||
-|filter_mapq0_threshold|||float?||
-|filter_minimum_depth|||int?||
-|cle_vcf_filter|||boolean?||
-|filter_somatic_llr_threshold|||float?||
-|variants_to_table_fields|||string[]?||
-|variants_to_table_genotype_fields|||string[]?||
-|vep_to_table_fields|||string[]?||
+|vep_plugins|||string[]||
+|filter_gnomADe_maximum_population_allele_frequency|||float||
+|filter_mapq0_threshold|||float||
+|filter_minimum_depth|||int||
+|cle_vcf_filter|||boolean||
+|filter_somatic_llr_threshold|||float||
+|variants_to_table_fields|||string[]||
+|variants_to_table_genotype_fields|||string[]||
+|vep_to_table_fields|||string[]||
 |tumor_sample_name|||string||
 |normal_sample_name|||string||
 |vep_custom_annotations||custom type, check types directory for input format|../types/vep_custom_annotation.yml#vep_custom_annotation[]||

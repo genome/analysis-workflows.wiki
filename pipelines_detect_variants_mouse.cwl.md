@@ -20,7 +20,7 @@ Detect Variants workflow
 |strelka_cpu_reserved|||int?||
 |readcount_minimum_base_quality|||int?||
 |readcount_minimum_mapping_quality|||int?||
-|mutect_scatter_count|||int?||
+|mutect_scatter_count|||int||
 |varscan_strand_filter|||int?||
 |varscan_min_coverage|||int?||
 |varscan_min_var_freq|||float?||
@@ -34,14 +34,14 @@ Detect Variants workflow
 |synonyms_file|||File?||
 |annotate_coding_only|||boolean?||
 |vep_pick|||['null', {'type': 'enum', 'symbols': ['pick', 'flag_pick', 'pick_allele', 'per_gene', 'pick_allele_gene', 'flag_pick_allele', 'flag_pick_allele_gene']}]||
-|vep_plugins|||string[]?||
-|filter_mapq0_threshold|||float?||
-|filter_minimum_depth|||int?||
-|cle_vcf_filter|||boolean?||
-|filter_somatic_llr_threshold|||float?||
-|variants_to_table_fields|||string[]?||
-|variants_to_table_genotype_fields|||string[]?||
-|vep_to_table_fields|||string[]?||
+|vep_plugins|||string[]||
+|filter_mapq0_threshold|||float||
+|filter_minimum_depth|||int||
+|cle_vcf_filter|||boolean||
+|filter_somatic_llr_threshold|||float||
+|variants_to_table_fields|||string[]||
+|variants_to_table_genotype_fields|||string[]||
+|vep_to_table_fields|||string[]||
 |tumor_sample_name|||string||
 |normal_sample_name|||string||
 

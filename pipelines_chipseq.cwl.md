@@ -20,9 +20,9 @@ Chipseq alignment with qc and creating homer tag directory
 |dbsnp_vcf|||File|['.tbi']|
 |omni_vcf|||File|['.tbi']|
 |intervals|||File||
-|per_base_intervals|||../types/labelled_file.yml#labelled_file[]?||
-|per_target_intervals|||../types/labelled_file.yml#labelled_file[]?||
-|summary_intervals|||../types/labelled_file.yml#labelled_file[]?||
+|per_base_intervals|||../types/labelled_file.yml#labelled_file[]||
+|per_target_intervals|||../types/labelled_file.yml#labelled_file[]||
+|summary_intervals|||../types/labelled_file.yml#labelled_file[]||
 |picard_metric_accumulation_level|||string||
 |bqsr_intervals|||string[]||
 |minimum_mapping_quality|||int?||
