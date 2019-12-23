@@ -20,6 +20,8 @@ mgibio/picard-cwl:2.18.1
 |bam|||File|['^.bai']|
 |reference|||['string', 'File']|['.fai', '^.dict']|
 |intervals|||File?||
+|minimum_mapping_quality||Minimum mapping quality for a read to contribute coverage.|int?||
+|minimum_base_quality||Minimum base quality for a base to contribute coverage. (N bases are considered to have negative infinite quality and will be excluded regardless of this value.)|int?||
 
 # Outputs
 

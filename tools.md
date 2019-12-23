@@ -62,7 +62,7 @@ List of tools CWLs
 |[deeptools_bamcoverage.cwl](https://github.com/genome/analysis-workflows/wiki/tools_deeptools_bamcoverage.cwl)|deepTools bamCoverage|quay.io/biocontainers/deeptools:3.1.3--py35h470a237_0|
 |[docm_add_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_docm_add_variants.cwl)|CombineVariants (GATK 3.6)|mgibio/cle:v1.4.2|
 |[docm_gatk_haplotype_caller.cwl](https://github.com/genome/analysis-workflows/wiki/tools_docm_gatk_haplotype_caller.cwl)|HaplotypeCaller (GATK 3.6)|mgibio/gatk-cwl:3.6.0|
-|[downsample.cwl](https://github.com/genome/analysis-workflows/wiki/tools_downsample.cwl)|downsample unaligned BAM|mgibio/cle:v1.3.1|
+|[downsample.cwl](https://github.com/genome/analysis-workflows/wiki/tools_downsample.cwl)|downsample unaligned BAM|broadinstitute/gatk:4.1.4.1|
 |[duphold.cwl](https://github.com/genome/analysis-workflows/wiki/tools_duphold.cwl)||mgibio/duphold-cwl:0.1.5|
 |[duplex_seq_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_duplex_seq_metrics.cwl)|collect duplex seq metrics|mgibio/dna-alignment:1.0.0|
 |[extract_hla_alleles.cwl](https://github.com/genome/analysis-workflows/wiki/tools_extract_hla_alleles.cwl)||ubuntu:xenial|
@@ -93,6 +93,7 @@ List of tools CWLs
 |[grolar.cwl](https://github.com/genome/analysis-workflows/wiki/tools_grolar.cwl)|grolar- pizzly gene fusion output parser|mgibio/grolar-cwl:1.0|
 |[group_reads.cwl](https://github.com/genome/analysis-workflows/wiki/tools_group_reads.cwl)|group reads by umi|mgibio/dna-alignment:1.0.0|
 |[hisat2_align.cwl](https://github.com/genome/analysis-workflows/wiki/tools_hisat2_align.cwl)|HISAT2: align|mgibio/rnaseq:1.0.0|
+|[hla_consensus.cwl](https://github.com/genome/analysis-workflows/wiki/tools_hla_consensus.cwl)|Script to create consensus from optitype and clinical HLA typing|python:3.7.4-slim-buster|
 |[homer_tag_directory.cwl](https://github.com/genome/analysis-workflows/wiki/tools_homer_tag_directory.cwl)|Creating the homer tag directory|mgibio/homer:4.10|
 |[index_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_bam.cwl)|samtools index|mgibio/samtools-cwl:1.0.0|
 |[index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|samtools index cram|mgibio/samtools-cwl:1.0.0|

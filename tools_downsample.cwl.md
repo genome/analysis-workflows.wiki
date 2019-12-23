@@ -11,17 +11,19 @@ downsample unaligned BAM
 # Docker Requirement
 
 
-mgibio/cle:v1.3.1
+broadinstitute/gatk:4.1.4.1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|bam|||File||
+|sam|||File||
 |probability|||float||
-|reference|||string||
+|reference|||['string', 'File']|['.fai', '^.dict']|
+|random_seed|||int?||
+|strategy|||['null', {'type': 'enum', 'symbols': ['HighAccuracy', 'ConstantMemory', 'Chained']}]||
 
 # Outputs
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|downsampled_bam|||File||
+|downsampled_sam|||File|['.md5', '^.bai']|

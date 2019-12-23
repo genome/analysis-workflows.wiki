@@ -14,7 +14,7 @@ exome alignment and germline variant detection
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict']|
 |bam|||File|['^.bai']|
-|emit_reference_confidence|||string||
+|emit_reference_confidence|||{'type': 'enum', 'symbols': ['NONE', 'BP_RESOLUTION', 'GVCF']}||
 |gvcf_gq_bands|||string[]||
 |intervals|||{'type': 'array', 'items': {'type': 'array', 'items': 'string'}}||
 |contamination_fraction|||string?||
