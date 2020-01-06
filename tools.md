@@ -56,6 +56,7 @@ List of tools CWLs
 |[collect_insert_size_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_insert_size_metrics.cwl)|collect insert size metrics|mgibio/picard-cwl:2.18.1|
 |[collect_wgs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_wgs_metrics.cwl)|collect WGS metrics|mgibio/picard-cwl:2.18.1|
 |[combine_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_combine_variants.cwl)|CombineVariants (GATK 3.6)|mgibio/cle:v1.3.1|
+|[combine_variants_concordance.cwl](https://github.com/genome/analysis-workflows/wiki/tools_combine_variants_concordance.cwl)|CombineVariants (GATK 3.6)|mgibio/gatk-cwl:3.6.0|
 |[combine_variants_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/tools_combine_variants_wgs.cwl)|CombineVariants (GATK 3.6)|mgibio/cle:v1.3.1|
 |[concordance.cwl](https://github.com/genome/analysis-workflows/wiki/tools_concordance.cwl)|Concordance checking between Tumor and Normal BAM|brentp/somalier:v0.1.5|
 |[cram_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cram_to_bam.cwl)|samtools view cram to bam|mgibio/samtools-cwl:1.0.0|
@@ -65,6 +66,8 @@ List of tools CWLs
 |[downsample.cwl](https://github.com/genome/analysis-workflows/wiki/tools_downsample.cwl)|downsample unaligned BAM|broadinstitute/gatk:4.1.4.1|
 |[duphold.cwl](https://github.com/genome/analysis-workflows/wiki/tools_duphold.cwl)||mgibio/duphold-cwl:0.1.5|
 |[duplex_seq_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_duplex_seq_metrics.cwl)|collect duplex seq metrics|mgibio/dna-alignment:1.0.0|
+|[eval_cle_gold.cwl](https://github.com/genome/analysis-workflows/wiki/tools_eval_cle_gold.cwl)|Make CLE gold evaluation output and vaf report|ubuntu:bionic|
+|[eval_vaf_report.cwl](https://github.com/genome/analysis-workflows/wiki/tools_eval_vaf_report.cwl)|Generate vaf report for concordance analysis|ubuntu:bionic|
 |[extract_hla_alleles.cwl](https://github.com/genome/analysis-workflows/wiki/tools_extract_hla_alleles.cwl)||ubuntu:xenial|
 |[extract_umis.cwl](https://github.com/genome/analysis-workflows/wiki/tools_extract_umis.cwl)|extract umis from bam|mgibio/dna-alignment:1.0.0|
 |[fastq_align_and_tag.cwl](https://github.com/genome/analysis-workflows/wiki/tools_fastq_align_and_tag.cwl)|align with bwa_mem and tag|mgibio/alignment_helper-cwl:1.0.0|
@@ -135,6 +138,7 @@ List of tools CWLs
 |[set_filter_status.cwl](https://github.com/genome/analysis-workflows/wiki/tools_set_filter_status.cwl)|create filtered VCF|mgibio/cle:v1.3.1|
 |[single_sample_docm_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_single_sample_docm_filter.cwl)|docm filter|mgibio/perl_helper-cwl:1.0.0|
 |[smoove.cwl](https://github.com/genome/analysis-workflows/wiki/tools_smoove.cwl)|Run Smoove v0.1.6|brentp/smoove@sha256:9d5098d3882df1443aae36922d36b5188af1cb9b8f83dab4a9ed041a6a8019cc|
+|[sompy.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sompy.cwl)|som.py compares variants in vcf by location and alleles (using bcftools isec).|pkrusche/hap.py:v0.3.9|
 |[sort_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sort_vcf.cwl)|Sort VCF|mgibio/picard-cwl:2.18.1|
 |[split_interval_list.cwl](https://github.com/genome/analysis-workflows/wiki/tools_split_interval_list.cwl)||mgibio/cle:v1.3.1|
 |[split_interval_list_to_bed.cwl](https://github.com/genome/analysis-workflows/wiki/tools_split_interval_list_to_bed.cwl)||mgibio/cle:v1.4.2|

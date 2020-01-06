@@ -60,4 +60,6 @@ List of subworkflows CWLs
 |[varscan.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_varscan.cwl)|varscan somatic workflow|
 |[varscan_germline.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_varscan_germline.cwl)|Varscan Workflow|
 |[varscan_pre_and_post_processing.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_varscan_pre_and_post_processing.cwl)|Varscan Workflow|
+|[vcf_eval_cle_gold.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_vcf_eval_cle_gold.cwl)|CLE gold vcf evaluation workflow|
+|[vcf_eval_concordance.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_vcf_eval_concordance.cwl)|Vcf concordance evaluation workflow|
 |[vcf_readcount_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_vcf_readcount_annotator.cwl)|Add snv and indel bam-readcount files to a vcf|

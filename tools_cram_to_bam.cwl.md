@@ -16,7 +16,7 @@ mgibio/samtools-cwl:1.0.0
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|reference|||string||
+|reference|||['string', 'File']|['.fai', '^.dict']|
 |cram|||File|['^.crai']|
 
 # Outputs

@@ -13,7 +13,7 @@ cram_to_bam workflow
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |cram|||File|['^.crai']|
-|reference|||string||
+|reference|||['string', 'File']|['.fai', '^.dict']|
 
 # Outputs
 

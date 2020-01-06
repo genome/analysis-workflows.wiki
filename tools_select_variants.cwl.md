@@ -22,6 +22,7 @@ mgibio/gatk-cwl:3.6.0
 |exclude_filtered|||boolean?||
 |output_vcf_basename|||string?||
 |samples_to_include||include genotypes from this sample|string[]?||
+|select_type||select only a certain type of variants|['null', {'type': 'enum', 'symbols': ['INDEL', 'SNP', 'MIXED', 'MNP', 'SYMBOLIC', 'NO_VARIATION']}]||
 
 # Outputs
 
