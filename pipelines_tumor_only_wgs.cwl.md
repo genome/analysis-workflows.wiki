@@ -21,7 +21,7 @@ wgs alignment and tumor-only variant detection
 |qc_intervals|||File||
 |picard_metric_accumulation_level|||string||
 |variant_detection_intervals|||File||
-|vep_cache_dir|||string||
+|vep_cache_dir|||['string', 'Directory']||
 |vep_ensembl_assembly||genome assembly to use in vep. Examples: GRCh38 or GRCm38|string||
 |vep_ensembl_version||ensembl version - Must be present in the cache directory. Example: 95|string||
 |vep_ensembl_species||ensembl species - Must be present in the cache directory. Examples: homo_sapiens or mus_musculus|string||

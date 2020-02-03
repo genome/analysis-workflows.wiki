@@ -49,7 +49,7 @@ Replace legacy AML Trio Assay
 |docm_vcf|||File|['.tbi']|
 |filter_docm_variants|||boolean?||
 |filter_minimum_depth|||int?||
-|vep_cache_dir|||string||
+|vep_cache_dir|||['string', 'Directory']||
 |synonyms_file|||File?||
 |annotate_coding_only|||boolean?||
 |germline_coding_only|||boolean?||
