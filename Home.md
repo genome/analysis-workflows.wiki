@@ -23,3 +23,8 @@ All [[subworkflows|subworkflows]] have auto-generated documentation, each page p
 
 ## Pipelines
 All [[pipelines|pipelines]] have auto-generated documentation, each page populated with the source CWL formatted documentation.
+
+
+# Questions
+
+Please see the [[FAQ|Frequently Asked Questions (FAQ)]] for answers to common questions or [submit a new Issue](https://github.com/genome/analysis-workflows/issues) for assistance.
