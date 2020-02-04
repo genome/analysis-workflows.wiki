@@ -154,17 +154,7 @@ done
 ## Known Variants (these are all human-only)
 
 #### Mills <abbr title="Alignment">![Alignment](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/a_sm.png)</abbr><abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr>
-
-<details><summary>human</summary>
-<p>
-
-```
-mkdir $BASEDIR/known_variants/
-wget ...
-```
-
-</p>
-</details>
+<p>The Mills input has been merged into the known indels input in the GATK resource bundle and will be removed as an input shortly</p>
 
 
 #### known_indels <abbr title="Alignment">![Alignment](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/a_sm.png)</abbr><abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr>
