@@ -91,7 +91,29 @@ done
 </details>
 
 #### STAR-fusion index <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
-(sridhar)
+<details><summary>human</summary>
+<p> In the `trinityctat/starfusion` docker container:
+
+```
+mkdir -p $BASEDIR/aligner_indices/star_fusion 
+cd $BASEDIR/aligner_indices/star_fusion
+/usr/local/src/STAR-Fusion/ctat-genome-lib-builder/prep_genome_lib.pl --CPU 10 --genome_fa $BASEDIR/reference_genome/all_sequences.fa --gtf $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf --pfam_db current --dfam_db human --output_dir $BASEDIR/aligner_indices/star_fusion"
+```
+
+</p>
+</details>
+
+<details><summary>human</summary>
+<p> In the `trinityctat/starfusion` docker container:
+
+```
+mkdir -p $BASEDIR/aligner_indices/star_fusion 
+cd $BASEDIR/aligner_indices/star_fusion
+/usr/local/src/STAR-Fusion/ctat-genome-lib-builder/prep_genome_lib.pl --CPU 10 --genome_fa $BASEDIR/reference_genome/all_sequences.fa --gtf $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf --pfam_db current --dfam_db mouse --output_dir $BASEDIR/aligner_indices/star_fusion"
+```
+
+</p>
+</details>
 
 #### HISAT Index (for older pipeline versions only) <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 
