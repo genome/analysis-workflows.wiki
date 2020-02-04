@@ -399,6 +399,7 @@ gtfToGenePred -genePredExt -geneNameAsName2 -ignoreGroupsWithoutExons $BASEDIR/r
 
 </p>
 </details>
+
 #### Ribosomal genes for QC <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 
 
