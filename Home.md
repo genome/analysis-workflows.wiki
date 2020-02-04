@@ -10,7 +10,7 @@ This section outlines the [[Whole Genome Sequencing (WGS) Clinical Assay|Whole G
 
 # Inputs
 
-Many pipelines have common inputs that are used throughout the repository. See [Gathering input files](https://github.com/genome/analysis-workflows/wiki/Gathering-input-files) for additional documentation on these common inputs. In addition, each tool, subworkflow and pipeline has a specific list of inputs automatically documented by the CWL descriptions of each. See the below [[TOC|Table of Contents]]
+Many pipelines have common inputs that are used throughout the repository. See [Gathering input files](https://github.com/genome/analysis-workflows/wiki/Gathering-input-files) for additional documentation on these common inputs. In addition, each tool, subworkflow and pipeline has a specific list of inputs automatically documented by the CWL descriptions of each. See the below [TOC](https://github.com/genome/analysis-workflows/wiki#table-of-contents)
 
 # Table of Contents
 
