@@ -124,8 +124,3 @@ The Common Workflow Language (CWL) definitions for the entire workflow are conta
 | tumorSV.vcf.gz.tbi | | | |
 | variants.annotated.tsv | | | |
 | WgsMetrics.txt | | | |
-
-
-
-# Known Issues
-This workflow currently only runs on Cromwell version 35 or lower. MGI users should use `registry.gsc.wustl.edu/apipe-builder/genome_perl_environment:7`
