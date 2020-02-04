@@ -24,7 +24,10 @@ def get_file_list_of_folder(subfolder):
     url = os.path.join(api_url(), subfolder)
     r = s.get(url)
     file_hashes = yaml.load(r.content, Loader=yaml.FullLoader)
-    return map(lambda file_hash : (file_hash['name'], file_hash['download_url']), file_hashes)
+    if isinstance(file_hashes, list) and isinstance(file_hashes[0], dict) and 'name' in file_hashes[0] and 'download_url' in file_hashes[0]:
+        return map(lambda file_hash : (file_hash['name'], file_hash['download_url']), file_hashes)
+    else:
+        raise Exception("Unexpected return value for https://api.github.com/{}: {}".format(url, file_hashes))
 
 def parse_file(file_url):
     s = requests.Session()
