@@ -132,6 +132,7 @@ $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig >$BASEDIR/rna_seq_an
 ```
 mkdir -p $BASEDIR/rna_seq_annotation
 wget -O $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz ftp://ftp.ensembl.org/pub/release-95/gtf/mus_musculus/Mus_musculus.GRCm38.95.gtf.gz -o $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz
+gunzip $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz
 ```
 
 </p>
