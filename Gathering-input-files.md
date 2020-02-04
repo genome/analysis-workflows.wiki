@@ -18,7 +18,7 @@ Before running any snippets, make a directory where you'd like this cache to be 
 #### fasta <abbr title="Alignment">![Alignment](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/a_sm.png)</abbr><abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr><abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr><abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
-Note that we used a slightly modified version of the GRCh38 reference which N-masks a single contig. That contig contained a duplication of the U2AF1 gene locus, resulting in multi-mapping and loss of variant calls in that important cancer gene.  The coordinate system is preserved and alignments should be otherwise unaffected.
+Note that we use a slightly modified version of the GRCh38 reference which N-masks a single contig. That contig contained a duplication of the U2AF1 gene locus, resulting in multi-mapping and loss of variant calls in that important cancer gene.  The coordinate system is preserved and alignments should be otherwise unaffected.
 
 ```
 mkdir -p $BASEDIR/reference_genome
@@ -28,13 +28,15 @@ gunzip $BASEDIR/reference_genome/all_sequences.fa.gz
 
 </p>
 </details>
+
 <details><summary>mouse</summary>
 <p>
 
 ```
 mkdir -p $BASEDIR/reference_genome
 wget -O $BASEDIR/reference_genome/all_sequences.fa.gz https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/reference_GRCm38/all_sequences.fa.gz
-gunzip $BASEDIR/reference_genome/all_sequences.fa.gz```
+gunzip $BASEDIR/reference_genome/all_sequences.fa.gz
+```
 
 </p>
 </details>
