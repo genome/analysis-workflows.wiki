@@ -380,6 +380,16 @@ Rscript -e 'library(biomaRt);mart <- useMart("ENSEMBL_MART_ENSEMBL", dataset = "
 
 #### Refflat genes <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 
+<details><summary>human</summary>
+<p>
+
+```
+
+```
+
+</p>
+</details>
+
 #### Ribosomal genes <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 
 
@@ -387,20 +397,11 @@ Rscript -e 'library(biomaRt);mart <- useMart("ENSEMBL_MART_ENSEMBL", dataset = "
 
 #### Illumina adapters <abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr>
 
-<details><summary>human</summary>
+<details><summary>human or mouse</summary>
 <p>
 
-```python
-print("hello world!")
-```
-
-</p>
-</details>
-<details><summary>mouse</summary>
-<p>
-
-```python
-print("hello world!")
+```cd $BASEDIR
+wget https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/illumina_multiplex.fa
 ```
 
 </p>
@@ -408,12 +409,13 @@ print("hello world!")
 
 #### QC annotation files <abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr>
 
-(get these from Sai)
 <details><summary>human</summary>
 <p>
 
-```python
-print("hello world!")
+```
+cd $BASEDIR/aligner_indices/biscuit_0.3.8
+wget http://zwdzwd.io/BISCUITqc/hg38_QC_assets.zip
+unzip hg38_QC_assets.zip
 ```
 
 </p>
@@ -421,8 +423,9 @@ print("hello world!")
 <details><summary>mouse</summary>
 <p>
 
-```python
-print("hello world!")
+```cd $BASEDIR/aligner_indices/biscuit_0.3.8
+wget http://zwdzwd.io/BISCUITqc/mm10_QC_assets.zip
+unzip mm10_QC_assets.zip
 ```
 
 </p>
