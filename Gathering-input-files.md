@@ -344,6 +344,8 @@ kallisto index -i $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.ka
 </details>
 <details><summary>mouse</summary>
 <p>
+From docker image `mgibio/rnaseq`
+
 
 ```
 kallisto index -i $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.cdna.all.fa.kallisto.idx $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.cdna.all.fa.gz"
@@ -353,6 +355,28 @@ kallisto index -i $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.cdna.all.fa.ka
 </details>
 
 #### Kallisto gene translation table <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
+
+<details><summary>human</summary>
+<p>
+From docker image `quay.io/biocontainers/bioconductor-biomart:2.42.0--r36_0`
+
+```
+cd $BASEDIR/rna_seq_annotation/
+Rscript -e 'library(biomaRt);mart <- useMart("ENSEMBL_MART_ENSEMBL", dataset = "hsapiens_gene_ensembl", host="http://jan2019.archive.ensembl.org/");t2g <- getBM(attributes=c("ensembl_transcript_id", "ensembl_gene_id", "external_gene_name"), mart=mart);t2g <- t2g[order(t2g$ensembl_gene_id), ]; write.table(t2g,"ensembl95.transcriptToGene.tsv",sep="\t",row.names=F,quote=F)'
+```
+
+</p>
+</details>
+<details><summary>mouse</summary>
+<p>
+From docker image `quay.io/biocontainers/bioconductor-biomart:2.42.0--r36_0`
+```
+cd $BASEDIR/rna_seq_annotation/
+Rscript -e 'library(biomaRt);mart <- useMart("ENSEMBL_MART_ENSEMBL", dataset = "mmusculus_gene_ensembl", host="http://jan2019.archive.ensembl.org/");t2g <- getBM(attributes=c("ensembl_transcript_id", "ensembl_gene_id", "external_gene_name"), mart=mart);t2g <- t2g[order(t2g$ensembl_gene_id), ]; write.table(t2g,"ensembl95.transcriptToGene.tsv",sep="\t",row.names=F,quote=F)'
+```
+
+</p>
+</details>
 
 #### Refflat genes <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 
