@@ -21,7 +21,9 @@ Before running any snippets, make a directory where you'd like this cache to be 
 Note that we used a slightly modified version of the GRCh38 reference which N-masks a single contig. That contig contained a duplication of the U2AF1 gene locus, resulting in multi-mapping and loss of variant calls in that important cancer gene.  The coordinate system is preserved and alignments should be otherwise unaffected.
 
 ```
-wget -O $BASEDIR/reference_genome/all_sequences.fa ...
+mkdir -p $BASEDIR/reference_genome
+wget -O $BASEDIR/reference_genome/all_sequences.fa.gz https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/reference_GRCh38/all_sequences.fa.gz
+gunzip $BASEDIR/reference_genome/all_sequences.fa.gz
 ```
 
 </p>
@@ -30,8 +32,9 @@ wget -O $BASEDIR/reference_genome/all_sequences.fa ...
 <p>
 
 ```
-wget -O $BASEDIR/reference_genome/all_sequences.fa ...
-```
+mkdir -p $BASEDIR/reference_genome
+wget -O $BASEDIR/reference_genome/all_sequences.fa.gz https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/reference_GRCm38/all_sequences.fa.gz
+gunzip $BASEDIR/reference_genome/all_sequences.fa.gz```
 
 </p>
 </details>
