@@ -97,7 +97,7 @@ Inside that container, run the following (mount the appropriate volumes if neede
 
 ```
 mkdir $BASEDIR/vep_cache
-/usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR <temp_dir> --AUTO cf --SPECIES mus_musculus --ASSEMBLY GRCm38
+/usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR $BASEDIR/vep_cache --AUTO cf --SPECIES mus_musculus --ASSEMBLY GRCm38
 ```
 
 If for some reason the desired cache version and docker image version in use do not match, add `--CACHE_VERSION <version>`
