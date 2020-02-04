@@ -76,6 +76,89 @@ java -jar /opt/picard/picard.jar CreateSequenceDictionary R=$BASEDIR/reference_g
 </p>
 </details>
 
+## Ensembl/VEP annotation files
+
+#### VEP cache <abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr><abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
+<details><summary>human</summary>
+<p>Select the most recent [docker image from your desired ensembl version](https://hub.docker.com/r/ensemblorg/ensembl-vep/tags).  Our current release uses `ensemblorg/ensembl-vep:release_95.0`
+Inside that container, run the following (mount the appropriate volumes if needed):
+
+```
+mkdir $BASEDIR/vep_cache
+/usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR $BASEDIR/VEP_cache --AUTO cf --SPECIES homo_sapiens --ASSEMBLY GRCh38
+```
+
+If for some reason the desired cache version and docker image version in use do not match, add `--CACHE_VERSION <version>`
+</p>
+</details>
+<details><summary>mouse</summary>
+<p>Select the most recent [docker image from your desired ensembl version](https://hub.docker.com/r/ensemblorg/ensembl-vep/tags).  Our current release uses `ensemblorg/ensembl-vep:release_95.0`
+Inside that container, run the following (mount the appropriate volumes if needed):
+
+```
+mkdir $BASEDIR/vep_cache
+/usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR <temp_dir> --AUTO cf --SPECIES mus_musculus --ASSEMBLY GRCm38
+```
+
+If for some reason the desired cache version and docker image version in use do not match, add `--CACHE_VERSION <version>`
+</p>
+</details>
+
+#### Genes/Transcripts GTF <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
+<details><summary>human</summary>
+<p>
+
+```
+mkdir -p $BASEDIR/rna_seq_annotation
+cd $BASEDIR/rna_seq_annotation
+wget -O $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.gz ftp://ftp.ensembl.org/pub/release-95/gtf/homo_sapiens/Homo_sapiens.GRCh38.95.gtf.gz
+gunzip Homo_sapiens.GRCh38.95.gtf.gz
+```
+
+The reference uses "chr" prefixes (chr1, chr2, chr3), while the Ensembl gtf does not (1, 2, 3), so we need to convert the gtf: 
+
+```cd $BASEDIR/rna_seq_annotation/
+wget https://raw.githubusercontent.com/chrisamiller/convertEnsemblGTF/master/convertEnsemblGTF.pl
+mv $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig
+perl convertEnsemblGTF.pl $BASEDIR/reference/all_sequences.fa.dict $BASEDIR/vep_cache/homo_sapiens/95_GRCh38/chr_synonyms.txt 
+$BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig >$BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf && rm -f $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig
+```
+
+</p>
+</details>
+<details><summary>mouse</summary>
+<p>
+
+```
+mkdir -p $BASEDIR/rna_seq_annotation
+wget -O $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz ftp://ftp.ensembl.org/pub/release-95/gtf/mus_musculus/Mus_musculus.GRCm38.95.gtf.gz -o $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz
+```
+
+</p>
+</details>
+
+#### Transcriptome cDNA reference <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
+<details><summary>human</summary>
+<p>
+Note that we're not going to convert these coordinates from [1,2,3] to [chr1,chr2,chr3], since Kallisto doesn't include coordinates in it's output.  If pseudobams from kallisto are desired, that conversion would need to be done.
+
+```
+wget -O $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.cdna.all.fa.gz http://ftp.ensembl.org/pub/release-95/fasta/homo_sapiens/cdna/Homo_sapiens.GRCh38.cdna.all.fa.gz
+```
+
+</p>
+</details>
+<details><summary>mouse</summary>
+<p>
+
+```
+wget -O $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.gz ftp://ftp.ensembl.org/pub/release-95/fasta/mus_musculus/cdna/Mus_musculus.GRCm38.cdna.all.fa.gz
+```
+
+</p>
+</details>
+
+
 ## Aligner indices 
 
 #### bwa mem index <abbr title="Alignment">![Alignment](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/a_sm.png)</abbr><abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr>
@@ -245,88 +328,6 @@ bcftools annotate -x ^INFO/AF,INFO/AF_afr,INFO/AF_amr,INFO/AF_asj,INFO/AF_eas,IN
 
 ```
 wget -O $BASEDIR/known_variants/somalier_GRCh38.vcf.gz https://github.com/brentp/somalier/files/3412456/sites.hg38.vcf.gz
-```
-
-</p>
-</details>
-
-## Ensembl/VEP annotation files
-
-#### VEP cache <abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr><abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
-<details><summary>human</summary>
-<p>Select the most recent [docker image from your desired ensembl version](https://hub.docker.com/r/ensemblorg/ensembl-vep/tags).  Our current release uses `ensemblorg/ensembl-vep:release_95.0`
-Inside that container, run the following (mount the appropriate volumes if needed):
-
-```
-mkdir $BASEDIR/vep_cache
-/usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR $BASEDIR/VEP_cache --AUTO cf --SPECIES homo_sapiens --ASSEMBLY GRCh38
-```
-
-If for some reason the desired cache version and docker image version in use do not match, add `--CACHE_VERSION <version>`
-</p>
-</details>
-<details><summary>mouse</summary>
-<p>Select the most recent [docker image from your desired ensembl version](https://hub.docker.com/r/ensemblorg/ensembl-vep/tags).  Our current release uses `ensemblorg/ensembl-vep:release_95.0`
-Inside that container, run the following (mount the appropriate volumes if needed):
-
-```
-mkdir $BASEDIR/vep_cache
-/usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR <temp_dir> --AUTO cf --SPECIES mus_musculus --ASSEMBLY GRCm38
-```
-
-If for some reason the desired cache version and docker image version in use do not match, add `--CACHE_VERSION <version>`
-</p>
-</details>
-
-#### Genes/Transcripts GTF <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
-<details><summary>human</summary>
-<p>
-
-```
-mkdir -p $BASEDIR/rna_seq_annotation
-cd $BASEDIR/rna_seq_annotation
-wget -O $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.gz ftp://ftp.ensembl.org/pub/release-95/gtf/homo_sapiens/Homo_sapiens.GRCh38.95.gtf.gz
-gunzip Homo_sapiens.GRCh38.95.gtf.gz
-```
-
-The reference uses "chr" prefixes (chr1, chr2, chr3), while the Ensembl gtf does not (1, 2, 3), so we need to convert the gtf: 
-
-```cd $BASEDIR/rna_seq_annotation/
-wget https://raw.githubusercontent.com/chrisamiller/convertEnsemblGTF/master/convertEnsemblGTF.pl
-mv $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig
-perl convertEnsemblGTF.pl $BASEDIR/reference/all_sequences.fa.dict $BASEDIR/vep_cache/homo_sapiens/95_GRCh38/chr_synonyms.txt 
-$BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig >$BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf && rm -f $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig
-```
-
-</p>
-</details>
-<details><summary>mouse</summary>
-<p>
-
-```
-mkdir -p $BASEDIR/rna_seq_annotation
-wget -O $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz ftp://ftp.ensembl.org/pub/release-95/gtf/mus_musculus/Mus_musculus.GRCm38.95.gtf.gz -o $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz
-```
-
-</p>
-</details>
-
-#### Transcriptome cDNA reference <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
-<details><summary>human</summary>
-<p>
-Note that we're not going to convert these coordinates from [1,2,3] to [chr1,chr2,chr3], since Kallisto doesn't include coordinates in it's output.  If pseudobams from kallisto are desired, that conversion would need to be done.
-
-```
-wget -O $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.cdna.all.fa.gz http://ftp.ensembl.org/pub/release-95/fasta/homo_sapiens/cdna/Homo_sapiens.GRCh38.cdna.all.fa.gz
-```
-
-</p>
-</details>
-<details><summary>mouse</summary>
-<p>
-
-```
-wget -O $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.gz ftp://ftp.ensembl.org/pub/release-95/fasta/mus_musculus/cdna/Mus_musculus.GRCm38.cdna.all.fa.gz
 ```
 
 </p>
