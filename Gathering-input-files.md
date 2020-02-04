@@ -59,7 +59,7 @@ From docker image `mgibio/samtools-cwl:1.0.0`
 From docker image `mgibio/picard-cwl:2.18.1`
 
 ```
-java -jar picard.jar CreateSequenceDictionary R=$BASEDIR/reference_genome/all_sequences.fa O=$BASEDIR/reference_genome/all_sequences.fa.dict
+java -jar /opt/picard/picard.jar CreateSequenceDictionary R=$BASEDIR/reference_genome/all_sequences.fa O=$BASEDIR/reference_genome/all_sequences.fa.dict
 ```
 
 </p>
