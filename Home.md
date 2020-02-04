@@ -2,7 +2,7 @@ An analysis tutorial to match the CWL workflows in this repo.
 # Table of Contents
 This section outlines the Whole Genome Clinical Assay developed at the McDonnell Genome Institute with assistance from the Institute of Clinical and Translational Sciences at Washington University School of Medicine## 
 <ol start="0">
-  <li><strong>Pipelines</strong></li>
+  <li><strong>Pipelines </strong></li>
   <ol start="i">
     <li>[[Whole Genome Sequencing Clinical Assay|Whole Genome Sequencing Clinical Assay]]</li>
   </ol>
