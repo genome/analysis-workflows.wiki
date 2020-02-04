@@ -103,7 +103,7 @@ cd $BASEDIR/aligner_indices/star_fusion
 </p>
 </details>
 
-<details><summary>human</summary>
+<details><summary>mouse</summary>
 <p> In the `trinityctat/starfusion` docker container:
 
 ```
@@ -336,6 +336,7 @@ wget -O $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.gz ftp://ftp
 
 </p>
 </details>
+
 ## Other Transcriptome files
 
 
