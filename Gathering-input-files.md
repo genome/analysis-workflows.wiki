@@ -207,7 +207,7 @@ cd $BASEDIR/aligner_indices/star_fusion
 #### HISAT Index (for older pipeline versions only) <abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
 
 <details><summary>human or mouse</summary>
-<p> NOTE - if you're just updating the ensembl build and not the reference, you can skip this step and copy the other index over - it is not dependent on the transcriptome, only the genome. 
+<p> 
 
 From docker image: `mgibio/rnaseq`
 
@@ -218,7 +218,7 @@ for i in all_sequences.fa all_sequences.fa.fai all_sequences.dict all_sequences.
     ln -s $BASEDIR/reference_genome/$i .
 done
 echo "This is a placeholder file to pass to CWL to refer to all the index files and be a parameter to HISAT2." >GRCm38
-/opt/hisat2/hisat2.1.0/hisat2-build -p 8 all_sequences.fa GRCm38"
+/opt/hisat2/hisat2-2.1.0/hisat2-build -p 8 all_sequences.fa GRCm38"
 ```
 </p>
 </details>
