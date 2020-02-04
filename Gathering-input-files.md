@@ -373,9 +373,11 @@ Rscript -e 'library(biomaRt);mart <- useMart("ENSEMBL_MART_ENSEMBL", dataset = "
 
 </p>
 </details>
+
 <details><summary>mouse</summary>
 <p>
 From docker image `quay.io/biocontainers/bioconductor-biomart:2.42.0--r36_0`
+
 ```
 cd $BASEDIR/rna_seq_annotation/
 Rscript -e 'library(biomaRt);mart <- useMart("ENSEMBL_MART_ENSEMBL", dataset = "mmusculus_gene_ensembl", host="http://jan2019.archive.ensembl.org/");t2g <- getBM(attributes=c("ensembl_transcript_id", "ensembl_gene_id", "external_gene_name"), mart=mart);t2g <- t2g[order(t2g$ensembl_gene_id), ]; write.table(t2g,"ensembl95.transcriptToGene.tsv",sep="\t",row.names=F,quote=F)'
