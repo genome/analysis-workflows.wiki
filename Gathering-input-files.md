@@ -3,7 +3,7 @@ There are dozens of input files needed for these pipelines.  These include thing
 If you just want to grab a pre-built blob containing all of these files, visit the links below
 (work in progress)
 
-To create them yourself, follow the links below, each labelled with key pipelines for which they're needed (or access all snippets in one large script here:  human   mouse)
+To create them yourself, follow the links below, each labelled with key pipelines for which they're needed
 
 * <abbr title="Alignment"><abbr title="Alignment">![Alignment](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/a_sm.png)</abbr></abbr> Alignment
 * <abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr> - Germline variant calling
