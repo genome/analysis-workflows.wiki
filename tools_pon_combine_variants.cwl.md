@@ -11,7 +11,7 @@ CombineVariants for Panel of Normals
 # Docker Requirement
 
 
-mgibio/cle:v1.3.1
+mgibio/gatk-cwl:3.6.0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

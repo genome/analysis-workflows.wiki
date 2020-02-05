@@ -11,7 +11,7 @@ sort BAM by position
 # Docker Requirement
 
 
-mgibio/cle:v1.3.1
+mgibio/sambamba-cwl:0.6.4
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

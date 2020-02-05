@@ -11,7 +11,7 @@ remove END INFO tags
 # Docker Requirement
 
 
-mgibio/cle:v1.3.1
+mgibio/bcftools-cwl:1.3.1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
