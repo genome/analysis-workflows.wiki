@@ -65,14 +65,14 @@ example input file = analysis_workflows/example_data/somatic_exome.yaml
 |annotate_coding_only|||boolean?||
 |vep_pick|||['null', {'type': 'enum', 'symbols': ['pick', 'flag_pick', 'pick_allele', 'per_gene', 'pick_allele_gene', 'flag_pick_allele', 'flag_pick_allele_gene']}]||
 |cle_vcf_filter|||boolean||
-|variants_to_table_fields|||string[]||
-|variants_to_table_genotype_fields|||string[]||
-|vep_to_table_fields|||string[]||
+|variants_to_table_fields||The names of one or more standard VCF fields or INFO fields to include in the output table|string[]||
+|variants_to_table_genotype_fields||The name of a genotype field to include in the output table|string[]||
+|vep_to_table_fields||VEP fields in final output|string[]||
 |vep_custom_annotations||custom type, check types directory for input format|../types/vep_custom_annotation.yml#vep_custom_annotation[]||
-|manta_call_regions|||File?|['.tbi']|
-|manta_non_wgs|||boolean?||
-|manta_output_contigs|||boolean?||
-|somalier_vcf|||File||
+|manta_call_regions||bgzip-compressed, tabix-indexed BED file specifiying regions to which manta structural variant analysis is limited|File?|['.tbi']|
+|manta_non_wgs||toggles on or off manta settings for WES vs. WGS mode for structural variant detection|boolean?||
+|manta_output_contigs||if set to true configures manta to output assembled contig sequences in the final VCF files|boolean?||
+|somalier_vcf||a vcf file of known polymorphic sites for somalier to compare normal and tumor samples for identity; sites files can be found at: https://github.com/brentp/somalier/releases|File||
 |tumor_sample_name|||string||
 |normal_sample_name|||string||
 |known_variants||Previously discovered variants to be flagged in this pipelines's output vcf|File?|['.tbi']|
