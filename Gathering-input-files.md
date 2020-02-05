@@ -12,7 +12,10 @@ To create them yourself, follow the links below, each labelled with key pipeline
 * <abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr> Bisulfite
 
 Before running any snippets, make a directory where you'd like this cache to be stored, and set the `BASEDIR` variable to point to it:
-```BASEDIR=/path/to/annotation_data_grch38_ens95```
+
+```
+BASEDIR=/path/to/annotation_data_grch38_ens95
+```
 
 ## Reference genome 
 #### fasta <abbr title="Alignment">![Alignment](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/a_sm.png)</abbr><abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr><abbr title="Bisulfite">![Bisulfite](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/b_sm.png)</abbr><abbr title="RNAseq">![RNAseq](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/r_sm.png)</abbr>
@@ -117,7 +120,8 @@ gunzip Homo_sapiens.GRCh38.95.gtf.gz
 
 The reference uses "chr" prefixes (chr1, chr2, chr3), while the Ensembl gtf does not (1, 2, 3), so we need to convert the gtf: 
 
-```cd $BASEDIR/rna_seq_annotation/
+```
+cd $BASEDIR/rna_seq_annotation/
 wget https://raw.githubusercontent.com/chrisamiller/convertEnsemblGTF/master/convertEnsemblGTF.pl
 mv $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf $BASEDIR/rna_seq_annotation/Homo_sapiens.GRCh38.95.gtf.orig
 perl convertEnsemblGTF.pl $BASEDIR/reference_genome/all_sequences.dict $BASEDIR/vep_cache/homo_sapiens/95_GRCh38/chr_synonyms.txt 
@@ -440,7 +444,8 @@ grep 'gene_biotype "rRNA"' $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gt
 <details><summary>human or mouse</summary>
 <p>
 
-```cd $BASEDIR
+```
+cd $BASEDIR
 wget https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/illumina_multiplex.fa
 ```
 
@@ -463,7 +468,8 @@ unzip hg38_QC_assets.zip
 <details><summary>mouse</summary>
 <p>
 
-```cd $BASEDIR/aligner_indices/biscuit_0.3.8
+```
+cd $BASEDIR/aligner_indices/biscuit_0.3.8
 wget http://zwdzwd.io/BISCUITqc/mm10_QC_assets.zip
 unzip mm10_QC_assets.zip
 ```
