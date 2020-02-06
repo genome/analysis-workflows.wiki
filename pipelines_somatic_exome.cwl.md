@@ -55,15 +55,15 @@ example input file = analysis_workflows/example_data/somatic_exome.yaml
 |varscan_p_value|||float?||
 |varscan_max_normal_freq|||float?||
 |pindel_insert_size|||int||
-|docm_vcf|||File|['.tbi']|
+|docm_vcf||The set of alleles that gatk haplotype caller will use to force-call regardless of evidence|File|['.tbi']|
 |filter_docm_variants|||boolean?||
-|vep_cache_dir|||['string', 'Directory']||
+|vep_cache_dir||path to the vep cache directory, available at: https://useast.ensembl.org/info/docs/tools/vep/script/vep_cache.html#pre|['string', 'Directory']||
 |vep_ensembl_assembly||genome assembly to use in vep. Examples: GRCh38 or GRCm38|string||
 |vep_ensembl_version||ensembl version - Must be present in the cache directory. Example: 95|string||
 |vep_ensembl_species||ensembl species - Must be present in the cache directory. Examples: homo_sapiens or mus_musculus|string||
-|synonyms_file|||File?||
-|annotate_coding_only|||boolean?||
-|vep_pick|||['null', {'type': 'enum', 'symbols': ['pick', 'flag_pick', 'pick_allele', 'per_gene', 'pick_allele_gene', 'flag_pick_allele', 'flag_pick_allele_gene']}]||
+|synonyms_file||synonyms_file allows the use of different chromosome identifiers in vep inputs or annotation files (cache, database, GFF, custom file, fasta). File should be tab-delimited with the primary identifier in column 1 and the synonym in column 2.|File?||
+|annotate_coding_only||if set to true, vep only returns consequences that fall in the coding regions of transcripts|boolean?||
+|vep_pick||configures how vep will annotate genomic features that each variant overlaps; for a detailed description of each option see https://useast.ensembl.org/info/docs/tools/vep/script/vep_other.html#pick_allele_gene_eg|['null', {'type': 'enum', 'symbols': ['pick', 'flag_pick', 'pick_allele', 'per_gene', 'pick_allele_gene', 'flag_pick_allele', 'flag_pick_allele_gene']}]||
 |cle_vcf_filter|||boolean||
 |variants_to_table_fields||The names of one or more standard VCF fields or INFO fields to include in the output table|string[]||
 |variants_to_table_genotype_fields||The name of a genotype field to include in the output table|string[]||
