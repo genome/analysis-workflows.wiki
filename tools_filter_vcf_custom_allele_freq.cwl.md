@@ -11,7 +11,7 @@ Custom allele frequency filter
 # Docker Requirement
 
 
-mgibio/vep_helper-cwl:1.0.0
+mgibio/vep_helper-cwl:1.1.0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

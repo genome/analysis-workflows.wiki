@@ -78,8 +78,8 @@ List of tools CWLs
 |[filter_sv_vcf_read_support.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_read_support.cwl)||mgibio/bcftools-cwl:1.9|
 |[filter_sv_vcf_size.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_size.cwl)||mgibio/bcftools-cwl:1.9|
 |[filter_vcf_cle.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_cle.cwl)|cle_annotated_vcf_filter|mgibio/cle:v1.3.1|
-|[filter_vcf_coding_variant.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_coding_variant.cwl)|Coding Variant filter|mgibio/vep_helper-cwl:1.0.0|
-|[filter_vcf_custom_allele_freq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_custom_allele_freq.cwl)|Custom allele frequency filter|mgibio/vep_helper-cwl:1.0.0|
+|[filter_vcf_coding_variant.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_coding_variant.cwl)|Coding Variant filter|mgibio/vep_helper-cwl:1.1.0|
+|[filter_vcf_custom_allele_freq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_custom_allele_freq.cwl)|Custom allele frequency filter|mgibio/vep_helper-cwl:1.1.0|
 |[filter_vcf_depth.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_depth.cwl)|filter variants at sites below a given sequence depth in each sample|mgibio/depth-filter:0.1.2|
 |[filter_vcf_docm.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_docm.cwl)|Filter variants from the DoCM detector|mgibio/cle:v1.4.2|
 |[filter_vcf_exac.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_exac.cwl)|ExAC filter|mgibio/cle:v1.3.1|
