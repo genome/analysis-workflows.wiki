@@ -62,7 +62,7 @@ List of tools CWLs
 |[cram_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cram_to_bam.cwl)|samtools view cram to bam|mgibio/samtools-cwl:1.0.0|
 |[deeptools_bamcoverage.cwl](https://github.com/genome/analysis-workflows/wiki/tools_deeptools_bamcoverage.cwl)|deepTools bamCoverage|quay.io/biocontainers/deeptools:3.1.3--py35h470a237_0|
 |[docm_add_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_docm_add_variants.cwl)|CombineVariants (GATK 3.6)|mgibio/gatk-cwl:3.6.0|
-|[docm_gatk_haplotype_caller.cwl](https://github.com/genome/analysis-workflows/wiki/tools_docm_gatk_haplotype_caller.cwl)|HaplotypeCaller (GATK 3.6)|mgibio/gatk-cwl:3.6.0|
+|[docm_gatk_haplotype_caller.cwl](https://github.com/genome/analysis-workflows/wiki/tools_docm_gatk_haplotype_caller.cwl)|HaplotypeCaller (GATK4)|broadinstitute/gatk:4.1.2.0|
 |[downsample.cwl](https://github.com/genome/analysis-workflows/wiki/tools_downsample.cwl)|downsample unaligned BAM|broadinstitute/gatk:4.1.4.1|
 |[duphold.cwl](https://github.com/genome/analysis-workflows/wiki/tools_duphold.cwl)||mgibio/duphold-cwl:0.1.5|
 |[duplex_seq_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_duplex_seq_metrics.cwl)|collect duplex seq metrics|mgibio/dna-alignment:1.0.0|
@@ -120,11 +120,11 @@ List of tools CWLs
 |[pizzly.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pizzly.cwl)|pizzly gene fusion detector|mgibio/pizzly-cwl:0.37.3|
 |[pon_combine_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pon_combine_variants.cwl)|CombineVariants for Panel of Normals|mgibio/gatk-cwl:3.6.0|
 |[position_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_position_sort.cwl)|sort BAM by position|mgibio/sambamba-cwl:0.6.4|
-|[pvacbind.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacbind.cwl)|run pVACbind|griffithlab/pvactools:1.5.5|
-|[pvacfuse.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacfuse.cwl)|run pVACfuse|griffithlab/pvactools:1.5.5|
-|[pvacseq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacseq.cwl)|run pVACseq|griffithlab/pvactools:1.5.5|
+|[pvacbind.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacbind.cwl)|run pVACbind|griffithlab/pvactools:1.5.6|
+|[pvacfuse.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacfuse.cwl)|run pVACfuse|griffithlab/pvactools:1.5.6|
+|[pvacseq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacseq.cwl)|run pVACseq|griffithlab/pvactools:1.5.6|
 |[pvacseq_combine_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacseq_combine_variants.cwl)|Combine germline and somatic vcf for pVACseq phasing|mgibio/gatk-cwl:3.6.0|
-|[pvacvector.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacvector.cwl)|run pVACvector|griffithlab/pvactools:1.5.5|
+|[pvacvector.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacvector.cwl)|run pVACvector|griffithlab/pvactools:1.5.6|
 |[read_backed_phasing.cwl](https://github.com/genome/analysis-workflows/wiki/tools_read_backed_phasing.cwl)|Read-backed phasing|mgibio/gatk-cwl:3.6.0|
 |[realign.cwl](https://github.com/genome/analysis-workflows/wiki/tools_realign.cwl)|umi realignment|mgibio/dna-alignment:1.0.0|
 |[remove_end_tags.cwl](https://github.com/genome/analysis-workflows/wiki/tools_remove_end_tags.cwl)|remove END INFO tags|mgibio/bcftools-cwl:1.3.1|
@@ -161,3 +161,4 @@ List of tools CWLs
 |[vep.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vep.cwl)|Ensembl Variant Effect Predictor|mgibio/vep_helper-cwl:1.1.0|
 |[verify_bam_id.cwl](https://github.com/genome/analysis-workflows/wiki/tools_verify_bam_id.cwl)|verify BAM ID|mgibio/verify_bam_id-cwl:1.1.3|
 |[vt_decompose.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vt_decompose.cwl)|run vt decompose|quay.io/biocontainers/vt:0.57721--hf74b74d_1|
+|[xenosplit.cwl](https://github.com/genome/analysis-workflows/wiki/tools_xenosplit.cwl)|Xenosplit|mgibio/xenosplit:0.5|

@@ -7,11 +7,11 @@ Documentation for docm_gatk_haplotype_caller.cwl
 # Overview
 
 
-HaplotypeCaller (GATK 3.6)
+HaplotypeCaller (GATK4)
 # Docker Requirement
 
 
-mgibio/gatk-cwl:3.6.0
+broadinstitute/gatk:4.1.2.0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

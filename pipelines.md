@@ -29,6 +29,7 @@ List of pipelines CWLs
 |[panel_of_normals.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_panel_of_normals.cwl)|mutect panel-of-normals workflow|
 |[rnaseq.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_rnaseq.cwl)|RNA-Seq alignment and transcript/gene abundance workflow|
 |[rnaseq_star_fusion.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_rnaseq_star_fusion.cwl)|STAR-RNA-Seq alignment and transcript/gene abundance workflow|
+|[rnaseq_star_fusion_with_xenosplit.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_rnaseq_star_fusion_with_xenosplit.cwl)|STAR-RNA-Seq alignment and transcript/gene abundance workflow with Xenosplit|
 |[somatic_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome.cwl)|somatic_exome: exome alignment and somatic variant detection|
 |[somatic_exome_cle.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome_cle.cwl)|exome alignment and somatic variant detection for cle purpose|
 |[somatic_exome_cle_gathered.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome_cle_gathered.cwl)|gathered exome alignment and somatic variant detection for cle purpose|
