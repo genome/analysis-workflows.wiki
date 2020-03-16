@@ -84,7 +84,8 @@ Immunotherapy Workflow
 |gatk_haplotypecaller_intervals|||{'type': 'array', 'items': {'type': 'array', 'items': 'string'}}||
 |optitype_name|||string?||
 |reference_dict|||File||
-|clinical_hla_alleles|clinical_calls: Clinical HLA typing results; element format: HLA-X*01:02[/HLA-X...]|clinical_calls is used to provide clinical HLA typing results in the format HLA-X*01:02[/HLA-X...] when available. |string[]?||
+|clinical_mhc_classI_alleles|Clinical HLA typing results, limited to MHC Class I alleles; element format: HLA-X*01:02[/HLA-X...]|used to provide clinical HLA typing results in the format HLA-X*01:02[/HLA-X...] when available.|string[]?||
+|clinical_mhc_classII_alleles|Clinical HLA typing results, limited to MHC Class II alleles|used to provide clinical HLA typing results; separated from class I due to nomenclature inconsistencies|string[]?||
 |readcount_minimum_base_quality|||int?||
 |readcount_minimum_mapping_quality|||int?||
 |prediction_algorithms|||string[]||

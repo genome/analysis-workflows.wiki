@@ -17,7 +17,8 @@ python:3.7.4-slim-buster
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |optitype_hla_alleles|||string[]||
-|clinical_hla_alleles|||string[]?||
+|clinical_mhc_classI_alleles|||string[]?||
+|clinical_mhc_classII_alleles|||string[]?||
 
 # Outputs
 
