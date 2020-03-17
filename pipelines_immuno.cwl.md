@@ -214,15 +214,7 @@ Immunotherapy Workflow
 |hla_call_files|||Directory||
 |annotated_vcf|||File||
 |annotated_tsv|||File||
-|mhc_i_all_epitopes|||File?||
-|mhc_i_filtered_epitopes|||File?||
-|mhc_i_ranked_epitopes|||File?||
-|mhc_ii_all_epitopes|||File?||
-|mhc_ii_filtered_epitopes|||File?||
-|mhc_ii_ranked_epitopes|||File?||
-|combined_all_epitopes|||File?||
-|combined_filtered_epitopes|||File?||
-|combined_ranked_epitopes|||File?||
+|pvacseq_predictions|||Directory||
 
 # Steps
 
