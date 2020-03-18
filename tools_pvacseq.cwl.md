@@ -11,7 +11,7 @@ run pVACseq
 # Docker Requirement
 
 
-griffithlab/pvactools:1.5.6
+griffithlab/pvactools:1.5.7
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
@@ -60,3 +60,4 @@ griffithlab/pvactools:1.5.6
 |combined_all_epitopes|||File?||
 |combined_filtered_epitopes|||File?||
 |combined_ranked_epitopes|||File?||
+|pvacseq_predictions|||Directory||
