@@ -22,6 +22,8 @@ List of pipelines CWLs
 |[detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants.cwl)|Detect Variants workflow|
 |[detect_variants_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_mouse.cwl)|Detect Variants workflow|
 |[detect_variants_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_wgs.cwl)|Detect Variants workflow for WGS pipeline|
+|[downsample_and_recall.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_downsample_and_recall.cwl)|Downsample and HaplotypeCaller|
+|[gathered_downsample_and_recall.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_gathered_downsample_and_recall.cwl)|Gathered Downsample and HaplotypeCaller|
 |[germline_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_exome.cwl)|exome alignment and germline variant detection|
 |[germline_exome_hla_typing.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_exome_hla_typing.cwl)|exome alignment and germline variant detection, with optitype for HLA typing|
 |[germline_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_wgs.cwl)|wgs alignment and germline variant detection|
