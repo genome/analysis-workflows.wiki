@@ -16,8 +16,8 @@ Subworkflow to allow calling different SV callers which require bam files as inp
 |reference|||['string', 'File']|['.fai', '^.dict']|
 |cnvkit_diagram|||boolean?||
 |cnvkit_drop_low_coverage|||boolean?||
-|cnvkit_method|||string?||
-|cnvkit_reference_cnn|||File||
+|cnvkit_method|||['null', {'type': 'enum', 'symbols': ['hybrid', 'amplicon', 'wgs']}]||
+|cnvkit_reference_cnn|||File?||
 |cnvkit_scatter_plot|||boolean?||
 |cnvkit_male_reference|||boolean?||
 |cnvkit_vcf_name|||string?||

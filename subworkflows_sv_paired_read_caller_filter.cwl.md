@@ -17,7 +17,7 @@ Filter single sample sv vcf from paired read callers(Manta/Smoove)
 |deletion_depth|||double?||
 |duplication_depth|||double?||
 |output_vcf_name|||string?||
-|reference|||string||
+|reference|||['string', 'File']|['.fai', '^.dict']|
 |snps_vcf|||File?||
 |sv_paired_count|||int?||
 |sv_split_count|||int?||

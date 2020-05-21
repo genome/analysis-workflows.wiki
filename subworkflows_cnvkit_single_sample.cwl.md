@@ -12,13 +12,14 @@ Subworkflow that runs cnvkit in single sample mode and returns a vcf file
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
+|fasta_reference|||['string', 'File']|['.fai']|
 |tumor_bam|||File||
-|method|||string?||
+|method|||['null', {'type': 'enum', 'symbols': ['hybrid', 'amplicon', 'wgs']}]||
 |diagram|||boolean?||
 |scatter_plot|||boolean?||
 |drop_low_coverage|||boolean?||
 |male_reference|||boolean?||
-|reference_cnn|||File||
+|reference_cnn|||File?||
 |cnvkit_vcf_name|||string||
 |segment_filter|||['null', {'type': 'enum', 'symbols': ['ampdel', 'ci', 'cn', 'sem']}]||
 

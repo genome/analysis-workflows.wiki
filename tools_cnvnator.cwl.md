@@ -19,7 +19,7 @@ mgibio/cnvnator-cwl:0.4
 |bam||BAM or CRAM input|File||
 |bin_size||Bin size used to calculate coverage|int?||
 |chromosomes||List of chromosomes to run CNVnator on|string[]?||
-|reference||Reference used to generate the alignments|string||
+|reference||Reference used to generate the alignments|['string', 'File']|['.fai']|
 |sample_name||Sample name used for output file naming|string||
 
 # Outputs

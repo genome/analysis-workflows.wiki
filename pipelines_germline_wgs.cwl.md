@@ -40,8 +40,8 @@ wgs alignment and germline variant detection
 |vep_custom_annotations||custom type, check types directory for input format|../types/vep_custom_annotation.yml#vep_custom_annotation[]||
 |cnvkit_diagram|||boolean?||
 |cnvkit_drop_low_coverage|||boolean?||
-|cnvkit_method|||string?||
-|cnvkit_reference_cnn|||File||
+|cnvkit_method|||['null', {'type': 'enum', 'symbols': ['hybrid', 'amplicon', 'wgs']}]||
+|cnvkit_reference_cnn|||File?||
 |cnvkit_scatter_plot|||boolean?||
 |cnvkit_male_reference|||boolean?||
 |cnvkit_vcf_name|||string?||

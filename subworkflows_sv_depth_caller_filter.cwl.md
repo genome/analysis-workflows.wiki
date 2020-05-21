@@ -14,7 +14,6 @@ Filter single sample sv vcf from depth callers(cnvkit/cnvnator)
 | :--- | :--- | :--- | :--- | :--- |
 |deletion_depth|||double?||
 |duplication_depth|||double?||
-|reference|||string||
 |min_sv_size|||int?||
 |output_vcf_name|||string?||
 |sv_vcf|||File||

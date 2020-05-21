@@ -14,7 +14,7 @@ mgibio/duphold-cwl:0.1.5
 | :--- | :--- | :--- | :--- | :--- |
 |bam||aligned bam/cram file|File||
 |output_vcf_name||output vcf file name|string?||
-|reference||reference used to align bam|string||
+|reference||reference used to align bam|['string', 'File']|['.fai', '^.dict']|
 |snps_vcf||snps vcf file to annotate hom/het variant counts within sv|File?||
 |sv_vcf||sv vcf file to annotate|File||
 
