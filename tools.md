@@ -138,6 +138,7 @@ List of tools CWLs
 |[set_filter_status.cwl](https://github.com/genome/analysis-workflows/wiki/tools_set_filter_status.cwl)|create filtered VCF|mgibio/gatk-cwl:3.6.0|
 |[single_sample_docm_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_single_sample_docm_filter.cwl)|docm filter|mgibio/perl_helper-cwl:1.0.0|
 |[smoove.cwl](https://github.com/genome/analysis-workflows/wiki/tools_smoove.cwl)|Run Smoove v0.1.6|brentp/smoove@sha256:9d5098d3882df1443aae36922d36b5188af1cb9b8f83dab4a9ed041a6a8019cc|
+|[somatic_concordance_graph.cwl](https://github.com/genome/analysis-workflows/wiki/tools_somatic_concordance_graph.cwl)|Generate somatic concordance report graph|registry.gsc.wustl.edu/mgi-cle/somatic-concordance-report:v1|
 |[sompy.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sompy.cwl)|som.py compares variants in vcf by location and alleles (using bcftools isec).|pkrusche/hap.py:v0.3.9|
 |[sort_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sort_vcf.cwl)|Sort VCF|mgibio/picard-cwl:2.18.1|
 |[split_interval_list.cwl](https://github.com/genome/analysis-workflows/wiki/tools_split_interval_list.cwl)||mgibio/cle:v1.3.1|

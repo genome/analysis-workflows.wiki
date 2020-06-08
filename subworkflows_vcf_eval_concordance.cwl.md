@@ -51,4 +51,5 @@ Vcf concordance evaluation workflow
 |query_tumor_bam_readcount|[tools/bam_readcount.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_readcount.cwl)|
 |sompy|[tools/sompy.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sompy.cwl)|
 |vaf_report|[tools/eval_vaf_report.cwl](https://github.com/genome/analysis-workflows/wiki/tools_eval_vaf_report.cwl)|
+|plot_output|[tools/somatic_concordance_graph.cwl](https://github.com/genome/analysis-workflows/wiki/tools_somatic_concordance_graph.cwl)|
 |gather_to_sub_directory|[tools/gather_to_sub_directory.cwl](https://github.com/genome/analysis-workflows/wiki/tools_gather_to_sub_directory.cwl)|
