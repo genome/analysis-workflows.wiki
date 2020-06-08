@@ -11,7 +11,7 @@ run pVACbind
 # Docker Requirement
 
 
-griffithlab/pvactools:1.5.7
+griffithlab/pvactools:1.5.9
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
