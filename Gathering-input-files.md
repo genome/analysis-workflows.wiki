@@ -88,7 +88,7 @@ Inside that container, run the following (mount the appropriate volumes if neede
 
 ```
 mkdir $BASEDIR/vep_cache
-/usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR $BASEDIR/VEP_cache --AUTO cf --SPECIES homo_sapiens --ASSEMBLY GRCh38
+/usr/bin/perl /opt/vep/src/ensembl-vep/INSTALL.pl --CACHEDIR $BASEDIR/vep_cache --AUTO cf --SPECIES homo_sapiens --ASSEMBLY GRCh38
 ```
 
 If for some reason the desired cache version and docker image version in use do not match, add `--CACHE_VERSION <version>`
@@ -253,10 +253,11 @@ done
 #### known_indels <abbr title="Alignment">![Alignment](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/a_sm.png)</abbr><abbr title="Germline">![Germline](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/g_sm.png)</abbr><abbr title="Somatic">![Somatic](https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/pipeline_images/s_sm.png)</abbr>
 
 <details><summary>human</summary>
-(description?)
+Known indels from the Mills/1000G datasets for use with GATK/Mutect
 <p>
 
 ```
+mkdir $BASEDIR/known_variants
 wget -O $BASEDIR/known_variants/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz
 wget -O $BASEDIR/known_variants/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz.tbi ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz.tbi
 ```
@@ -297,7 +298,7 @@ wget -O $BASEDIR/known_variants/1000G_omni2.5.hg38.vcf.gz.tbi ftp://gsapubftp-an
 Variants from the [Database of Canonical Mutations](http://docm.info) used for hotspot checking in somatic pipelines
 
 ```
-wget -O $BASEDIR/known_variants/docm.vcf "http://www.docm.info/api/v1/variants.vcf?undefined=&version=Current+(3.2)&mutation_types=&genes=&publications=&batches=&diseases=&tags=&amino_acids=&chromosomes=&position_start=&position_stop="
+wget -O $BASEDIR/known_variants/docm.vcf https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/docm.GRCh38.vcf
 ```
 
 </p>
