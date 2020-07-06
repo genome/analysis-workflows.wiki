@@ -82,6 +82,7 @@ Immunotherapy Workflow
 |emit_reference_confidence|||{'type': 'enum', 'symbols': ['NONE', 'BP_RESOLUTION', 'GVCF']}||
 |gvcf_gq_bands|||string[]||
 |gatk_haplotypecaller_intervals|||{'type': 'array', 'items': {'type': 'array', 'items': 'string'}}||
+|ploidy|||int?||
 |optitype_name|||string?||
 |reference_dict|||File||
 |clinical_mhc_classI_alleles|Clinical HLA typing results, limited to MHC Class I alleles; element format: HLA-X*01:02[/HLA-X...]|used to provide clinical HLA typing results in the format HLA-X*01:02[/HLA-X...] when available.|string[]?||

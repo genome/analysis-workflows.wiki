@@ -22,6 +22,7 @@ wgs alignment and germline variant detection
 |emit_reference_confidence|||{'type': 'enum', 'symbols': ['NONE', 'BP_RESOLUTION', 'GVCF']}||
 |gvcf_gq_bands|||string[]||
 |intervals|||{'type': 'array', 'items': {'type': 'array', 'items': 'string'}}||
+|ploidy|||int?||
 |qc_intervals|||File||
 |variant_reporting_intervals|||File||
 |vep_cache_dir|||['string', 'Directory']||

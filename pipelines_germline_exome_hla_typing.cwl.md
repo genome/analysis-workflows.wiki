@@ -28,6 +28,7 @@ exome alignment and germline variant detection, with optitype for HLA typing
 |emit_reference_confidence|||{'type': 'enum', 'symbols': ['NONE', 'BP_RESOLUTION', 'GVCF']}||
 |gvcf_gq_bands|||string[]||
 |intervals|||{'type': 'array', 'items': {'type': 'array', 'items': 'string'}}||
+|ploidy|||int?||
 |vep_cache_dir|||['string', 'Directory']||
 |vep_ensembl_assembly||genome assembly to use in vep. Examples: GRCh38 or GRCm38|string||
 |vep_ensembl_version||ensembl version - Must be present in the cache directory. Example: 95|string||

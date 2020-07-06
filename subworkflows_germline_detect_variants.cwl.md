@@ -18,6 +18,7 @@ exome alignment and germline variant detection
 |gvcf_gq_bands|||string[]||
 |intervals|||{'type': 'array', 'items': {'type': 'array', 'items': 'string'}}||
 |contamination_fraction|||string?||
+|ploidy|||int?||
 |vep_cache_dir|||['string', 'Directory']||
 |vep_ensembl_assembly||genome assembly to use in vep. Examples: GRCh38 or GRCm38|string||
 |vep_ensembl_version||ensembl version - Must be present in the cache directory. Example: 95|string||
