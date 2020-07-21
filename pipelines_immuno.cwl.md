@@ -204,6 +204,7 @@ Immunotherapy Workflow
 |verify_bam_id_metrics|||File||
 |verify_bam_id_depth|||File||
 |gvcf|||File[]||
+|germline_raw_vcf|||File|['.tbi']|
 |germline_final_vcf|||File|['.tbi']|
 |germline_filtered_vcf|||File|['.tbi']|
 |germline_vep_summary|||File||

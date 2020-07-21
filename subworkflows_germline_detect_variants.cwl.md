@@ -39,6 +39,7 @@ exome alignment and germline variant detection
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |gvcf|||File[]||
+|raw_vcf|||File|['.tbi']|
 |final_vcf|||File|['.tbi']|
 |filtered_vcf|||File|['.tbi']|
 |vep_summary|||File||
