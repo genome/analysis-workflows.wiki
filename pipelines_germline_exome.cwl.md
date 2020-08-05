@@ -14,6 +14,7 @@ exome alignment and germline variant detection
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
 |sequence|||../types/sequence_data.yml#sequence_data[]||
+|trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
 |mills|||File|['.tbi']|
 |known_indels|||File|['.tbi']|
 |dbsnp_vcf|||File|['.tbi']|

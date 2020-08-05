@@ -15,7 +15,7 @@ Due to workflow runner limitations, use sequence_align_and_tag_adapter.cwl subwo
 # Docker Requirement
 
 
-mgibio/alignment_helper-cwl:1.0.0
+mgibio/alignment_helper-cwl:1.1.0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
@@ -25,6 +25,7 @@ mgibio/alignment_helper-cwl:1.0.0
 |fastq2|||File?||
 |readgroup|||string||
 |reference||bwa-indexed reference file|['string', 'File']|['.amb', '.ann', '.bwt', '.pac', '.sa']|
+|trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
 
 # Outputs
 

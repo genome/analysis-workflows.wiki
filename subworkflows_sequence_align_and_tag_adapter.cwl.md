@@ -18,6 +18,7 @@ Some workflow engines won't stage files in our nested structure, so parse it out
 | :--- | :--- | :--- | :--- | :--- |
 |unaligned||the unaligned sequence data with readgroup information|../types/sequence_data.yml#sequence_data||
 |reference||bwa-indexed reference file|['string', 'File']|['.amb', '.ann', '.bwt', '.pac', '.sa']|
+|trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
 
 # Outputs
 

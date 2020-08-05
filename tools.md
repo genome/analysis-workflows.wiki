@@ -135,7 +135,7 @@ List of tools CWLs
 |[samtools_mpileup.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_mpileup.cwl)|samtools 1.3.1 somatic mpileup|mgibio/cle:v1.3.1|
 |[samtools_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_sort.cwl)|samtools sort|mgibio/samtools-cwl:1.0.0|
 |[select_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_select_variants.cwl)|SelectVariants (GATK 3.6)|mgibio/gatk-cwl:3.6.0|
-|[sequence_align_and_tag.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sequence_align_and_tag.cwl)|align with bwa_mem and tag|mgibio/alignment_helper-cwl:1.0.0|
+|[sequence_align_and_tag.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sequence_align_and_tag.cwl)|align with bwa_mem and tag|mgibio/alignment_helper-cwl:1.1.0|
 |[set_filter_status.cwl](https://github.com/genome/analysis-workflows/wiki/tools_set_filter_status.cwl)|create filtered VCF|mgibio/gatk-cwl:3.6.0|
 |[single_sample_docm_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_single_sample_docm_filter.cwl)|docm filter|mgibio/perl_helper-cwl:1.0.0|
 |[smoove.cwl](https://github.com/genome/analysis-workflows/wiki/tools_smoove.cwl)|Run Smoove v0.1.6|brentp/smoove@sha256:9d5098d3882df1443aae36922d36b5188af1cb9b8f83dab4a9ed041a6a8019cc|

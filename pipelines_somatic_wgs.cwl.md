@@ -17,6 +17,7 @@ Whole genome alignment and somatic variant detection
 |tumor_name|||string?||
 |normal_sequence|||../types/sequence_data.yml#sequence_data[]||
 |normal_name|||string?||
+|trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
 |mills|||File|['.tbi']|
 |known_indels|||File|['.tbi']|
 |dbsnp_vcf|||File|['.tbi']|
