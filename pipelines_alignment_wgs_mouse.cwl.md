@@ -14,6 +14,7 @@ alignment for mouse with qc
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
 |sequence|||../types/sequence_data.yml#sequence_data[]||
+|trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
 |final_name|||string?||
 |per_base_intervals|||../types/labelled_file.yml#labelled_file[]||
 |per_target_intervals|||../types/labelled_file.yml#labelled_file[]||

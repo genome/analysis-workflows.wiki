@@ -14,6 +14,7 @@ Alignment without BQSR
 | :--- | :--- | :--- | :--- | :--- |
 |unaligned|||../types/sequence_data.yml#sequence_data[]||
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
+|trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
 |final_name|||string||
 
 # Outputs
