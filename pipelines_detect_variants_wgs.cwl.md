@@ -15,7 +15,7 @@ Detect Variants workflow for WGS pipeline
 |reference|||string||
 |tumor_bam|||File|['.bai', '^.bai']|
 |normal_bam|||File|['.bai', '^.bai']|
-|interval_list|||File||
+|roi_intervals|||File||
 |strelka_exome_mode|||boolean||
 |strelka_cpu_reserved|||int?||
 |readcount_minimum_base_quality|||int?||

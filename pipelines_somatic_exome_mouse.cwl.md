@@ -20,14 +20,14 @@ exome alignment and somatic variant detection
 |normal_readgroups|||string[]||
 |normal_name|||string?||
 |bait_intervals|||File||
-|target_intervals|||File||
+|target_intervals|target_intervals: interval_list file of targets used in the sequencing experiment|target_intervals is an interval_list corresponding to the targets for the capture reagent. Bed files with this information can be converted to interval_lists with Picard BedToIntervalList. In general for a WES exome reagent bait_intervals and target_intervals are the same. |File||
+|target_interval_padding|target_interval_padding: number of bp flanking each target region in which to allow variant calls|The effective coverage of capture products generally extends out beyond the actual regions targeted. This parameter allows variants to be called in these wingspan regions, extending this many base pairs from each side of the target regions. |int||
 |per_base_intervals|||../types/labelled_file.yml#labelled_file[]||
 |per_target_intervals|||../types/labelled_file.yml#labelled_file[]||
 |summary_intervals|||../types/labelled_file.yml#labelled_file[]||
 |picard_metric_accumulation_level|||string||
 |qc_minimum_mapping_quality|||int?||
 |qc_minimum_base_quality|||int?||
-|interval_list|||File||
 |strelka_cpu_reserved|||int?||
 |mutect_scatter_count|||int||
 |varscan_strand_filter|||int?||
@@ -99,6 +99,7 @@ exome alignment and somatic variant detection
 | :--- | :--- |
 |tumor_alignment_and_qc|[pipelines/alignment_exome_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome_mouse.cwl)|
 |normal_alignment_and_qc|[pipelines/alignment_exome_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome_mouse.cwl)|
+|pad_target_intervals|[tools/interval_list_expand.cwl](https://github.com/genome/analysis-workflows/wiki/tools_interval_list_expand.cwl)|
 |detect_variants|[pipelines/detect_variants_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_mouse.cwl)|
 |tumor_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
 |tumor_index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|

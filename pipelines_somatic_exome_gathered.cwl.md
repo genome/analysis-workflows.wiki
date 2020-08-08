@@ -22,7 +22,8 @@ gathered exome alignment and somatic variant detection
 |dbsnp_vcf|||File|['.tbi']|
 |bqsr_intervals|||string[]||
 |bait_intervals|||File||
-|target_intervals|||File||
+|target_intervals|target_intervals: interval_list file of targets used in the sequencing experiment|target_intervals is an interval_list corresponding to the targets for the capture reagent. Bed files with this information can be converted to interval_lists with Picard BedToIntervalList. In general for a WES exome reagent bait_intervals and target_intervals are the same. |File||
+|target_interval_padding|target_interval_padding|The effective coverage of capture products generally extends out beyond the actual regions targeted. This parameter allows variants to be called in these wingspan regions, extending this many base pairs from each side of the target regions. |int||
 |per_base_intervals|||../types/labelled_file.yml#labelled_file[]||
 |per_target_intervals|||../types/labelled_file.yml#labelled_file[]||
 |summary_intervals|||../types/labelled_file.yml#labelled_file[]||
@@ -30,7 +31,6 @@ gathered exome alignment and somatic variant detection
 |picard_metric_accumulation_level|||string||
 |qc_minimum_mapping_quality|||int?||
 |qc_minimum_base_quality|||int?||
-|interval_list|||File||
 |cosmic_vcf|||File?|['.tbi']|
 |panel_of_normals_vcf|||File?|['.tbi']|
 |strelka_cpu_reserved|||int?||

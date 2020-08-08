@@ -33,16 +33,16 @@ example input file = analysis_workflows/example_data/somatic_exome.yaml
 |known_indels|known_indels: File specifying common polymorphic indels from 1000G|known_indels provides known indels reecommended by GATK for a variety of tools including the BaseRecalibrator. This file is part of the GATK resource bundle available at http://www.broadinstitute.org/gatk/guide/article?id=1213 Essintially it is a list of known indels from 1000 Genomes Phase I indel calls. File should be in vcf format, and tabix indexed. |File|['.tbi']|
 |dbsnp_vcf|dbsnp_vcf: File specifying common polymorphic indels from dbSNP|dbsnp_vcf provides known indels reecommended by GATK for a variety of tools including the BaseRecalibrator. This file is part of the GATK resource bundle available at http://www.broadinstitute.org/gatk/guide/article?id=1213 Essintially it is a list of known indels from dbSNP. File should be in vcf format, and tabix indexed. |File|['.tbi']|
 |bqsr_intervals|bqsr_intervals: Array of strings specifying regions for base quality score recalibration|bqsr_intervals provides an array of genomic intervals for which to apply GATK base quality score recalibrations. Typically intervals are given for the entire chromosome (i.e. chr1, chr2, etc.), these names should match the format in the reference file. |string[]||
-|bait_intervals|bait_intervals: interval_list file of baits used in the sequencing experiment|bait_intervals is an interval_list corresponding to the baits used in sequencing reagent. These are essentially coordinates for regions you were able to design probes for in the reagent. Typically the reagent provider has this information available in bed format and it can be converted to an interval_list with Picards BedToIntervalList. Astrazeneca also maintains a repo of baits for common sequencing reagents available at https://github.com/AstraZeneca-NGS/reference_data |File||
-|target_intervals|target_intervals: interval_list file of targets used in the sequencing experiment|target_intervals is an interval_list corresponding to the targets for the sequencing reagent. These are essentially coordinates for regions you wanted to design probes for in the reagent. Bed files with this information can be converted to interval_lists with Picards BedToIntervalList. In general for a WES exome reagent bait_intervals and target_intervals are the same. |File||
-|per_base_intervals|||../types/labelled_file.yml#labelled_file[]||
-|per_target_intervals|||../types/labelled_file.yml#labelled_file[]||
+|bait_intervals|bait_intervals: interval_list file of baits used in the sequencing experiment|bait_intervals is an interval_list corresponding to the baits used in sequencing reagent. These are essentially coordinates for regions you were able to design probes for in the reagent. Typically the reagent provider has this information available in bed format and it can be converted to an interval_list with Picard BedToIntervalList. Astrazeneca also maintains a repo of baits for common sequencing reagents available at https://github.com/AstraZeneca-NGS/reference_data |File||
+|target_intervals|target_intervals: interval_list file of targets used in the sequencing experiment|target_intervals is an interval_list corresponding to the targets for the capture reagent. Bed files with this information can be converted to interval_lists with Picard BedToIntervalList. In general for a WES exome reagent bait_intervals and target_intervals are the same. |File||
+|target_interval_padding|target_interval_padding: number of bp flanking each target region in which to allow variant calls|The effective coverage of capture products generally extends out beyond the actual regions targeted. This parameter allows variants to be called in these wingspan regions, extending this many base pairs from each side of the target regions. |int||
+|per_base_intervals|per_base_intervals: additional intervals over which to summarize coverage/QC at a per-base resolution|per_base_intervals is a list of regions (in interval_list format) over which to summarize coverage/QC at a per-base resolution.|../types/labelled_file.yml#labelled_file[]||
+|per_target_intervals|per_target_intervals: additional intervals over which to summarize coverage/QC at a per-target resolution|per_target_intervals list of regions (in interval_list format) over which to summarize coverage/QC at a per-target resolution.|../types/labelled_file.yml#labelled_file[]||
 |summary_intervals|||../types/labelled_file.yml#labelled_file[]||
 |omni_vcf|||File|['.tbi']|
 |picard_metric_accumulation_level|||string||
 |qc_minimum_mapping_quality|||int?||
 |qc_minimum_base_quality|||int?||
-|interval_list|||File||
 |cosmic_vcf|||File?|['.tbi']|
 |panel_of_normals_vcf|||File?|['.tbi']|
 |strelka_cpu_reserved|||int?||
@@ -151,6 +151,7 @@ example input file = analysis_workflows/example_data/somatic_exome.yaml
 |tumor_alignment_and_qc|[pipelines/alignment_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome.cwl)|
 |normal_alignment_and_qc|[pipelines/alignment_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome.cwl)|
 |concordance|[tools/concordance.cwl](https://github.com/genome/analysis-workflows/wiki/tools_concordance.cwl)|
+|pad_target_intervals|[tools/interval_list_expand.cwl](https://github.com/genome/analysis-workflows/wiki/tools_interval_list_expand.cwl)|
 |detect_variants|[pipelines/detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants.cwl)|
 |cnvkit|[tools/cnvkit_batch.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cnvkit_batch.cwl)|
 |manta|[tools/manta_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_manta_somatic.cwl)|

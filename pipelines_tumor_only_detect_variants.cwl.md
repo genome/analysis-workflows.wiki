@@ -14,7 +14,7 @@ Tumor-Only Detect Variants workflow
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict']|
 |bam|||File|['^.bai', '.bai']|
-|interval_list|||File||
+|roi_intervals|roi_intervals: regions of interest in which variants will be called|roi_intervals is a list of regions (in interval_list format) within which to call somatic variants|File||
 |varscan_strand_filter|||int?||
 |varscan_min_coverage|||int?||
 |varscan_min_var_freq|||float?||

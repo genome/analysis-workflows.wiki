@@ -31,7 +31,6 @@ Whole genome alignment and somatic variant detection
 |picard_metric_accumulation_level|||string||
 |qc_minimum_mapping_quality|||int?||
 |qc_minimum_base_quality|||int?||
-|interval_list|||File||
 |cosmic_vcf|||File?|['.tbi']|
 |panel_of_normals_vcf|||File?|['.tbi']|
 |strelka_cpu_reserved|||int?||

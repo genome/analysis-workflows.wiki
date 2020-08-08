@@ -15,7 +15,7 @@ Detect Variants workflow
 |reference|||['string', 'File']|['.fai', '^.dict']|
 |tumor_bam|||File|['.bai', '^.bai']|
 |normal_bam|||File|['.bai', '^.bai']|
-|interval_list|||File||
+|roi_intervals|roi_intervals: regions of interest in which variants will be called|roi_intervals is a list of regions (in interval_list format) within which to call somatic variants|File||
 |strelka_exome_mode|||boolean||
 |strelka_cpu_reserved|||int?||
 |readcount_minimum_base_quality|||int?||

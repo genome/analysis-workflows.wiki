@@ -21,7 +21,7 @@ wgs alignment and tumor-only variant detection
 |omni_vcf|||File|['.tbi']|
 |qc_intervals|||File||
 |picard_metric_accumulation_level|||string||
-|variant_detection_intervals|||File||
+|roi_intervals|||File||
 |vep_cache_dir|||['string', 'Directory']||
 |vep_ensembl_assembly||genome assembly to use in vep. Examples: GRCh38 or GRCm38|string||
 |vep_ensembl_version||ensembl version - Must be present in the cache directory. Example: 95|string||
