@@ -25,8 +25,10 @@ List of pipelines CWLs
 |[downsample_and_recall.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_downsample_and_recall.cwl)|Downsample and HaplotypeCaller|
 |[gathered_downsample_and_recall.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_gathered_downsample_and_recall.cwl)|Gathered Downsample and HaplotypeCaller|
 |[germline_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_exome.cwl)|exome alignment and germline variant detection|
+|[germline_exome_gvcf.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_exome_gvcf.cwl)|exome alignment and germline variant detection|
 |[germline_exome_hla_typing.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_exome_hla_typing.cwl)|exome alignment and germline variant detection, with optitype for HLA typing|
 |[germline_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_wgs.cwl)|wgs alignment and germline variant detection|
+|[germline_wgs_gvcf.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_wgs_gvcf.cwl)|wgs alignment and germline variant detection|
 |[immuno.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_immuno.cwl)|Immunotherapy Workflow|
 |[panel_of_normals.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_panel_of_normals.cwl)|mutect panel-of-normals workflow|
 |[rnaseq.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_rnaseq.cwl)|RNA-Seq alignment and transcript/gene abundance workflow|
