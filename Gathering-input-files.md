@@ -238,7 +238,7 @@ cd $BASEDIR/aligner_indices/biscuit_0.3.8
 for i in all_sequences.fa all_sequences.fa.fai all_sequences.dict all_sequences.genome;do 
     ln -s $BASEDIR/reference_genome/$i .
 done
-/usr/bin/biscuit index all_sequences.fa"
+/usr/bin/biscuit index all_sequences.fa
 ```
 
 </p>
