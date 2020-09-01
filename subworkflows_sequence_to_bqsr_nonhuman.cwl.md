@@ -1,6 +1,6 @@
 
-Documentation for sequence_to_bqsr_mouse.cwl
-============================================
+Documentation for sequence_to_bqsr_nonhuman.cwl
+===============================================
 
 
 **This page is auto-generated. Do not edit.**

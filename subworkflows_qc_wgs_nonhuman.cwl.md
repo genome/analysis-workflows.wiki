@@ -1,13 +1,13 @@
 
-Documentation for qc_wgs_mouse.cwl
-==================================
+Documentation for qc_wgs_nonhuman.cwl
+=====================================
 
 
 **This page is auto-generated. Do not edit.**
 # Overview
 
 
-WGS QC workflow mouse
+WGS QC workflow nonhuman
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

@@ -9,18 +9,18 @@ List of pipelines CWLs
 |CWL|Description|
 | :--- | :--- |
 |[alignment_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome.cwl)|exome alignment with qc|
-|[alignment_exome_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome_mouse.cwl)|exome alignment with qc, no bqsr, no verify_bam_id|
+|[alignment_exome_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome_nonhuman.cwl)|exome alignment with qc, no bqsr, no verify_bam_id|
 |[alignment_umi_duplex.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_umi_duplex.cwl)|umi duplex alignment fastq workflow|
 |[alignment_umi_molecular.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_umi_molecular.cwl)|umi molecular alignment fastq workflow|
 |[alignment_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_wgs.cwl)|wgs alignment with qc|
-|[alignment_wgs_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_wgs_mouse.cwl)|alignment for mouse with qc|
+|[alignment_wgs_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_wgs_nonhuman.cwl)|alignment for nonhuman with qc|
 |[aml_trio_cle.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_aml_trio_cle.cwl)|Replace legacy AML Trio Assay|
 |[aml_trio_cle_gathered.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_aml_trio_cle_gathered.cwl)|gather AML trio outputs|
 |[bisulfite.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_bisulfite.cwl)|Bisulfite alignment and QC|
 |[chipseq.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_chipseq.cwl)|Chipseq alignment with qc and creating homer tag directory|
-|[chipseq_alignment_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_chipseq_alignment_mouse.cwl)|Chipseq alignment for mouse with qc and creating homer tag directory|
+|[chipseq_alignment_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_chipseq_alignment_nonhuman.cwl)|Chipseq alignment for nonhuman with qc and creating homer tag directory|
 |[detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants.cwl)|Detect Variants workflow|
-|[detect_variants_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_mouse.cwl)|Detect Variants workflow|
+|[detect_variants_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_nonhuman.cwl)|Detect Variants workflow|
 |[detect_variants_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_wgs.cwl)|Detect Variants workflow for WGS pipeline|
 |[downsample_and_recall.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_downsample_and_recall.cwl)|Downsample and HaplotypeCaller|
 |[gathered_downsample_and_recall.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_gathered_downsample_and_recall.cwl)|Gathered Downsample and HaplotypeCaller|
@@ -38,7 +38,7 @@ List of pipelines CWLs
 |[somatic_exome_cle.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome_cle.cwl)|exome alignment and somatic variant detection for cle purpose|
 |[somatic_exome_cle_gathered.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome_cle_gathered.cwl)|gathered exome alignment and somatic variant detection for cle purpose|
 |[somatic_exome_gathered.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome_gathered.cwl)|gathered exome alignment and somatic variant detection|
-|[somatic_exome_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome_mouse.cwl)|exome alignment and somatic variant detection|
+|[somatic_exome_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome_nonhuman.cwl)|exome alignment and somatic variant detection|
 |[somatic_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_wgs.cwl)|Whole genome alignment and somatic variant detection|
 |[tumor_only_detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_tumor_only_detect_variants.cwl)|Tumor-Only Detect Variants workflow|
 |[tumor_only_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_tumor_only_exome.cwl)|exome alignment and tumor-only variant detection|

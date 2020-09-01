@@ -1,27 +1,29 @@
 
-Documentation for alignment_wgs_mouse.cwl
-=========================================
+Documentation for alignment_exome_nonhuman.cwl
+==============================================
 
 
 **This page is auto-generated. Do not edit.**
 # Overview
 
 
-alignment for mouse with qc
+exome alignment with qc, no bqsr, no verify_bam_id
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
-|sequence|||../types/sequence_data.yml#sequence_data[]||
-|trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
+|bams|||File[]||
+|readgroups|||string[]||
+|bait_intervals|||File||
 |final_name|||string?||
+|target_intervals|||File||
 |per_base_intervals|||../types/labelled_file.yml#labelled_file[]||
 |per_target_intervals|||../types/labelled_file.yml#labelled_file[]||
 |summary_intervals|||../types/labelled_file.yml#labelled_file[]||
 |picard_metric_accumulation_level|||string||
-|minimum_mapping_quality|||int?||
-|minimum_base_quality|||int?||
+|qc_minimum_mapping_quality|||int?||
+|qc_minimum_base_quality|||int?||
 
 # Outputs
 
@@ -32,21 +34,17 @@ alignment for mouse with qc
 |insert_size_metrics|||File||
 |insert_size_histogram|||File||
 |alignment_summary_metrics|||File||
-|wgs_metrics|||File||
-|gc_bias_metrics|||File||
-|gc_bias_metrics_chart|||File||
-|gc_bias_metrics_summary|||File||
-|flagstats|||File||
+|hs_metrics|||File||
+|per_target_coverage_metrics|||File[]||
+|per_target_hs_metrics|||File[]||
 |per_base_coverage_metrics|||File[]||
 |per_base_hs_metrics|||File[]||
-|per_target_coverage_metrics|||File[]||
 |summary_hs_metrics|||File[]||
-|per_target_hs_metrics|||File[]||
-|bamcoverage_bigwig|||File||
+|flagstats|||File||
 
 # Steps
 
 |Name|CWL Run|
 | :--- | :--- |
-|alignment|[subworkflows/sequence_to_bqsr_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr_mouse.cwl)|
-|qc|[subworkflows/qc_wgs_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_wgs_mouse.cwl)|
+|alignment|[subworkflows/align_sort_markdup.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_align_sort_markdup.cwl)|
+|qc|[subworkflows/qc_exome_no_verify_bam.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_exome_no_verify_bam.cwl)|

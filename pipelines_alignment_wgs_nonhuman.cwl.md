@@ -1,21 +1,21 @@
 
-Documentation for chipseq_alignment_mouse.cwl
-=============================================
+Documentation for alignment_wgs_nonhuman.cwl
+============================================
 
 
 **This page is auto-generated. Do not edit.**
 # Overview
 
 
-Chipseq alignment for mouse with qc and creating homer tag directory
+alignment for nonhuman with qc
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
-|final_name|||string?||
-|chipseq_sequence|||../types/sequence_data.yml#sequence_data[]||
+|sequence|||../types/sequence_data.yml#sequence_data[]||
 |trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
+|final_name|||string?||
 |per_base_intervals|||../types/labelled_file.yml#labelled_file[]||
 |per_target_intervals|||../types/labelled_file.yml#labelled_file[]||
 |summary_intervals|||../types/labelled_file.yml#labelled_file[]||
@@ -29,7 +29,6 @@ Chipseq alignment for mouse with qc and creating homer tag directory
 | :--- | :--- | :--- | :--- | :--- |
 |bam|||File||
 |mark_duplicates_metrics|||File||
-|tag_directory|||Directory||
 |insert_size_metrics|||File||
 |insert_size_histogram|||File||
 |alignment_summary_metrics|||File||
@@ -49,7 +48,5 @@ Chipseq alignment for mouse with qc and creating homer tag directory
 
 |Name|CWL Run|
 | :--- | :--- |
-|alignment|[subworkflows/sequence_to_bqsr_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr_mouse.cwl)|
-|bam_to_sam|[tools/bam_to_sam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_sam.cwl)|
-|homer_tag_directory|[tools/homer_tag_directory.cwl](https://github.com/genome/analysis-workflows/wiki/tools_homer_tag_directory.cwl)|
-|qc|[subworkflows/qc_wgs_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_wgs_mouse.cwl)|
+|alignment|[subworkflows/sequence_to_bqsr_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr_nonhuman.cwl)|
+|qc|[subworkflows/qc_wgs_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_wgs_nonhuman.cwl)|

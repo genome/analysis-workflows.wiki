@@ -1,6 +1,6 @@
 
-Documentation for filter_vcf_mouse.cwl
-======================================
+Documentation for filter_vcf_nonhuman.cwl
+=========================================
 
 
 **This page is auto-generated. Do not edit.**

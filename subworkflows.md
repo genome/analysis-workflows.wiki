@@ -28,7 +28,7 @@ List of subworkflows CWLs
 |[duplex_alignment.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_duplex_alignment.cwl)|umi duplex alignment workflow|
 |[fastq_to_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_fastq_to_bqsr.cwl)|FASTQ to BQSR|
 |[filter_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_filter_vcf.cwl)|Apply filters to VCF file|
-|[filter_vcf_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_filter_vcf_mouse.cwl)|Apply filters to VCF file|
+|[filter_vcf_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_filter_vcf_nonhuman.cwl)|Apply filters to VCF file|
 |[fp_filter.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_fp_filter.cwl)|fp_filter workflow|
 |[gatk_haplotypecaller_iterator.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_gatk_haplotypecaller_iterator.cwl)|scatter GATK HaplotypeCaller over intervals|
 |[germline_detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_germline_detect_variants.cwl)|exome alignment and germline variant detection|
@@ -46,10 +46,10 @@ List of subworkflows CWLs
 |[qc_exome.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_exome.cwl)|Exome QC workflow|
 |[qc_exome_no_verify_bam.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_exome_no_verify_bam.cwl)|Exome QC workflow|
 |[qc_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_wgs.cwl)|WGS QC workflow|
-|[qc_wgs_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_wgs_mouse.cwl)|WGS QC workflow mouse|
+|[qc_wgs_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_wgs_nonhuman.cwl)|WGS QC workflow nonhuman|
 |[sequence_align_and_tag_adapter.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_align_and_tag_adapter.cwl)|adapter for sequence_align_and_tag|
 |[sequence_to_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr.cwl)|Raw sequence data to BQSR|
-|[sequence_to_bqsr_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr_mouse.cwl)|Alignment without BQSR|
+|[sequence_to_bqsr_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr_nonhuman.cwl)|Alignment without BQSR|
 |[single_cell_rnaseq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_single_cell_rnaseq.cwl)|Running cellranger count and lineage inference|
 |[single_sample_sv_callers.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_single_sample_sv_callers.cwl)|Subworkflow to allow calling different SV callers which require bam files as inputs|
 |[strelka_and_post_processing.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_strelka_and_post_processing.cwl)|strelka workflow|

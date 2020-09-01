@@ -1,6 +1,6 @@
 
-Documentation for somatic_exome_mouse.cwl
-=========================================
+Documentation for somatic_exome_nonhuman.cwl
+============================================
 
 
 **This page is auto-generated. Do not edit.**
@@ -97,10 +97,10 @@ exome alignment and somatic variant detection
 
 |Name|CWL Run|
 | :--- | :--- |
-|tumor_alignment_and_qc|[pipelines/alignment_exome_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome_mouse.cwl)|
-|normal_alignment_and_qc|[pipelines/alignment_exome_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome_mouse.cwl)|
+|tumor_alignment_and_qc|[pipelines/alignment_exome_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome_nonhuman.cwl)|
+|normal_alignment_and_qc|[pipelines/alignment_exome_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome_nonhuman.cwl)|
 |pad_target_intervals|[tools/interval_list_expand.cwl](https://github.com/genome/analysis-workflows/wiki/tools_interval_list_expand.cwl)|
-|detect_variants|[pipelines/detect_variants_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_mouse.cwl)|
+|detect_variants|[pipelines/detect_variants_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_nonhuman.cwl)|
 |tumor_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
 |tumor_index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|
 |normal_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|

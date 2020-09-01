@@ -1,6 +1,6 @@
 
-Documentation for detect_variants_mouse.cwl
-===========================================
+Documentation for detect_variants_nonhuman.cwl
+==============================================
 
 
 **This page is auto-generated. Do not edit.**
@@ -83,7 +83,7 @@ Detect Variants workflow
 |add_tumor_bam_readcount_to_vcf|[subworkflows/vcf_readcount_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_vcf_readcount_annotator.cwl)|
 |add_normal_bam_readcount_to_vcf|[subworkflows/vcf_readcount_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_vcf_readcount_annotator.cwl)|
 |index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
-|filter_vcf|[subworkflows/filter_vcf_mouse.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_filter_vcf_mouse.cwl)|
+|filter_vcf|[subworkflows/filter_vcf_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_filter_vcf_nonhuman.cwl)|
 |annotated_filter_bgzip|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|
 |annotated_filter_index|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|
 |variants_to_table|[tools/variants_to_table.cwl](https://github.com/genome/analysis-workflows/wiki/tools_variants_to_table.cwl)|
