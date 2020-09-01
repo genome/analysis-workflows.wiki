@@ -255,7 +255,7 @@ done
 <details><summary>human</summary>
 Known indels from the Mills/1000G datasets for use with GATK/Mutect
 <p>
-
+## WARNING: The broad ftp server was disabled - need to update these - see https://gatk.broadinstitute.org/hc/en-us/articles/360035890811-Resource-bundle
 ```
 mkdir $BASEDIR/known_variants
 wget -O $BASEDIR/known_variants/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz
@@ -269,7 +269,7 @@ wget -O $BASEDIR/known_variants/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz
 
 <details><summary>human</summary>
 <p>
-
+## WARNING: The broad ftp server was disabled - need to update these - see https://gatk.broadinstitute.org/hc/en-us/articles/360035890811-Resource-bundle
 ```
 wget -O $BASEDIR/known_variants/dbsnp_146.hg38.vcf.gz ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/dbsnp_146.hg38.vcf.gz
 wget -O $BASEDIR/known_variants/dbsnp_146.hg38.vcf.gz.tbi ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/dbsnp_146.hg38.vcf.gz.tbi
@@ -283,7 +283,7 @@ wget -O $BASEDIR/known_variants/dbsnp_146.hg38.vcf.gz.tbi ftp://gsapubftp-anonym
 <details><summary>human</summary>
 (description?)
 <p>
-
+## WARNING: The broad ftp server was disabled - need to update these - see https://gatk.broadinstitute.org/hc/en-us/articles/360035890811-Resource-bundle
 ```
 wget -O $BASEDIR/known_variants/1000G_omni2.5.hg38.vcf.gz ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/1000G_omni2.5.hg38.vcf.gz
 wget -O $BASEDIR/known_variants/1000G_omni2.5.hg38.vcf.gz.tbi ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/1000G_omni2.5.hg38.vcf.gz.tbi
