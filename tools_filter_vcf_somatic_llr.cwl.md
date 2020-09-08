@@ -20,6 +20,8 @@ mgibio/somatic-llr-filter:v0.4.3
 |threshold|||float||
 |tumor_sample_name|||string||
 |normal_sample_name|||string||
+|tumor_purity||tumor cellularity fraction (range 0 to 1) - default 1|float?||
+|normal_contamination_rate||fraction of tumor present in the normal sample (range 0 to 1) - default 0|float?||
 
 # Outputs
 

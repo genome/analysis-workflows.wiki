@@ -19,6 +19,8 @@ Apply filters to VCF file
 |tumor_bam|||File|['.bai']|
 |do_cle_vcf_filter|||boolean||
 |filter_somatic_llr_threshold|||float||
+|filter_somatic_llr_tumor_purity|||float||
+|filter_somatic_llr_normal_contamination_rate|||float||
 |reference|||['string', 'File']|['.fai', '^.dict']|
 |filter_minimum_depth|||int||
 |tumor_sample_name|||string||

@@ -11,7 +11,7 @@ run pVACseq
 # Docker Requirement
 
 
-griffithlab/pvactools:1.5.9
+griffithlab/pvactools:1.5.10
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
