@@ -43,8 +43,6 @@ example input file = analysis_workflows/example_data/somatic_exome.yaml
 |picard_metric_accumulation_level|||string||
 |qc_minimum_mapping_quality|||int?||
 |qc_minimum_base_quality|||int?||
-|cosmic_vcf|||File?|['.tbi']|
-|panel_of_normals_vcf|||File?|['.tbi']|
 |strelka_cpu_reserved|||int?||
 |mutect_scatter_count|||int||
 |mutect_artifact_detection_mode|||boolean||

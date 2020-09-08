@@ -30,7 +30,6 @@ List of pipelines CWLs
 |[germline_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_wgs.cwl)|wgs alignment and germline variant detection|
 |[germline_wgs_gvcf.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_wgs_gvcf.cwl)|wgs alignment and germline variant detection|
 |[immuno.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_immuno.cwl)|Immunotherapy Workflow|
-|[panel_of_normals.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_panel_of_normals.cwl)|mutect panel-of-normals workflow|
 |[rnaseq.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_rnaseq.cwl)|RNA-Seq alignment and transcript/gene abundance workflow|
 |[rnaseq_star_fusion.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_rnaseq_star_fusion.cwl)|STAR-RNA-Seq alignment and transcript/gene abundance workflow|
 |[rnaseq_star_fusion_with_xenosplit.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_rnaseq_star_fusion_with_xenosplit.cwl)|STAR-RNA-Seq alignment and transcript/gene abundance workflow with Xenosplit|
