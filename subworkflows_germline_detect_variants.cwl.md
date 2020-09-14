@@ -38,7 +38,6 @@ exome alignment and germline variant detection
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|gvcf|||File[]||
 |raw_vcf|||File|['.tbi']|
 |final_vcf|||File|['.tbi']|
 |filtered_vcf|||File|['.tbi']|
@@ -51,7 +50,7 @@ exome alignment and germline variant detection
 |Name|CWL Run|
 | :--- | :--- |
 |haplotype_caller|[subworkflows/gatk_haplotypecaller_iterator.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_gatk_haplotypecaller_iterator.cwl)|
-|genotype_gvcfs|[tools/gatk_genotypegvcfs.cwl](https://github.com/genome/analysis-workflows/wiki/tools_gatk_genotypegvcfs.cwl)|
+|merge_vcfs|[tools/picard_merge_vcfs.cwl](https://github.com/genome/analysis-workflows/wiki/tools_picard_merge_vcfs.cwl)|
 |annotate_variants|[tools/vep.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vep.cwl)|
 |bgzip_annotated_vcf|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|
 |index_annotated_vcf|[tools/index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|

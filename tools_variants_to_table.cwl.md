@@ -7,11 +7,11 @@ Documentation for variants_to_table.cwl
 # Overview
 
 
-SelectVariants (GATK 3.6)
+SelectVariants (GATK 4.1.8.1)
 # Docker Requirement
 
 
-mgibio/gatk-cwl:3.6.0
+broadinstitute/gatk:4.1.8.1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

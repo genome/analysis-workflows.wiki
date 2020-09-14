@@ -58,7 +58,6 @@ exome alignment and germline variant detection, with optitype for HLA typing
 |flagstats|||File||
 |verify_bam_id_metrics|||File||
 |verify_bam_id_depth|||File||
-|gvcf|||File[]||
 |raw_vcf|||File|['.tbi']|
 |final_vcf|||File|['.tbi']|
 |filtered_vcf|||File|['.tbi']|

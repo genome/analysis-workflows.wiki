@@ -19,8 +19,6 @@ Downsample and HaplotypeCaller
 |emit_reference_confidence|||{'type': 'enum', 'symbols': ['NONE', 'BP_RESOLUTION', 'GVCF']}||
 |max_alternate_alleles|||int?||
 |ploidy|||int?||
-|variant_index_type|||['null', {'type': 'enum', 'symbols': ['DYNAMIC_SEEK', 'DYNAMIC_SIZE', 'LINEAR', 'INTERVAL']}]||
-|variant_index_parameter|||string?||
 |read_filter|||string?||
 |intervals||arrays of intervals to use in each individual run of the haplotypecaller|{'type': 'array', 'items': {'type': 'array', 'items': 'string'}}||
 |qc_minimum_mapping_quality|||int||

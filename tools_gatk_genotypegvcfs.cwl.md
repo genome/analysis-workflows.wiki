@@ -7,17 +7,18 @@ Documentation for gatk_genotypegvcfs.cwl
 # Overview
 
 
-GATK HaplotypeCaller
+GATK GenotypeGVCFs
 # Docker Requirement
 
 
-mgibio/gatk-cwl:3.5.0
+broadinstitute/gatk:4.1.8.1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict']|
 |gvcfs|||{'type': 'array', 'items': 'File', 'inputBinding': {'prefix': '--variant'}}||
+|dbsnp_vcf|||File?|['.tbi']|
 
 # Outputs
 

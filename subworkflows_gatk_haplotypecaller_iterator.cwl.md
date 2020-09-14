@@ -21,8 +21,6 @@ scatter GATK HaplotypeCaller over intervals
 |contamination_fraction|||string?||
 |max_alternate_alleles|||int?||
 |ploidy|||int?||
-|variant_index_type|||['null', {'type': 'enum', 'symbols': ['DYNAMIC_SEEK', 'DYNAMIC_SIZE', 'LINEAR', 'INTERVAL']}]||
-|variant_index_parameter|||string?||
 |read_filter|||string?||
 |output_prefix||an optional string to prepend to the output filename|string?||
 
