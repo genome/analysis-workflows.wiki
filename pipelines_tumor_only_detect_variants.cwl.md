@@ -33,7 +33,7 @@ Tumor-Only Detect Variants workflow
 |vep_to_table_fields|||string[]||
 |vep_plugins|||string[]||
 |sample_name|||string||
-|docm_vcf|||File|['.tbi']|
+|docm_vcf||Common mutations in cancer that will be genotyped and passed through into the merged VCF if they have even low-level evidence of a mutation (by default, marked with filter DOCM_ONLY)|File|['.tbi']|
 |vep_custom_annotations||custom type, check types directory for input format|../types/vep_custom_annotation.yml#vep_custom_annotation[]||
 |readcount_minimum_mapping_quality|||int?||
 |readcount_minimum_base_quality|||int?||

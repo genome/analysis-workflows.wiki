@@ -46,8 +46,8 @@ Replace legacy AML Trio Assay
 |varscan_max_normal_freq|||float?||
 |pindel_region_file|||File||
 |pindel_insert_size|||int||
-|docm_vcf|||File|['.tbi']|
-|filter_docm_variants|||boolean?||
+|docm_vcf||Common mutations in cancer that will be genotyped and passed through into the merged VCF if they have even low-level evidence of a mutation (by default, marked with filter DOCM_ONLY)|File|['.tbi']|
+|filter_docm_variants||Determines whether variants found only via genotyping of DOCM sites will be filtered (as DOCM_ONLY) or passed through as variant calls|boolean?||
 |filter_minimum_depth|||int?||
 |vep_cache_dir|||['string', 'Directory']||
 |synonyms_file|||File?||

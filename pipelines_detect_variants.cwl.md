@@ -27,8 +27,8 @@ Detect Variants workflow
 |varscan_p_value|||float?||
 |varscan_max_normal_freq|||float?||
 |pindel_insert_size|||int||
-|docm_vcf|||File|['.tbi']|
-|filter_docm_variants|||boolean||
+|docm_vcf||Common mutations in cancer that will be genotyped and passed through into the merged VCF if they have even low-level evidence of a mutation (by default, marked with filter DOCM_ONLY)|File|['.tbi']|
+|filter_docm_variants||Determines whether variants found only via genotyping of DOCM sites will be filtered (as DOCM_ONLY) or passed through as variant calls|boolean||
 |vep_cache_dir|||['string', 'Directory']||
 |vep_ensembl_assembly||genome assembly to use in vep. Examples: GRCh38 or GRCm38|string||
 |vep_ensembl_version||ensembl version - Must be present in the cache directory. Example: 95|string||

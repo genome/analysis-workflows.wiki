@@ -29,7 +29,7 @@ wgs alignment and tumor-only variant detection
 |synonyms_file|||File?||
 |vep_pick|||['null', {'type': 'enum', 'symbols': ['pick', 'flag_pick', 'pick_allele', 'per_gene', 'pick_allele_gene', 'flag_pick_allele', 'flag_pick_allele_gene']}]||
 |sample_name|||string||
-|docm_vcf|||File||
+|docm_vcf||Common mutations in cancer that will be genotyped and passed through into the merged VCF if they have even low-level evidence of a mutation (by default, marked with filter DOCM_ONLY)|File||
 |vep_custom_annotations||custom type, check types directory for input format|../types/vep_custom_annotation.yml#vep_custom_annotation[]||
 |readcount_minimum_mapping_quality|||int?||
 |readcount_minimum_base_quality|||int?||
