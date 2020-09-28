@@ -147,6 +147,7 @@ List of tools CWLs
 |[staged_rename.cwl](https://github.com/genome/analysis-workflows/wiki/tools_staged_rename.cwl)|Staged Renamer|ubuntu:bionic|
 |[star_align_fusion.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_align_fusion.cwl)|STAR: align reads to transcriptome|mgibio/star:2.7.0f|
 |[star_fusion_detect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_fusion_detect.cwl)|STAR-Fusion identify candidate fusion transcript|trinityctat/starfusion:1.8.0|
+|[strandedness_check.cwl](https://github.com/genome/analysis-workflows/wiki/tools_strandedness_check.cwl)|runs how_are_we_stranded_here to determine RNAseq data strandedness|smk5g5/checkstranded:version1.0|
 |[strelka.cwl](https://github.com/genome/analysis-workflows/wiki/tools_strelka.cwl)|strelka 2.9.9|mgibio/strelka-cwl:2.9.9|
 |[stringtie.cwl](https://github.com/genome/analysis-workflows/wiki/tools_stringtie.cwl)|StringTie|mgibio/rnaseq:1.0.0|
 |[survivor.cwl](https://github.com/genome/analysis-workflows/wiki/tools_survivor.cwl)|Run SURVIVOR to merge SV calls|mgibio/survivor-cwl:1.0.6.2|
