@@ -153,9 +153,9 @@ Replace legacy AML Trio Assay
 |germline_detect_variants|[subworkflows/germline_detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_germline_detect_variants.cwl)|
 |add_disclaimer_to_germline_final_tsv|[tools/add_string_at_line.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line.cwl)|
 |add_disclaimer_version_to_germline_final_tsv|[tools/add_string_at_line.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line.cwl)|
-|alignment_stat_report|[tools/cle_aml_trio_report_alignment_stat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cle_aml_trio_report_alignment_stat.cwl)|
-|coverage_stat_report|[tools/cle_aml_trio_report_coverage_stat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cle_aml_trio_report_coverage_stat.cwl)|
-|full_variant_report|[tools/cle_aml_trio_report_full_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cle_aml_trio_report_full_variants.cwl)|
+|alignment_report|[tools/cle_aml_trio_report_alignment_stat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cle_aml_trio_report_alignment_stat.cwl)|
+|coverage_report|[tools/cle_aml_trio_report_coverage_stat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cle_aml_trio_report_coverage_stat.cwl)|
+|full_report|[tools/cle_aml_trio_report_full_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cle_aml_trio_report_full_variants.cwl)|
 |add_disclaimer_to_full_variant_report|[tools/add_string_at_line.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line.cwl)|
 |add_disclaimer_version_to_full_variant_report|[tools/add_string_at_line.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line.cwl)|
 |normal_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|

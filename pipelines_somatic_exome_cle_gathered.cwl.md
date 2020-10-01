@@ -14,9 +14,9 @@ gathered exome alignment and somatic variant detection for cle purpose
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||string||
 |tumor_sequence|||../types/sequence_data.yml#sequence_data[]||
-|tumor_cram_name|||string?||
+|tumor_name|||string?||
 |normal_sequence|||../types/sequence_data.yml#sequence_data[]||
-|normal_cram_name|||string?||
+|normal_name|||string?||
 |mills|||File|['.tbi']|
 |known_indels|||File|['.tbi']|
 |dbsnp_vcf|||File|['.tbi']|
@@ -51,7 +51,6 @@ gathered exome alignment and somatic variant detection for cle purpose
 |vep_ensembl_species||ensembl species - Must be present in the cache directory. Examples: homo_sapiens or mus_musculus|string||
 |synonyms_file|||File?||
 |annotate_coding_only|||boolean?||
-|hgvs_annotation|||boolean?||
 |vep_pick|||['null', {'type': 'enum', 'symbols': ['pick', 'flag_pick', 'pick_allele', 'per_gene', 'pick_allele_gene', 'flag_pick_allele', 'flag_pick_allele_gene']}]||
 |cle_vcf_filter|||boolean||
 |variants_to_table_fields|||string[]||
