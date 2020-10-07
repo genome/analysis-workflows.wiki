@@ -1,0 +1,67 @@
+
+Documentation for rnaseq_star_fusion.cwl
+========================================
+
+
+**This page is auto-generated. Do not edit.**
+# Overview
+
+
+STAR-RNA-Seq alignment and transcript/gene abundance workflow
+# Inputs
+
+|Name|Label|Description|Type|Secondary Files|
+| :--- | :--- | :--- | :--- | :--- |
+|instrument_data_bams|||File[]||
+|outsam_attrrg_line|||string[]||
+|star_genome_dir|||Directory||
+|star_fusion_genome_dir|||Directory||
+|cdna_fasta|||File||
+|gtf_file|||File||
+|trimming_adapters|||File||
+|trimming_adapter_trim_end|||string||
+|trimming_adapter_min_overlap|||int||
+|trimming_max_uncalled|||int||
+|trimming_min_readlength|||int||
+|kallisto_index|||File||
+|gene_transcript_lookup_table|||File||
+|strand|||['null', {'type': 'enum', 'symbols': ['first', 'second', 'unstranded']}]||
+|refFlat|||File||
+|ribosomal_intervals|||File||
+|sample_name|||string||
+
+# Outputs
+
+|Name|Label|Description|Type|Secondary Files|
+| :--- | :--- | :--- | :--- | :--- |
+|final_bam|||File|['.bai']|
+|star_fusion_out|||File||
+|star_junction_out|||File||
+|star_fusion_log|||File||
+|star_fusion_predict|||File||
+|star_fusion_abridge|||File||
+|stringtie_transcript_gtf|||File||
+|stringtie_gene_expression_tsv|||File||
+|transcript_abundance_tsv|||File||
+|transcript_abundance_h5|||File||
+|gene_abundance|||File||
+|metrics|||File||
+|chart|||File||
+|fusion_evidence|||File||
+|strand_info|||File[]||
+
+# Steps
+
+|Name|CWL Run|
+| :--- | :--- |
+|bam_to_trimmed_fastq|[subworkflows/bam_to_trimmed_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq.cwl)|
+|strandedness_check|[tools/strandedness_check.cwl](https://github.com/genome/analysis-workflows/wiki/tools_strandedness_check.cwl)|
+|star_align_fusion|[tools/star_align_fusion.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_align_fusion.cwl)|
+|star_fusion_detect|[tools/star_fusion_detect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_fusion_detect.cwl)|
+|kallisto|[tools/kallisto.cwl](https://github.com/genome/analysis-workflows/wiki/tools_kallisto.cwl)|
+|transcript_to_gene|[tools/transcript_to_gene.cwl](https://github.com/genome/analysis-workflows/wiki/tools_transcript_to_gene.cwl)|
+|sort_bam|[tools/samtools_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_sort.cwl)|
+|mark_dup|[tools/mark_duplicates_and_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_duplicates_and_sort.cwl)|
+|index_bam|[tools/index_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_bam.cwl)|
+|stringtie|[tools/stringtie.cwl](https://github.com/genome/analysis-workflows/wiki/tools_stringtie.cwl)|
+|generate_qc_metrics|[tools/generate_qc_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_generate_qc_metrics.cwl)|
