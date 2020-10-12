@@ -115,7 +115,7 @@ List of tools CWLs
 |[name_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_name_sort.cwl)|sort BAM by name|mgibio/sambamba-cwl:0.6.4|
 |[normalize_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_normalize_variants.cwl)|Normalize variants|broadinstitute/gatk:4.1.8.1|
 |[optitype_dna.cwl](https://github.com/genome/analysis-workflows/wiki/tools_optitype_dna.cwl)|Run optitype on dna samples|mgibio/immuno_tools-cwl:1.0.1|
-|[picard_merge_vcfs.cwl](https://github.com/genome/analysis-workflows/wiki/tools_picard_merge_vcfs.cwl)|Picard MergeVcfs|mgibio/picard-cwl:2.18.1|
+|[picard_merge_vcfs.cwl](https://github.com/genome/analysis-workflows/wiki/tools_picard_merge_vcfs.cwl)|Picard MergeVcfs|broadinstitute/gatk:4.1.8.1|
 |[pindel.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pindel.cwl)|pindel v0.2.5b8|mgibio/cle:v1.4.2|
 |[pindel2vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pindel2vcf.cwl)|pindel v0.2.5b8|mgibio/cle:v1.3.1|
 |[pindel_somatic_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pindel_somatic_filter.cwl)|pindel somatic filter v1|mgibio/cle:v1.3.1|

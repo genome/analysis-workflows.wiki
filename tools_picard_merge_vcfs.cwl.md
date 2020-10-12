@@ -11,13 +11,14 @@ Picard MergeVcfs
 # Docker Requirement
 
 
-mgibio/picard-cwl:2.18.1
+broadinstitute/gatk:4.1.8.1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |merged_vcf_basename|||string?||
-|gvcfs|||{'type': 'array', 'items': 'File', 'inputBinding': {'prefix': 'I=', 'separate': False}}||
+|sequence_dictionary|||['string', 'File', 'null']||
+|vcfs|||{'type': 'array', 'items': 'File', 'inputBinding': {'prefix': '-I'}}||
 
 # Outputs
 

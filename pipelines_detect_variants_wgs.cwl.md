@@ -20,7 +20,7 @@ Detect Variants workflow for WGS pipeline
 |strelka_cpu_reserved|||int?||
 |readcount_minimum_base_quality|||int?||
 |readcount_minimum_mapping_quality|||int?||
-|mutect_scatter_count|||int?||
+|scatter_count||scatters each supported variant detector (varscan, pindel, mutect) into this many parallel jobs|int?||
 |varscan_strand_filter|||int?||
 |varscan_min_coverage|||int?||
 |varscan_min_var_freq|||float?||
