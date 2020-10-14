@@ -11,7 +11,7 @@ Mutect2 (GATK 4)
 # Docker Requirement
 
 
-broadinstitute/gatk:4.1.2.0
+broadinstitute/gatk:4.1.8.1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

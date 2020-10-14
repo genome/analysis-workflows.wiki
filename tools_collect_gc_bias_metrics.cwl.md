@@ -11,7 +11,7 @@ collect gc bias metrics
 # Docker Requirement
 
 
-mgibio/picard-cwl:2.18.1
+broadinstitute/picard:2.23.6
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

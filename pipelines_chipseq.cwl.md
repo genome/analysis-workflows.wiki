@@ -15,15 +15,13 @@ Chipseq alignment with qc and creating homer tag directory
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
 |final_name|||string?||
 |chipseq_sequence|||../types/sequence_data.yml#sequence_data[]||
-|mills|||File|['.tbi']|
-|known_indels|||File|['.tbi']|
-|dbsnp_vcf|||File|['.tbi']|
 |omni_vcf|||File|['.tbi']|
 |intervals|||File||
 |per_base_intervals|||../types/labelled_file.yml#labelled_file[]||
 |per_target_intervals|||../types/labelled_file.yml#labelled_file[]||
 |summary_intervals|||../types/labelled_file.yml#labelled_file[]||
 |picard_metric_accumulation_level|||string||
+|bqsr_known_sites||One or more databases of known polymorphic sites used to exclude regions around known polymorphisms from analysis.|File[]|['.tbi']|
 |bqsr_intervals|||string[]||
 |minimum_mapping_quality|||int?||
 |minimum_base_quality|||int?||

@@ -15,9 +15,7 @@ exome alignment and tumor-only variant detection
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
 |sequence|||../types/sequence_data.yml#sequence_data[]||
 |trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
-|mills|||File|['.tbi']|
-|known_indels|||File|['.tbi']|
-|dbsnp_vcf|||File|['.tbi']|
+|bqsr_known_sites||One or more databases of known polymorphic sites used to exclude regions around known polymorphisms from analysis.|File[]|['.tbi']|
 |bqsr_intervals|||string[]?||
 |bait_intervals|||File||
 |target_intervals|target_intervals: interval_list file of targets used in the sequencing experiment|target_intervals is an interval_list corresponding to the targets for the capture reagent. Bed files with this information can be converted to interval_lists with Picard BedToIntervalList. In general for a WES exome reagent bait_intervals and target_intervals are the same. |File||

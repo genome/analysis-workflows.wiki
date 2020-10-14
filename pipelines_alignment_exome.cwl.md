@@ -15,9 +15,7 @@ exome alignment with qc
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
 |sequence|||../types/sequence_data.yml#sequence_data[]||
 |trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
-|mills|||File|['.tbi']|
-|known_indels|||File|['.tbi']|
-|dbsnp_vcf|||File|['.tbi']|
+|bqsr_known_sites||One or more databases of known polymorphic sites used to exclude regions around known polymorphisms from analysis.|File[]|['.tbi']|
 |bqsr_intervals|||string[]?||
 |bait_intervals|||File||
 |final_name|||string?||

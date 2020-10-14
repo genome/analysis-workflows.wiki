@@ -15,9 +15,6 @@ wgs alignment and germline variant detection
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
 |sequence|||../types/sequence_data.yml#sequence_data[]||
 |trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
-|mills|||File|['.tbi']|
-|known_indels|||File|['.tbi']|
-|dbsnp_vcf|||File|['.tbi']|
 |omni_vcf|||File|['.tbi']|
 |picard_metric_accumulation_level|||string||
 |emit_reference_confidence|||{'type': 'enum', 'symbols': ['NONE', 'BP_RESOLUTION', 'GVCF']}||
@@ -27,6 +24,7 @@ wgs alignment and germline variant detection
 |qc_intervals|||File||
 |synonyms_file|||File?||
 |annotate_coding_only|||boolean?||
+|bqsr_known_sites||One or more databases of known polymorphic sites used to exclude regions around known polymorphisms from analysis.|File[]|['.tbi']|
 |bqsr_intervals|||string[]?||
 |minimum_mapping_quality|||int?||
 |minimum_base_quality|||int?||

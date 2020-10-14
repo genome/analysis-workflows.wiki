@@ -19,9 +19,7 @@ gather AML trio outputs
 |normal_name|||string?||
 |followup_sequence|||../types/sequence_data.yml#sequence_data[]||
 |followup_name|||string?||
-|mills|||File|['.tbi']|
-|known_indels|||File|['.tbi']|
-|dbsnp_vcf|||File|['.tbi']|
+|bqsr_known_sites||One or more databases of known polymorphic sites used to exclude regions around known polymorphisms from analysis.|File[]|['.tbi']|
 |bqsr_intervals|||string[]||
 |bait_intervals|||File||
 |target_intervals|||File||

@@ -18,9 +18,7 @@ Whole genome alignment and somatic variant detection
 |normal_sequence|||../types/sequence_data.yml#sequence_data[]||
 |normal_name|||string?||
 |trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
-|mills|||File|['.tbi']|
-|known_indels|||File|['.tbi']|
-|dbsnp_vcf|||File|['.tbi']|
+|bqsr_known_sites||One or more databases of known polymorphic sites used to exclude regions around known polymorphisms from analysis.|File[]|['.tbi']|
 |bqsr_intervals|||string[]||
 |target_intervals|||File||
 |per_base_intervals|||../types/labelled_file.yml#labelled_file[]||

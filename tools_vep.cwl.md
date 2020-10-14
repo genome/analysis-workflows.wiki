@@ -11,7 +11,7 @@ Ensembl Variant Effect Predictor
 # Docker Requirement
 
 
-mgibio/vep_helper-cwl:1.1.0
+mgibio/vep_helper-cwl:vep_101.0_v1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

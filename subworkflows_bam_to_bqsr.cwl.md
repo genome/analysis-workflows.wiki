@@ -14,12 +14,10 @@ Unaligned BAM to BQSR
 | :--- | :--- | :--- | :--- | :--- |
 |bams|||File[]||
 |readgroups|||string[]||
+|bqsr_known_sites||One or more databases of known polymorphic sites used to exclude regions around known polymorphisms from analysis.|File[]|['.tbi']|
 |bqsr_intervals|||string[]?||
 |reference|||string||
-|dbsnp_vcf|||File|['.tbi']|
 |final_name|||string||
-|mills|||File|['.tbi']|
-|known_indels|||File|['.tbi']|
 
 # Outputs
 

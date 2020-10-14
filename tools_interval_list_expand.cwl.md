@@ -11,7 +11,7 @@ expand interval list regions by a given number of basepairs
 # Docker Requirement
 
 
-mgibio/picard-cwl:2.18.1
+broadinstitute/picard:2.23.6
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

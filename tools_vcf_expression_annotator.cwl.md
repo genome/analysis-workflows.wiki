@@ -11,7 +11,7 @@ add expression info to vcf
 # Docker Requirement
 
 
-griffithlab/vatools:3.1.0
+griffithlab/vatools:4.1.0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

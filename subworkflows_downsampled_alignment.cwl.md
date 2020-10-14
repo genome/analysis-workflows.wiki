@@ -15,9 +15,7 @@ downsample unaligned BAM and align
 |bams|||File[]||
 |readgroups|||string[]||
 |reference|||string||
-|dbsnp_vcf|||File|['.tbi']|
-|mills|||File|['.tbi']|
-|known_indels|||File|['.tbi']|
+|bqsr_known_sites||One or more databases of known polymorphic sites used to exclude regions around known polymorphisms from analysis.|File[]|['.tbi']|
 |downsample_probability|||float||
 
 # Outputs
