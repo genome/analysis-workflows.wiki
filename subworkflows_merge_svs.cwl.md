@@ -22,6 +22,7 @@ Merge, annotate, and generate a TSV for SVs
 |same_type|||boolean||
 |snps_vcf|||File?||
 |sv_vcfs|||File[]||
+|blocklist_bedpe|||File?||
 
 # Outputs
 
@@ -38,9 +39,9 @@ Merge, annotate, and generate a TSV for SVs
 |Name|CWL Run|
 | :--- | :--- |
 |survivor_merge_sv_vcfs|[tools/survivor.cwl](https://github.com/genome/analysis-workflows/wiki/tools_survivor.cwl)|
+|filter_blocklist_survivor|[tools/filter_sv_vcf_blocklist_bedpe.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_blocklist_bedpe.cwl)|
 |survivor_annotate_variants|[tools/annotsv.cwl](https://github.com/genome/analysis-workflows/wiki/tools_annotsv.cwl)|
-|survivor_bgzip_merged_sv_vcf|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|
 |bcftools_merge_sv_vcfs|[tools/bcftools_merge.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bcftools_merge.cwl)|
+|filter_blocklist_bcftools|[tools/filter_sv_vcf_blocklist_bedpe.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_blocklist_bedpe.cwl)|
 |bcftools_annotate_variants|[tools/annotsv.cwl](https://github.com/genome/analysis-workflows/wiki/tools_annotsv.cwl)|
 |bcftools_annotsv_filter|[tools/annotsv_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_annotsv_filter.cwl)|
-|bcftools_bgzip_merged_sv_vcf|[tools/bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|

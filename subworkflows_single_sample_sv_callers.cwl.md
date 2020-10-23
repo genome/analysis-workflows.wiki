@@ -39,6 +39,7 @@ Subworkflow to allow calling different SV callers which require bam files as inp
 |cnv_deletion_depth|||double?||
 |cnv_duplication_depth|||double?||
 |cnv_filter_min_size|||int?||
+|blocklist_bedpe|||File?||
 
 # Outputs
 

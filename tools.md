@@ -74,6 +74,7 @@ List of tools CWLs
 |[fastq_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_fastq_to_bam.cwl)|fastq to bam|mgibio/dna-alignment:1.0.0|
 |[filter_consensus.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_consensus.cwl)|filter consensus reads|mgibio/dna-alignment:1.0.0|
 |[filter_known_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_known_variants.cwl)|Adds an INFO tag (PREVIOUSLY_DISCOVERED) flagging variants in the target vcf present in a known-variants file|mgibio/bcftools-cwl:1.9|
+|[filter_sv_vcf_blocklist_bedpe.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_blocklist_bedpe.cwl)||mgibio/basespace_chromoseq:v12|
 |[filter_sv_vcf_depth.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_depth.cwl)||mgibio/bcftools-cwl:1.9|
 |[filter_sv_vcf_read_support.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_read_support.cwl)||mgibio/bcftools-cwl:1.9|
 |[filter_sv_vcf_size.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_size.cwl)||mgibio/bcftools-cwl:1.9|

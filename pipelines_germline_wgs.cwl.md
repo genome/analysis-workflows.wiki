@@ -64,6 +64,7 @@ wgs alignment and germline variant detection
 |variants_to_table_genotype_fields|||string[]?||
 |vep_to_table_fields|||string[]?||
 |cnv_filter_min_size|||int?||
+|blocklist_bedpe|||File?||
 |disclaimer_text|||string?||
 
 # Outputs
