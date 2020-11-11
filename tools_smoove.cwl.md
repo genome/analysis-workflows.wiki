@@ -11,7 +11,7 @@ Run Smoove v0.1.6
 # Docker Requirement
 
 
-brentp/smoove@sha256:9d5098d3882df1443aae36922d36b5188af1cb9b8f83dab4a9ed041a6a8019cc
+quay.io/biocontainers/smoove:0.2.6--0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

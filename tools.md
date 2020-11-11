@@ -55,6 +55,7 @@ List of tools CWLs
 |[collect_hs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_hs_metrics.cwl)|collect HS metrics|broadinstitute/picard:2.23.6|
 |[collect_insert_size_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_insert_size_metrics.cwl)|collect insert size metrics|broadinstitute/picard:2.23.6|
 |[collect_wgs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_wgs_metrics.cwl)|collect WGS metrics|broadinstitute/picard:2.23.6|
+|[combine_gvcfs.cwl](https://github.com/genome/analysis-workflows/wiki/tools_combine_gvcfs.cwl)|GATK CombineGVCFs|broadinstitute/gatk:4.1.8.1|
 |[combine_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_combine_variants.cwl)|CombineVariants (GATK 3.6)|mgibio/gatk-cwl:3.6.0|
 |[combine_variants_concordance.cwl](https://github.com/genome/analysis-workflows/wiki/tools_combine_variants_concordance.cwl)|CombineVariants (GATK 3.6)|mgibio/gatk-cwl:3.6.0|
 |[combine_variants_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/tools_combine_variants_wgs.cwl)|CombineVariants (GATK 3.6)|mgibio/gatk-cwl:3.6.0|
@@ -139,7 +140,7 @@ List of tools CWLs
 |[sequence_align_and_tag.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sequence_align_and_tag.cwl)|align with bwa_mem and tag|mgibio/alignment_helper-cwl:1.1.0|
 |[set_filter_status.cwl](https://github.com/genome/analysis-workflows/wiki/tools_set_filter_status.cwl)|create filtered VCF|mgibio/gatk-cwl:3.6.0|
 |[single_sample_docm_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_single_sample_docm_filter.cwl)|docm filter|mgibio/perl_helper-cwl:1.0.0|
-|[smoove.cwl](https://github.com/genome/analysis-workflows/wiki/tools_smoove.cwl)|Run Smoove v0.1.6|brentp/smoove@sha256:9d5098d3882df1443aae36922d36b5188af1cb9b8f83dab4a9ed041a6a8019cc|
+|[smoove.cwl](https://github.com/genome/analysis-workflows/wiki/tools_smoove.cwl)|Run Smoove v0.1.6|quay.io/biocontainers/smoove:0.2.6--0|
 |[somatic_concordance_graph.cwl](https://github.com/genome/analysis-workflows/wiki/tools_somatic_concordance_graph.cwl)|Generate somatic concordance report graph|registry.gsc.wustl.edu/mgi-cle/somatic-concordance-report:v1|
 |[sompy.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sompy.cwl)|som.py compares variants in vcf by location and alleles (using bcftools isec).|pkrusche/hap.py:v0.3.9|
 |[sort_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sort_vcf.cwl)|Sort VCF|broadinstitute/picard:2.23.6|

@@ -34,6 +34,7 @@ List of subworkflows CWLs
 |[germline_detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_germline_detect_variants.cwl)|exome alignment and germline variant detection|
 |[germline_filter_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_germline_filter_vcf.cwl)|Apply filters to VCF file|
 |[hs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_hs_metrics.cwl)|HS Metrics workflow|
+|[joint_genotype.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_joint_genotype.cwl)|joint genotyping for trios or small cohorts|
 |[merge_svs.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_merge_svs.cwl)|Merge, annotate, and generate a TSV for SVs|
 |[molecular_alignment.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_molecular_alignment.cwl)|umi molecular alignment workflow|
 |[molecular_qc.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_molecular_qc.cwl)|umi molecular alignment workflow|

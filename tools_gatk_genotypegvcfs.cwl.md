@@ -19,6 +19,7 @@ broadinstitute/gatk:4.1.8.1
 |reference|||['string', 'File']|['.fai', '^.dict']|
 |gvcfs|||{'type': 'array', 'items': 'File', 'inputBinding': {'prefix': '--variant'}}||
 |dbsnp_vcf|||File?|['.tbi']|
+|intervals|||['null', {'type': 'array', 'items': 'string', 'inputBinding': {'prefix': '-L'}}]||
 
 # Outputs
 
