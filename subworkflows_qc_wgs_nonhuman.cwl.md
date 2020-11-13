@@ -12,7 +12,7 @@ WGS QC workflow nonhuman
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|bam|||File|['^.bai']|
+|bam|||File|['^.bai', '.bai']|
 |reference|||['string', 'File']|['.fai', '^.dict']|
 |picard_metric_accumulation_level|||string||
 |minimum_mapping_quality|||int?||
@@ -50,4 +50,4 @@ WGS QC workflow nonhuman
 |collect_wgs_metrics|[tools/collect_wgs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_collect_wgs_metrics.cwl)|
 |samtools_flagstat|[tools/samtools_flagstat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_flagstat.cwl)|
 |collect_hs_metrics|[subworkflows/hs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_hs_metrics.cwl)|
-|deeptools_bamcoverage|[tools/deeptools_bamcoverage.cwl](https://github.com/genome/analysis-workflows/wiki/tools_deeptools_bamcoverage.cwl)|
+|cgpBigWig_bamcoverage|[tools/bam_to_bigwig.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_bigwig.cwl)|

@@ -17,6 +17,7 @@ List of tools CWLs
 |[annotsv_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_annotsv_filter.cwl)|filter AnnotSV tsv output generated from a bcftools merged vcf|python:3|
 |[apply_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/tools_apply_bqsr.cwl)|apply BQSR|broadinstitute/gatk:4.1.8.1|
 |[bam_readcount.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_readcount.cwl)|run bam-readcount|mgibio/bam_readcount_helper-cwl:1.1.1|
+|[bam_to_bigwig.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_bigwig.cwl)|cgpBigWig Converting BAM to BigWig|quay.io/biocontainers/cgpbigwig:1.4.0--h93d22ca_0|
 |[bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|BAM to CRAM conversion|mgibio/samtools-cwl:1.0.0|
 |[bam_to_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_fastq.cwl)|Picard: BAM to FASTQ|mgibio/rnaseq:1.0.0|
 |[bam_to_sam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_sam.cwl)|BAM to SAM conversion|mgibio/samtools-cwl:1.0.0|
