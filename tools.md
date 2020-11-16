@@ -40,10 +40,10 @@ List of tools CWLs
 |[cat_out.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cat_out.cwl)||ubuntu:xenial|
 |[cellmatch_lineage.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellmatch_lineage.cwl)|Running a script to identify lineage of cells|mgibio/scrna_lineage_inference:0.2|
 |[cellranger_atac_count.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellranger_atac_count.cwl)|Run Cell Ranger ATAC Count|registry.gsc.wustl.edu/mgi/cellranger-atac:1.0.1|
-|[cellranger_count.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellranger_count.cwl)|Run Cell Ranger Count|registry.gsc.wustl.edu/alex.paul/cellranger:3.1.0|
-|[cellranger_feature_barcoding.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellranger_feature_barcoding.cwl)|Run Cell Ranger Count with feature barcoding|registry.gsc.wustl.edu/alex.paul/cellranger:3.1.0|
-|[cellranger_mkfastq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellranger_mkfastq.cwl)|Run Cell Ranger mkfastq|registry.gsc.wustl.edu/alex.paul/cellranger:3.1.0|
-|[cellranger_vdj.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellranger_vdj.cwl)|Run Cell Ranger V(D)J|registry.gsc.wustl.edu/alex.paul/cellranger:3.1.0|
+|[cellranger_count.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellranger_count.cwl)|Run Cell Ranger Count|registry.gsc.wustl.edu/alex.paul/cellranger:4.0.0|
+|[cellranger_feature_barcoding.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellranger_feature_barcoding.cwl)|Run Cell Ranger Count with feature barcoding|registry.gsc.wustl.edu/alex.paul/cellranger:4.0.0|
+|[cellranger_mkfastq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellranger_mkfastq.cwl)|Run Cell Ranger mkfastq|registry.gsc.wustl.edu/alex.paul/cellranger:4.0.0|
+|[cellranger_vdj.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cellranger_vdj.cwl)|Run Cell Ranger V(D)J|registry.gsc.wustl.edu/alex.paul/cellranger:4.0.0|
 |[cle_aml_trio_report_alignment_stat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cle_aml_trio_report_alignment_stat.cwl)|cle aml_trio alignment_stat report|mgibio/cle-aml-trio-reports:v1.0|
 |[cle_aml_trio_report_coverage_stat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cle_aml_trio_report_coverage_stat.cwl)|cle aml_trio hs_metrics coverage_stat report|mgibio/cle-aml-trio-reports:v1.0|
 |[cle_aml_trio_report_full_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cle_aml_trio_report_full_variants.cwl)|cle aml_trio full variants report|mgibio/cle-aml-trio-reports:v1.0|
