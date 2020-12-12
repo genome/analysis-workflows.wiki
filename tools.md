@@ -106,7 +106,7 @@ List of tools CWLs
 |[index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|vcf index|mgibio/samtools-cwl:1.0.0|
 |[interval_list_expand.cwl](https://github.com/genome/analysis-workflows/wiki/tools_interval_list_expand.cwl)|expand interval list regions by a given number of basepairs|broadinstitute/picard:2.23.6|
 |[intervals_to_bed.cwl](https://github.com/genome/analysis-workflows/wiki/tools_intervals_to_bed.cwl)||ubuntu:bionic|
-|[kallisto.cwl](https://github.com/genome/analysis-workflows/wiki/tools_kallisto.cwl)|Kallisto: Quant|mgibio/rnaseq:1.0.0|
+|[kallisto.cwl](https://github.com/genome/analysis-workflows/wiki/tools_kallisto.cwl)|Kallisto: Quant|quay.io/biocontainers/kallisto:0.46.1--h4f7b962_0|
 |[kmer_size_from_index.cwl](https://github.com/genome/analysis-workflows/wiki/tools_kmer_size_from_index.cwl)|Helper script to pull the k-mer size used in generating a kallisto index from the index file|ubuntu:bionic|
 |[manta_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_manta_somatic.cwl)|Set up and execute manta|mgibio/manta_somatic-cwl:1.5.0|
 |[mark_duplicates_and_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_duplicates_and_sort.cwl)|Mark duplicates and Sort|mgibio/mark_duplicates-cwl:1.0.1|

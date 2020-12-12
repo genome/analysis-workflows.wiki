@@ -11,7 +11,7 @@ Kallisto: Quant
 # Docker Requirement
 
 
-mgibio/rnaseq:1.0.0
+quay.io/biocontainers/kallisto:0.46.1--h4f7b962_0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
