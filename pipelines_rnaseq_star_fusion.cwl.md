@@ -17,6 +17,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 |star_genome_dir|||Directory||
 |star_fusion_genome_dir|||Directory||
 |cdna_fasta|||File||
+|reference_fasta|||File||
 |gtf_file|||File||
 |trimming_adapters|||File||
 |trimming_adapter_trim_end|||string||
@@ -34,7 +35,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|final_bam|||File|['.bai']|
+|cram|||File|['.crai', '^.crai']|
 |star_fusion_out|||File||
 |star_junction_out|||File||
 |star_fusion_log|||File||
@@ -65,3 +66,5 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 |index_bam|[tools/index_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_bam.cwl)|
 |stringtie|[tools/stringtie.cwl](https://github.com/genome/analysis-workflows/wiki/tools_stringtie.cwl)|
 |generate_qc_metrics|[tools/generate_qc_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_generate_qc_metrics.cwl)|
+|bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
+|index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|
