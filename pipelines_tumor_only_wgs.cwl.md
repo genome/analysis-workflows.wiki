@@ -17,7 +17,11 @@ wgs alignment and tumor-only variant detection
 |trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
 |bqsr_known_sites||One or more databases of known polymorphic sites used to exclude regions around known polymorphisms from analysis.|File[]|['.tbi']|
 |omni_vcf|||File|['.tbi']|
-|qc_intervals|||File||
+|bqsr_intervals|bqsr_intervals: Array of strings specifying regions for base quality score recalibration|bqsr_intervals provides an array of genomic intervals for which to apply GATK base quality score recalibrations. Typically intervals are given for the entire chromosome (i.e. chr1, chr2, etc.), these names should match the format in the reference file. |string[]||
+|target_intervals|target_intervals: interval_list file of targets used in the sequencing experiment|target_intervals is an interval_list corresponding to the targets for the reagent. In the case of WGS this generally should contain intervals that span the entire genome.  |File||
+|per_base_intervals|per_base_intervals: additional intervals over which to summarize coverage/QC at a per-base resolution|per_base_intervals is a list of regions (in interval_list format) over which to summarize coverage/QC at a per-base resolution.|../types/labelled_file.yml#labelled_file[]||
+|per_target_intervals|per_target_intervals: additional intervals over which to summarize coverage/QC at a per-target resolution|per_target_intervals list of regions (in interval_list format) over which to summarize coverage/QC at a per-target resolution.|../types/labelled_file.yml#labelled_file[]||
+|summary_intervals|||../types/labelled_file.yml#labelled_file[]||
 |picard_metric_accumulation_level|||string||
 |roi_intervals|||File||
 |vep_cache_dir|||['string', 'Directory']||
@@ -31,9 +35,15 @@ wgs alignment and tumor-only variant detection
 |vep_custom_annotations||custom type, check types directory for input format|../types/vep_custom_annotation.yml#vep_custom_annotation[]||
 |readcount_minimum_mapping_quality|||int?||
 |readcount_minimum_base_quality|||int?||
-|per_base_intervals|||../types/labelled_file.yml#labelled_file[]||
-|per_target_intervals|||../types/labelled_file.yml#labelled_file[]||
-|summary_intervals|||../types/labelled_file.yml#labelled_file[]||
+|variants_to_table_fields|||string[]||
+|variants_to_table_genotype_fields|||string[]||
+|vep_to_table_fields|||string[]||
+|varscan_min_coverage|||int?||
+|varscan_min_var_freq|||float?||
+|varscan_min_reads|||int?||
+|maximum_population_allele_frequency|||float?||
+|qc_minimum_mapping_quality|||int?||
+|qc_minimum_base_quality|||int?||
 
 # Outputs
 
