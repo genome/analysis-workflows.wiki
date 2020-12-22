@@ -11,7 +11,7 @@ run pVACfuse
 # Docker Requirement
 
 
-griffithlab/pvactools:1.5.11
+griffithlab/pvactools:1.5.13
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
