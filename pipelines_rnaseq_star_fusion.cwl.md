@@ -17,7 +17,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 |star_genome_dir|||Directory||
 |star_fusion_genome_dir|||Directory||
 |cdna_fasta|||File||
-|reference_fasta|||File||
+|reference_fasta|||File|['.fai', '^.dict']|
 |gtf_file|||File||
 |trimming_adapters|||File||
 |trimming_adapter_trim_end|||string||
@@ -50,6 +50,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 |chart|||File||
 |fusion_evidence|||File||
 |strand_info|||File[]||
+|bamcoverage_bigwig|||File||
 
 # Steps
 
@@ -68,3 +69,4 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 |generate_qc_metrics|[tools/generate_qc_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_generate_qc_metrics.cwl)|
 |bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
 |index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|
+|cgpbigwig_bamcoverage|[tools/bam_to_bigwig.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_bigwig.cwl)|

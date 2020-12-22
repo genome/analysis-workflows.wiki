@@ -11,7 +11,7 @@ extract umis from bam
 # Docker Requirement
 
 
-mgibio/dna-alignment:1.0.0
+quay.io/biocontainers/fgbio:1.3.0--0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

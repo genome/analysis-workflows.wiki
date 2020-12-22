@@ -43,6 +43,7 @@ WGS QC workflow
 |per_target_coverage_metrics|||File[]||
 |per_target_hs_metrics|||File[]||
 |summary_hs_metrics|||File[]||
+|bamcoverage_bigwig|||File||
 
 # Steps
 
@@ -55,3 +56,4 @@ WGS QC workflow
 |samtools_flagstat|[tools/samtools_flagstat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_flagstat.cwl)|
 |verify_bam_id|[tools/verify_bam_id.cwl](https://github.com/genome/analysis-workflows/wiki/tools_verify_bam_id.cwl)|
 |collect_hs_metrics|[subworkflows/hs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_hs_metrics.cwl)|
+|cgpbigwig_bamcoverage|[tools/bam_to_bigwig.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_bigwig.cwl)|

@@ -116,6 +116,7 @@ Immunotherapy Workflow
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
+|final_bigwig|||File||
 |final_bam|Sorted BAM from tumor RNA|Sorted BAM file of sequencing read alignments by HISAT2 with duplicate reads tagged |File|['.bai']|
 |stringtie_transcript_gtf|Transcript GTF assembled from tumor RNA by StringTie|GTF file containing the transcripts assembled from the tumor RNA sample, created by StringTie |File||
 |stringtie_gene_expression_tsv|Gene abundance table from tumor RNA by StringTie|Tab-delimited file containing gene abundances in FPKM and TPM, created by StringTie |File||

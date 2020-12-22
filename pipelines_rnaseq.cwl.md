@@ -12,6 +12,7 @@ RNA-Seq alignment and transcript/gene abundance workflow
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
+|reference|||['string', 'File']|['.fai', '^.dict']|
 |reference_index|||File|['.1.ht2', '.2.ht2', '.3.ht2', '.4.ht2', '.5.ht2', '.6.ht2', '.7.ht2', '.8.ht2']|
 |reference_annotation|||File||
 |instrument_data_bams|||File[]||
@@ -44,6 +45,7 @@ RNA-Seq alignment and transcript/gene abundance workflow
 |metrics|||File||
 |chart|||File?||
 |fusion_evidence|||File||
+|bamcoverage_bigwig|||File||
 
 # Steps
 
@@ -57,3 +59,4 @@ RNA-Seq alignment and transcript/gene abundance workflow
 |mark_dup|[tools/mark_duplicates_and_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_duplicates_and_sort.cwl)|
 |stringtie|[tools/stringtie.cwl](https://github.com/genome/analysis-workflows/wiki/tools_stringtie.cwl)|
 |generate_qc_metrics|[tools/generate_qc_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_generate_qc_metrics.cwl)|
+|cgpbigwig_bamcoverage|[tools/bam_to_bigwig.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_bigwig.cwl)|

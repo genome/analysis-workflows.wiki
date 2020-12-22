@@ -12,6 +12,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow with Xenosplit
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
+|reference|||['string', 'File']|['.fai', '^.dict']|
 |instrument_data_bams|||File[]||
 |outsam_attrrg_line|||string[]||
 |graft_star_genome_dir||Location of the STAR reference for the graft species (usually human)|Directory||
@@ -52,6 +53,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow with Xenosplit
 |chart|||File||
 |fusion_evidence|||File||
 |xenosplit_statistics|||File||
+|bamcoverage_bigwig|||File||
 
 # Steps
 
@@ -71,3 +73,4 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow with Xenosplit
 |index_bam|[tools/index_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_bam.cwl)|
 |stringtie|[tools/stringtie.cwl](https://github.com/genome/analysis-workflows/wiki/tools_stringtie.cwl)|
 |generate_qc_metrics|[tools/generate_qc_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_generate_qc_metrics.cwl)|
+|cgpbigwig_bamcoverage|[tools/bam_to_bigwig.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_bigwig.cwl)|
