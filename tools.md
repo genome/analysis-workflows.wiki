@@ -10,7 +10,7 @@ List of tools CWLs
 | :--- | :--- | :--- |
 |[add_strelka_gt.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_strelka_gt.cwl)|add GT tags|ubuntu:bionic|
 |[add_string_at_line.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line.cwl)|Insert an arbitrary string at a specific line of a file|ubuntu:xenial|
-|[add_string_at_line_bgzipped.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line_bgzipped.cwl)|Insert an arbitrary string at a specific line of a gzipped file|mgibio/samtools-cwl:1.0.0|
+|[add_string_at_line_bgzipped.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line_bgzipped.cwl)|Insert an arbitrary string at a specific line of a gzipped file|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[add_vep_fields_to_table.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_vep_fields_to_table.cwl)|add VEP annotation to report|griffithlab/vatools:4.1.0|
 |[align_and_tag.cwl](https://github.com/genome/analysis-workflows/wiki/tools_align_and_tag.cwl)|align with bwa_mem and tag|mgibio/alignment_helper-cwl:1.0.0|
 |[annotsv.cwl](https://github.com/genome/analysis-workflows/wiki/tools_annotsv.cwl)||mgibio/annotsv-cwl:2.1|
@@ -18,13 +18,13 @@ List of tools CWLs
 |[apply_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/tools_apply_bqsr.cwl)|apply BQSR|broadinstitute/gatk:4.1.8.1|
 |[bam_readcount.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_readcount.cwl)|run bam-readcount|mgibio/bam_readcount_helper-cwl:1.1.1|
 |[bam_to_bigwig.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_bigwig.cwl)|cgpBigWig Converting BAM to BigWig|quay.io/biocontainers/cgpbigwig:1.4.0--h93d22ca_0|
-|[bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|BAM to CRAM conversion|mgibio/samtools-cwl:1.0.0|
+|[bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|BAM to CRAM conversion|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[bam_to_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_fastq.cwl)|Picard: BAM to FASTQ|mgibio/rnaseq:1.0.0|
-|[bam_to_sam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_sam.cwl)|BAM to SAM conversion|mgibio/samtools-cwl:1.0.0|
+|[bam_to_sam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_sam.cwl)|BAM to SAM conversion|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[bcftools_merge.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bcftools_merge.cwl)||mgibio/bcftools-cwl:1.9|
 |[bedgraph_to_bigwig.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bedgraph_to_bigwig.cwl)|bedGraph to bigwig conversion|mgibio/bisulfite:v1.4|
 |[bedtools_intersect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bedtools_intersect.cwl)||ernfrid/bedtools:v2.27.1|
-|[bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|bgzip VCF|mgibio/samtools-cwl:1.0.0|
+|[bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|bgzip VCF|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[biscuit_align.cwl](https://github.com/genome/analysis-workflows/wiki/tools_biscuit_align.cwl)|Biscuit: align|mgibio/biscuit:0.3.8|
 |[biscuit_markdup.cwl](https://github.com/genome/analysis-workflows/wiki/tools_biscuit_markdup.cwl)|Biscuit dedup|mgibio/biscuit:0.3.8|
 |[biscuit_pileup.cwl](https://github.com/genome/analysis-workflows/wiki/tools_biscuit_pileup.cwl)|Biscuit pileup|mgibio/biscuit:0.3.8|
@@ -61,7 +61,7 @@ List of tools CWLs
 |[combine_variants_concordance.cwl](https://github.com/genome/analysis-workflows/wiki/tools_combine_variants_concordance.cwl)|CombineVariants (GATK 3.6)|mgibio/gatk-cwl:3.6.0|
 |[combine_variants_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/tools_combine_variants_wgs.cwl)|CombineVariants (GATK 3.6)|mgibio/gatk-cwl:3.6.0|
 |[concordance.cwl](https://github.com/genome/analysis-workflows/wiki/tools_concordance.cwl)|Concordance checking between Tumor and Normal BAM|brentp/somalier:v0.1.5|
-|[cram_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cram_to_bam.cwl)|samtools view cram to bam|mgibio/samtools-cwl:1.0.0|
+|[cram_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cram_to_bam.cwl)|samtools view cram to bam|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[deeptools_bamcoverage.cwl](https://github.com/genome/analysis-workflows/wiki/tools_deeptools_bamcoverage.cwl)|deepTools bamCoverage|quay.io/biocontainers/deeptools:3.1.3--py35h470a237_0|
 |[docm_add_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_docm_add_variants.cwl)|CombineVariants (GATK 3.6)|mgibio/gatk-cwl:3.6.0|
 |[docm_gatk_haplotype_caller.cwl](https://github.com/genome/analysis-workflows/wiki/tools_docm_gatk_haplotype_caller.cwl)|HaplotypeCaller (GATK4)|broadinstitute/gatk:4.1.2.0|
@@ -101,9 +101,9 @@ List of tools CWLs
 |[hisat2_align.cwl](https://github.com/genome/analysis-workflows/wiki/tools_hisat2_align.cwl)|HISAT2: align|mgibio/rnaseq:1.0.0|
 |[hla_consensus.cwl](https://github.com/genome/analysis-workflows/wiki/tools_hla_consensus.cwl)|Script to create consensus from optitype and clinical HLA typing|python:3.7.4-slim-buster|
 |[homer_tag_directory.cwl](https://github.com/genome/analysis-workflows/wiki/tools_homer_tag_directory.cwl)|Creating the homer tag directory|mgibio/homer:4.10|
-|[index_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_bam.cwl)|samtools index|mgibio/samtools-cwl:1.0.0|
-|[index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|samtools index cram|mgibio/samtools-cwl:1.0.0|
-|[index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|vcf index|mgibio/samtools-cwl:1.0.0|
+|[index_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_bam.cwl)|samtools index|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
+|[index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|samtools index cram|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
+|[index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|vcf index|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[interval_list_expand.cwl](https://github.com/genome/analysis-workflows/wiki/tools_interval_list_expand.cwl)|expand interval list regions by a given number of basepairs|broadinstitute/picard:2.23.6|
 |[intervals_to_bed.cwl](https://github.com/genome/analysis-workflows/wiki/tools_intervals_to_bed.cwl)||ubuntu:bionic|
 |[kallisto.cwl](https://github.com/genome/analysis-workflows/wiki/tools_kallisto.cwl)|Kallisto: Quant|quay.io/biocontainers/kallisto:0.46.1--h4f7b962_0|
@@ -112,7 +112,7 @@ List of tools CWLs
 |[mark_duplicates_and_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_duplicates_and_sort.cwl)|Mark duplicates and Sort|mgibio/mark_duplicates-cwl:1.0.1|
 |[mark_illumina_adapters.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_illumina_adapters.cwl)|fastq to bam|mgibio/dna-alignment:1.0.0|
 |[merge_bams.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams.cwl)|Sambamba: merge|mgibio/biscuit:0.3.8.2|
-|[merge_bams_samtools.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams_samtools.cwl)|Samtools: merge|mgibio/samtools-cwl:1.0.0|
+|[merge_bams_samtools.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams_samtools.cwl)|Samtools: merge|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[merge_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_vcf.cwl)|vcf merge|mgibio/bcftools-cwl:1.3.1|
 |[mutect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mutect.cwl)|Mutect2 (GATK 4)|broadinstitute/gatk:4.1.8.1|
 |[name_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_name_sort.cwl)|sort BAM by name|mgibio/sambamba-cwl:0.6.4|
@@ -134,9 +134,9 @@ List of tools CWLs
 |[remove_end_tags.cwl](https://github.com/genome/analysis-workflows/wiki/tools_remove_end_tags.cwl)|remove END INFO tags|mgibio/bcftools-cwl:1.3.1|
 |[rename.cwl](https://github.com/genome/analysis-workflows/wiki/tools_rename.cwl)|Renamer||
 |[replace_vcf_sample_name.cwl](https://github.com/genome/analysis-workflows/wiki/tools_replace_vcf_sample_name.cwl)||mgibio/bcftools-cwl:1.9|
-|[samtools_flagstat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_flagstat.cwl)|samtools flagstat|mgibio/samtools-cwl:1.0.0|
+|[samtools_flagstat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_flagstat.cwl)|samtools flagstat|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[samtools_mpileup.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_mpileup.cwl)|samtools 1.3.1 somatic mpileup|mgibio/cle:v1.3.1|
-|[samtools_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_sort.cwl)|samtools sort|mgibio/samtools-cwl:1.0.0|
+|[samtools_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_sort.cwl)|samtools sort|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[select_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_select_variants.cwl)|SelectVariants (GATK 4.1.8.1)|broadinstitute/gatk:4.1.8.1|
 |[sequence_align_and_tag.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sequence_align_and_tag.cwl)|align with bwa_mem and tag|mgibio/alignment_helper-cwl:1.1.0|
 |[set_filter_status.cwl](https://github.com/genome/analysis-workflows/wiki/tools_set_filter_status.cwl)|create filtered VCF|mgibio/gatk-cwl:3.6.0|
@@ -163,7 +163,7 @@ List of tools CWLs
 |[varscan_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_varscan_somatic.cwl)|varscan v2.4.2 somatic|mgibio/cle:v1.3.1|
 |[vcf_expression_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_expression_annotator.cwl)|add expression info to vcf|griffithlab/vatools:4.1.0|
 |[vcf_readcount_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_readcount_annotator.cwl)|add bam_readcount info to vcf|griffithlab/vatools:4.1.0|
-|[vcf_sanitize.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_sanitize.cwl)|Sanitize a VCF|mgibio/samtools-cwl:1.0.0|
+|[vcf_sanitize.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_sanitize.cwl)|Sanitize a VCF|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[vep.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vep.cwl)|Ensembl Variant Effect Predictor|mgibio/vep_helper-cwl:vep_101.0_v1|
 |[verify_bam_id.cwl](https://github.com/genome/analysis-workflows/wiki/tools_verify_bam_id.cwl)|verify BAM ID|mgibio/verify_bam_id-cwl:1.1.3|
 |[vt_decompose.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vt_decompose.cwl)|run vt decompose|quay.io/biocontainers/vt:0.57721--hf74b74d_1|

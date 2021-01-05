@@ -11,7 +11,7 @@ bgzip VCF
 # Docker Requirement
 
 
-mgibio/samtools-cwl:1.0.0
+quay.io/biocontainers/samtools:1.11--h6270b1f_0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
