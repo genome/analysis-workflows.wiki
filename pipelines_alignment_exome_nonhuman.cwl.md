@@ -13,8 +13,8 @@ exome alignment with qc, no bqsr, no verify_bam_id
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
-|bams|||File[]||
-|readgroups|||string[]||
+|sequence|||../types/sequence_data.yml#sequence_data[]||
+|trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
 |bait_intervals|||File||
 |final_name|||string?||
 |target_intervals|||File||
@@ -46,5 +46,5 @@ exome alignment with qc, no bqsr, no verify_bam_id
 
 |Name|CWL Run|
 | :--- | :--- |
-|alignment|[subworkflows/align_sort_markdup.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_align_sort_markdup.cwl)|
+|alignment|[subworkflows/sequence_to_bqsr_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr_nonhuman.cwl)|
 |qc|[subworkflows/qc_exome_no_verify_bam.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_qc_exome_no_verify_bam.cwl)|

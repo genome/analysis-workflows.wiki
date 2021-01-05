@@ -13,12 +13,11 @@ exome alignment and somatic variant detection
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
-|tumor_bams|||File[]||
-|tumor_readgroups|||string[]||
-|tumor_name|||string?||
-|normal_bams|||File[]||
-|normal_readgroups|||string[]||
-|normal_name|||string?||
+|tumor_sequence|tumor_sequence: yml file specifying the location of MT sequencing data|tumor_sequence is a yml file for which to pass information regarding sequencing data for single sample (i.e. fastq files). If more than one fastq file exist for a sample, as in the case for multiple instrument data, the sequence tag is simply repeated with the additional data (see example input file). Note that in the @RG field ID and SM are required. |../types/sequence_data.yml#sequence_data[]||
+|tumor_name|tumor_name: String specifying the name of the MT sample|tumor_name provides a string for what the MT sample will be referred to in the various outputs, for exmaple the VCF files. |string?||
+|normal_sequence|normal_sequence: yml file specifying the location of WT sequencing data|normal_sequence is a yml file for which to pass information regarding sequencing data for single sample (i.e. fastq files). If more than one fastq file exist for a sample, as in the case for multiple instrument data, the sequence tag is simply repeated with the additional data (see example input file). Note that in the @RG field ID and SM are required. |../types/sequence_data.yml#sequence_data[]||
+|normal_name|normal_name: String specifying the name of the WT sample|normal_name provides a string for what the WT sample will be referred to in the various outputs, for exmaple the VCF files. |string?||
+|trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
 |bait_intervals|||File||
 |target_intervals|target_intervals: interval_list file of targets used in the sequencing experiment|target_intervals is an interval_list corresponding to the targets for the capture reagent. Bed files with this information can be converted to interval_lists with Picard BedToIntervalList. In general for a WES exome reagent bait_intervals and target_intervals are the same. |File||
 |target_interval_padding|target_interval_padding: number of bp flanking each target region in which to allow variant calls|The effective coverage of capture products generally extends out beyond the actual regions targeted. This parameter allows variants to be called in these wingspan regions, extending this many base pairs from each side of the target regions. |int||
