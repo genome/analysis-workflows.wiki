@@ -11,7 +11,7 @@ Set up and execute manta
 # Docker Requirement
 
 
-mgibio/manta_somatic-cwl:1.5.0
+mgibio/manta_somatic-cwl:1.6.0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

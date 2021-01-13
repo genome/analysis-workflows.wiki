@@ -108,7 +108,7 @@ List of tools CWLs
 |[intervals_to_bed.cwl](https://github.com/genome/analysis-workflows/wiki/tools_intervals_to_bed.cwl)||ubuntu:bionic|
 |[kallisto.cwl](https://github.com/genome/analysis-workflows/wiki/tools_kallisto.cwl)|Kallisto: Quant|quay.io/biocontainers/kallisto:0.46.1--h4f7b962_0|
 |[kmer_size_from_index.cwl](https://github.com/genome/analysis-workflows/wiki/tools_kmer_size_from_index.cwl)|Helper script to pull the k-mer size used in generating a kallisto index from the index file|ubuntu:bionic|
-|[manta_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_manta_somatic.cwl)|Set up and execute manta|mgibio/manta_somatic-cwl:1.5.0|
+|[manta_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_manta_somatic.cwl)|Set up and execute manta|mgibio/manta_somatic-cwl:1.6.0|
 |[mark_duplicates_and_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_duplicates_and_sort.cwl)|Mark duplicates and Sort|mgibio/mark_duplicates-cwl:1.0.1|
 |[mark_illumina_adapters.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_illumina_adapters.cwl)|fastq to bam|mgibio/dna-alignment:1.0.0|
 |[merge_bams.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams.cwl)|Sambamba: merge|mgibio/biscuit:0.3.8.2|
