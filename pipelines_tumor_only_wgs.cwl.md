@@ -13,11 +13,11 @@ wgs alignment and tumor-only variant detection
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
-|sequence|||../types/sequence_data.yml#sequence_data[]||
+|sequence|sequence: sequencing data and readgroup information|sequence represents the sequencing data as either FASTQs or BAMs with accompanying readgroup information. Note that in the @RG field ID and SM are required. |../types/sequence_data.yml#sequence_data[]||
 |trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
 |bqsr_known_sites||One or more databases of known polymorphic sites used to exclude regions around known polymorphisms from analysis.|File[]|['.tbi']|
 |omni_vcf|||File|['.tbi']|
-|bqsr_intervals|bqsr_intervals: Array of strings specifying regions for base quality score recalibration|bqsr_intervals provides an array of genomic intervals for which to apply GATK base quality score recalibrations. Typically intervals are given for the entire chromosome (i.e. chr1, chr2, etc.), these names should match the format in the reference file. |string[]||
+|bqsr_intervals|bqsr_intervals: Array of strings specifying regions for base quality score recalibration|bqsr_intervals provides an array of genomic intervals for which to apply GATK base quality score recalibrations. Typically intervals are given for the entire chromosome (chr1, chr2, etc.), these names should match the format in the reference file. |string[]||
 |target_intervals|target_intervals: interval_list file of targets used in the sequencing experiment|target_intervals is an interval_list corresponding to the targets for the reagent. In the case of WGS this generally should contain intervals that span the entire genome.  |File||
 |per_base_intervals|per_base_intervals: additional intervals over which to summarize coverage/QC at a per-base resolution|per_base_intervals is a list of regions (in interval_list format) over which to summarize coverage/QC at a per-base resolution.|../types/labelled_file.yml#labelled_file[]||
 |per_target_intervals|per_target_intervals: additional intervals over which to summarize coverage/QC at a per-target resolution|per_target_intervals list of regions (in interval_list format) over which to summarize coverage/QC at a per-target resolution.|../types/labelled_file.yml#labelled_file[]||

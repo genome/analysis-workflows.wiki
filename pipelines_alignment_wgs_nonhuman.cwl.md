@@ -13,7 +13,7 @@ alignment for nonhuman with qc
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
-|sequence|||../types/sequence_data.yml#sequence_data[]||
+|sequence|sequence: sequencing data and readgroup information|sequence represents the sequencing data as either FASTQs or BAMs with accompanying readgroup information. Note that in the @RG field ID and SM are required. |../types/sequence_data.yml#sequence_data[]||
 |trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
 |final_name|||string?||
 |per_base_intervals|||../types/labelled_file.yml#labelled_file[]||

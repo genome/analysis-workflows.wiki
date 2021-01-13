@@ -139,6 +139,7 @@ List of tools CWLs
 |[samtools_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_sort.cwl)|samtools sort|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[select_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_select_variants.cwl)|SelectVariants (GATK 4.1.8.1)|broadinstitute/gatk:4.1.8.1|
 |[sequence_align_and_tag.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sequence_align_and_tag.cwl)|align with bwa_mem and tag|mgibio/alignment_helper-cwl:1.1.0|
+|[sequence_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sequence_to_bam.cwl)|resolve sequence type to a bam|broadinstitute/picard:2.23.6|
 |[set_filter_status.cwl](https://github.com/genome/analysis-workflows/wiki/tools_set_filter_status.cwl)|create filtered VCF|mgibio/gatk-cwl:3.6.0|
 |[single_sample_docm_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_single_sample_docm_filter.cwl)|docm filter|mgibio/perl_helper-cwl:1.0.0|
 |[smoove.cwl](https://github.com/genome/analysis-workflows/wiki/tools_smoove.cwl)|Run Smoove v0.1.6|quay.io/biocontainers/smoove:0.2.6--0|

@@ -14,7 +14,7 @@ Chipseq alignment for nonhuman with qc and creating homer tag directory
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict', '.amb', '.ann', '.bwt', '.pac', '.sa']|
 |final_name|||string?||
-|chipseq_sequence|||../types/sequence_data.yml#sequence_data[]||
+|chipseq_sequence|chipseq_sequence: sequencing data and readgroup information|chipseq_sequence represents the sequencing data as either FASTQs or BAMs with accompanying readgroup information. Note that in the @RG field ID and SM are required. |../types/sequence_data.yml#sequence_data[]||
 |trimming|||['../types/trimming_options.yml#trimming_options', 'null']||
 |per_base_intervals|||../types/labelled_file.yml#labelled_file[]||
 |per_target_intervals|||../types/labelled_file.yml#labelled_file[]||
