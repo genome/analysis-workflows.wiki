@@ -19,7 +19,7 @@ mgibio/rnaseq:1.0.0
 |strand|||['null', {'type': 'enum', 'symbols': ['first', 'second', 'unstranded']}]||
 |reference_annotation|||File||
 |sample_name|||string||
-|bam|||File||
+|bam|||File|['.bai', '^.bai']|
 
 # Outputs
 
