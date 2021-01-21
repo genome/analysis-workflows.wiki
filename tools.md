@@ -75,7 +75,7 @@ List of tools CWLs
 |[fastq_align_and_tag.cwl](https://github.com/genome/analysis-workflows/wiki/tools_fastq_align_and_tag.cwl)|align with bwa_mem and tag|mgibio/alignment_helper-cwl:1.0.0|
 |[fastq_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_fastq_to_bam.cwl)|fastq to bam|mgibio/dna-alignment:1.0.0|
 |[filter_consensus.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_consensus.cwl)|filter consensus reads|quay.io/biocontainers/fgbio:1.3.0--0|
-|[filter_known_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_known_variants.cwl)|Adds an INFO tag (PREVIOUSLY_DISCOVERED) flagging variants in the target vcf present in a known-variants file|mgibio/bcftools-cwl:1.9|
+|[filter_known_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_known_variants.cwl)|Adds an INFO tag (VALIDATED) flagging variants in the pipeline vcf present in a previously validated vcf file|mgibio/bcftools-cwl:1.9|
 |[filter_sv_vcf_blocklist_bedpe.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_blocklist_bedpe.cwl)||mgibio/basespace_chromoseq:v12|
 |[filter_sv_vcf_depth.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_depth.cwl)||mgibio/bcftools-cwl:1.9|
 |[filter_sv_vcf_read_support.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_read_support.cwl)||mgibio/bcftools-cwl:1.9|
@@ -104,6 +104,7 @@ List of tools CWLs
 |[index_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_bam.cwl)|samtools index|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|samtools index cram|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[index_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_vcf.cwl)|vcf index|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
+|[intersect_known_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_intersect_known_variants.cwl)|Intersect passing validated variants and passing pipeline variants for use in pvacseq|mgibio/bcftools-cwl:1.9|
 |[interval_list_expand.cwl](https://github.com/genome/analysis-workflows/wiki/tools_interval_list_expand.cwl)|expand interval list regions by a given number of basepairs|broadinstitute/picard:2.23.6|
 |[intervals_to_bed.cwl](https://github.com/genome/analysis-workflows/wiki/tools_intervals_to_bed.cwl)||ubuntu:bionic|
 |[kallisto.cwl](https://github.com/genome/analysis-workflows/wiki/tools_kallisto.cwl)|Kallisto: Quant|quay.io/biocontainers/kallisto:0.46.1--h4f7b962_0|

@@ -63,7 +63,7 @@ Whole genome alignment and somatic variant detection
 |somalier_vcf|||File||
 |tumor_sample_name|||string||
 |normal_sample_name|||string||
-|known_variants||Previously discovered variants to be flagged in this pipelines's output vcf|File?|['.tbi']|
+|validated_variants||An optional VCF with variants that will be flagged as 'VALIDATED' if found in this pipeline's main output VCF|File?|['.tbi']|
 
 # Outputs
 

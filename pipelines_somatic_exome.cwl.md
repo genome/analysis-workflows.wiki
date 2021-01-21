@@ -75,7 +75,7 @@ example input file = analysis_workflows/example_data/somatic_exome.yaml
 |somalier_vcf||a vcf file of known polymorphic sites for somalier to compare normal and tumor samples for identity; sites files can be found at: https://github.com/brentp/somalier/releases|File||
 |tumor_sample_name|||string||
 |normal_sample_name|||string||
-|known_variants||Previously discovered variants to be flagged in this pipelines's output vcf|File?|['.tbi']|
+|validated_variants||An optional VCF with variants that will be flagged as 'VALIDATED' if found in this pipeline's main output VCF|File?|['.tbi']|
 
 # Outputs
 

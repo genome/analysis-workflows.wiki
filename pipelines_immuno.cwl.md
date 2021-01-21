@@ -74,7 +74,7 @@ Immunotherapy Workflow
 |manta_non_wgs|||boolean?||
 |manta_output_contigs|||boolean?||
 |somalier_vcf|||File||
-|known_variants||Previously discovered variants to be flagged in this pipelines's output vcf|File?|['.tbi']|
+|validated_variants||An optional VCF with variants that will be flagged as 'VALIDATED' if found in this pipeline's main output VCF|File?|['.tbi']|
 |emit_reference_confidence|||{'type': 'enum', 'symbols': ['NONE', 'BP_RESOLUTION', 'GVCF']}||
 |gvcf_gq_bands|||string[]||
 |gatk_haplotypecaller_intervals|||{'type': 'array', 'items': {'type': 'array', 'items': 'string'}}||
@@ -224,4 +224,5 @@ Immunotherapy Workflow
 |phase_vcf|[subworkflows/phase_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_phase_vcf.cwl)|
 |extract_alleles|[tools/extract_hla_alleles.cwl](https://github.com/genome/analysis-workflows/wiki/tools_extract_hla_alleles.cwl)|
 |hla_consensus|[tools/hla_consensus.cwl](https://github.com/genome/analysis-workflows/wiki/tools_hla_consensus.cwl)|
+|intersect_passing_variants|[tools/intersect_known_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_intersect_known_variants.cwl)|
 |pvacseq|[subworkflows/pvacseq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_pvacseq.cwl)|

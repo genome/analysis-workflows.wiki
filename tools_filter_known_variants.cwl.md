@@ -7,7 +7,7 @@ Documentation for filter_known_variants.cwl
 # Overview
 
 
-Adds an INFO tag (PREVIOUSLY_DISCOVERED) flagging variants in the target vcf present in a known-variants file
+Adds an INFO tag (VALIDATED) flagging variants in the pipeline vcf present in a previously validated vcf file
 # Docker Requirement
 
 
@@ -16,11 +16,11 @@ mgibio/bcftools-cwl:1.9
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|known_variants||A vcf of previously discovered variants to be marked in the second input vcf; if not provided, this tool does nothing but rename the second input vcf|File?|['.tbi']|
-|vcf||Each variant in this file that is also in the above file (if supplied) will be marked with a PREVIOUSLY_DISCOVERED flag in its INFO field|File|['.tbi']|
+|vcf||Each variant in this file that is also in the validated vcf file (if supplied) will be marked with a VALIDATED flag in its INFO field|File|['.tbi']|
+|validated_variants||A vcf of previously discovered variants to be marked in the pipeline vcf; if not provided, this tool does nothing but rename the input vcf|File?|['.tbi']|
 
 # Outputs
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|known_filtered|||File||
+|validated_annotated_vcf|||File|['.tbi']|
