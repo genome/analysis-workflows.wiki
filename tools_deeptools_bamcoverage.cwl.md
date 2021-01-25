@@ -22,7 +22,7 @@ quay.io/biocontainers/deeptools:3.1.3--py35h470a237_0
 |filter_rna_strand|||['null', {'type': 'enum', 'symbols': ['forward', 'reverse']}]||
 |bin_size|||int?||
 |region|||string?||
-|blacklist_file|||File?||
+|blocklist_file|||File?||
 |verbose|||boolean?||
 |effective_genome_size|||long?||
 |normalize_using|||{'type': 'enum', 'symbols': ['RPKM', 'CPM', 'BPM', 'RPGC', 'None']}||
