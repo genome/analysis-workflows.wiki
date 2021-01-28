@@ -7,7 +7,7 @@ Documentation for bedtools_intersect.cwl
 # Docker Requirement
 
 
-ernfrid/bedtools:v2.27.1
+quay.io/biocontainers/bedtools:2.29.2--hc088bd4_0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

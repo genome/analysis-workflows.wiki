@@ -23,7 +23,7 @@ List of tools CWLs
 |[bam_to_sam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_sam.cwl)|BAM to SAM conversion|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[bcftools_merge.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bcftools_merge.cwl)||mgibio/bcftools-cwl:1.9|
 |[bedgraph_to_bigwig.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bedgraph_to_bigwig.cwl)|bedGraph to bigwig conversion|mgibio/bisulfite:v1.4|
-|[bedtools_intersect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bedtools_intersect.cwl)||ernfrid/bedtools:v2.27.1|
+|[bedtools_intersect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bedtools_intersect.cwl)||quay.io/biocontainers/bedtools:2.29.2--hc088bd4_0|
 |[bgzip.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bgzip.cwl)|bgzip VCF|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[biscuit_align.cwl](https://github.com/genome/analysis-workflows/wiki/tools_biscuit_align.cwl)|Biscuit: align|mgibio/biscuit:0.3.8|
 |[biscuit_markdup.cwl](https://github.com/genome/analysis-workflows/wiki/tools_biscuit_markdup.cwl)|Biscuit dedup|mgibio/biscuit:0.3.8|
