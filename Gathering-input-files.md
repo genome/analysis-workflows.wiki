@@ -255,7 +255,7 @@ done
 <details><summary>human</summary>
 Known indels from the Mills/1000G datasets for use with GATK/Mutect
 <p>
-WARNING: The broad ftp server was disabled - need to update these - see https://gatk.broadinstitute.org/hc/en-us/articles/360035890811-Resource-bundle
+WARNING: The broad ftp server was disabled - need to update these - see https://gatk.broadinstitute.org/hc/en-us/articles/360035890811-Resource-bundle.  An example command would look like `gsutil -m cp -r gs://genomics-public-data/resources/broad/hg38/v0/Homo_sapiens_assembly38.dbsnp138.vcf .` from the `google/cloud-sdk` image
 
 ```
 mkdir $BASEDIR/known_variants
