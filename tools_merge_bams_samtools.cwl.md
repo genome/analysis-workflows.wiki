@@ -11,7 +11,7 @@ Samtools: merge
 # Docker Requirement
 
 
-quay.io/biocontainers/samtools:1.11--h6270b1f_0
+quay.io/biocontainers/samtools:0.1.19--hfb9b9cc_8
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

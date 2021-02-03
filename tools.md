@@ -113,7 +113,7 @@ List of tools CWLs
 |[mark_duplicates_and_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_duplicates_and_sort.cwl)|Mark duplicates and Sort|mgibio/mark_duplicates-cwl:1.0.1|
 |[mark_illumina_adapters.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_illumina_adapters.cwl)|fastq to bam|mgibio/dna-alignment:1.0.0|
 |[merge_bams.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams.cwl)|Sambamba: merge|mgibio/biscuit:0.3.8.2|
-|[merge_bams_samtools.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams_samtools.cwl)|Samtools: merge|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
+|[merge_bams_samtools.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams_samtools.cwl)|Samtools: merge|quay.io/biocontainers/samtools:0.1.19--hfb9b9cc_8|
 |[merge_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_vcf.cwl)|vcf merge|mgibio/bcftools-cwl:1.3.1|
 |[mutect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mutect.cwl)|Mutect2 (GATK 4)|broadinstitute/gatk:4.1.8.1|
 |[name_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_name_sort.cwl)|sort BAM by name|mgibio/sambamba-cwl:0.6.4|
@@ -165,7 +165,7 @@ List of tools CWLs
 |[varscan_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_varscan_somatic.cwl)|varscan v2.4.2 somatic|mgibio/cle:v1.3.1|
 |[vcf_expression_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_expression_annotator.cwl)|add expression info to vcf|griffithlab/vatools:4.1.0|
 |[vcf_readcount_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_readcount_annotator.cwl)|add bam_readcount info to vcf|griffithlab/vatools:4.1.0|
-|[vcf_sanitize.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_sanitize.cwl)|Sanitize a VCF|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
+|[vcf_sanitize.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_sanitize.cwl)|Sanitize a VCF|mgibio/samtools-cwl:1.0.0|
 |[vep.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vep.cwl)|Ensembl Variant Effect Predictor|mgibio/vep_helper-cwl:vep_101.0_v1|
 |[verify_bam_id.cwl](https://github.com/genome/analysis-workflows/wiki/tools_verify_bam_id.cwl)|verify BAM ID|mgibio/verify_bam_id-cwl:1.1.3|
 |[vt_decompose.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vt_decompose.cwl)|run vt decompose|quay.io/biocontainers/vt:0.57721--hf74b74d_1|
