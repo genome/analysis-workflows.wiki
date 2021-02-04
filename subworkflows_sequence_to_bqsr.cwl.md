@@ -31,7 +31,7 @@ Raw sequence data to BQSR
 |Name|CWL Run|
 | :--- | :--- |
 |align|[subworkflows/sequence_align_and_tag_adapter.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_align_and_tag_adapter.cwl)|
-|merge|[tools/merge_bams_samtools.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams_samtools.cwl)|
+|merge|[tools/merge_bams.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams.cwl)|
 |name_sort|[tools/name_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_name_sort.cwl)|
 |mark_duplicates_and_sort|[tools/mark_duplicates_and_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_duplicates_and_sort.cwl)|
 |bqsr|[tools/bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bqsr.cwl)|

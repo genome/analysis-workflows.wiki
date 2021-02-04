@@ -11,15 +11,17 @@ Sambamba: merge
 # Docker Requirement
 
 
-mgibio/biscuit:0.3.8.2
+mgibio/bam-merge:0.1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |bams|||File[]||
+|sorted|||boolean?||
+|name|||string?||
 
 # Outputs
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|merged_bam|||File|['.bai']|
+|merged_bam|||File||
