@@ -147,7 +147,7 @@ List of tools CWLs
 |[somatic_concordance_graph.cwl](https://github.com/genome/analysis-workflows/wiki/tools_somatic_concordance_graph.cwl)|Generate somatic concordance report graph|registry.gsc.wustl.edu/mgi-cle/somatic-concordance-report:v1|
 |[sompy.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sompy.cwl)|som.py compares variants in vcf by location and alleles (using bcftools isec).|pkrusche/hap.py:v0.3.9|
 |[sort_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_sort_vcf.cwl)|Sort VCF|broadinstitute/picard:2.23.6|
-|[split_interval_list.cwl](https://github.com/genome/analysis-workflows/wiki/tools_split_interval_list.cwl)||mgibio/cle:v1.3.1|
+|[split_interval_list.cwl](https://github.com/genome/analysis-workflows/wiki/tools_split_interval_list.cwl)||broadinstitute/picard:2.24.2|
 |[split_interval_list_to_bed.cwl](https://github.com/genome/analysis-workflows/wiki/tools_split_interval_list_to_bed.cwl)||mgibio/cle:v1.4.2|
 |[staged_rename.cwl](https://github.com/genome/analysis-workflows/wiki/tools_staged_rename.cwl)|Staged Renamer|ubuntu:bionic|
 |[star_align_fusion.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_align_fusion.cwl)|STAR: align reads to transcriptome|mgibio/star:2.7.0f|

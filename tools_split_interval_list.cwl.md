@@ -7,7 +7,7 @@ Documentation for split_interval_list.cwl
 # Docker Requirement
 
 
-mgibio/cle:v1.3.1
+broadinstitute/picard:2.24.2
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
