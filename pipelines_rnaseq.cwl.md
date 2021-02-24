@@ -55,6 +55,7 @@ RNA-Seq alignment and transcript/gene abundance workflow
 |kallisto|[tools/kallisto.cwl](https://github.com/genome/analysis-workflows/wiki/tools_kallisto.cwl)|
 |transcript_to_gene|[tools/transcript_to_gene.cwl](https://github.com/genome/analysis-workflows/wiki/tools_transcript_to_gene.cwl)|
 |merge|[tools/merge_bams.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams.cwl)|
+|position_sort|[tools/position_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_position_sort.cwl)|
 |index_bam|[tools/index_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_bam.cwl)|
 |mark_dup|[tools/mark_duplicates_and_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_duplicates_and_sort.cwl)|
 |stringtie|[tools/stringtie.cwl](https://github.com/genome/analysis-workflows/wiki/tools_stringtie.cwl)|
