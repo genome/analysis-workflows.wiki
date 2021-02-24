@@ -86,11 +86,12 @@ Immunotherapy Workflow
 |readcount_minimum_base_quality|||int?||
 |readcount_minimum_mapping_quality|||int?||
 |prediction_algorithms|||string[]||
-|epitope_lengths|||int[]?||
+|epitope_lengths_class_i|||int[]?||
+|epitope_lengths_class_ii|||int[]?||
 |binding_threshold|||int?||
+|percentile_threshold|||int?||
 |allele_specific_binding_thresholds|||boolean?||
 |minimum_fold_change|||float?||
-|peptide_sequence_length|||int?||
 |top_score_metric|||['null', {'type': 'enum', 'symbols': ['lowest', 'median']}]||
 |additional_report_columns|||['null', {'type': 'enum', 'symbols': ['sample_name']}]||
 |fasta_size|||int?||
@@ -108,6 +109,7 @@ Immunotherapy Workflow
 |net_chop_method|net_chop_method: NetChop prediction method to use ('cterm' for C term 3.0, '20s' for 20S 3.0)|net_chop_method is used to specify which NetChop prediction method to use ("cterm" for C term 3.0, "20s" for 20S 3.0). C-term 3.0 is trained with publicly available MHC class I ligands and the authors believe that is performs best in predicting the boundaries of CTL epitopes. 20S is trained with in vitro degradation data. |['null', {'type': 'enum', 'symbols': ['cterm', '20s']}]||
 |net_chop_threshold|net_chop_threshold: NetChop prediction threshold|net_chop_threshold specifies the threshold to use for NetChop prediction; increasing the threshold results in better specificity, but worse sensitivity. |float?||
 |netmhc_stab|netmhc_stab: sets an option whether to run  NetMHCStabPan or not|netmhc_stab sets an option that decides whether it will run NetMHCStabPan after all filtering and add stability predictions to predicted epitopes. |boolean?||
+|run_reference_proteome_similarity|run_reference_proteome_similarity: sets an option whether to run reference proteome similarity or not|run_reference_proteome_similarity sets an option that decides whether it will run reference proteome similarity after all filtering and BLAST peptide sequences against the reference proteome to see if they appear elsewhere in the proteome. |boolean?||
 |pvacseq_threads|pvacseq_threads: Number of threads to use for parallelizing pvacseq prediction|pvacseq_threads specifies the number of threads to use for parallelizing peptide-MHC binding prediction calls. |int?||
 |tumor_sample_name|tumor_sample_name: Name of the tumor sample|tumor_sample_name is the name of the tumor sample being processed. When processing a multi-sample VCF the sample name must be a sample ID in the input VCF #CHROM header line. |string||
 |normal_sample_name|tumor_sample_name: Name of the normal sample|normal_sample_name is the name of the normal sample to use for phasing of germline variants. |string||
