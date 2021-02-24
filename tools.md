@@ -125,11 +125,11 @@ List of tools CWLs
 |[pindel_somatic_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pindel_somatic_filter.cwl)|pindel somatic filter v1|mgibio/cle:v1.3.1|
 |[pizzly.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pizzly.cwl)|pizzly gene fusion detector|mgibio/pizzly-cwl:0.37.3|
 |[position_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_position_sort.cwl)|sort BAM by position|mgibio/sambamba-cwl:0.6.4|
-|[pvacbind.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacbind.cwl)|run pVACbind|griffithlab/pvactools:1.5.13|
-|[pvacfuse.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacfuse.cwl)|run pVACfuse|griffithlab/pvactools:1.5.13|
-|[pvacseq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacseq.cwl)|run pVACseq|griffithlab/pvactools:1.5.13|
+|[pvacbind.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacbind.cwl)|run pVACbind|griffithlab/pvactools:2.0.1|
+|[pvacfuse.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacfuse.cwl)|run pVACfuse|griffithlab/pvactools:2.0.1|
+|[pvacseq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacseq.cwl)|run pVACseq|griffithlab/pvactools:2.0.1|
 |[pvacseq_combine_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacseq_combine_variants.cwl)|Combine germline and somatic vcf for pVACseq phasing|mgibio/gatk-cwl:3.6.0|
-|[pvacvector.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacvector.cwl)|run pVACvector|griffithlab/pvactools:1.5.13|
+|[pvacvector.cwl](https://github.com/genome/analysis-workflows/wiki/tools_pvacvector.cwl)|run pVACvector|griffithlab/pvactools:2.0.1|
 |[read_backed_phasing.cwl](https://github.com/genome/analysis-workflows/wiki/tools_read_backed_phasing.cwl)|Read-backed phasing|mgibio/gatk-cwl:3.6.0|
 |[realign.cwl](https://github.com/genome/analysis-workflows/wiki/tools_realign.cwl)|umi realignment|mgibio/dna-alignment:1.0.0|
 |[remove_end_tags.cwl](https://github.com/genome/analysis-workflows/wiki/tools_remove_end_tags.cwl)|remove END INFO tags|mgibio/bcftools-cwl:1.3.1|
@@ -166,7 +166,7 @@ List of tools CWLs
 |[vcf_expression_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_expression_annotator.cwl)|add expression info to vcf|griffithlab/vatools:4.1.0|
 |[vcf_readcount_annotator.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_readcount_annotator.cwl)|add bam_readcount info to vcf|griffithlab/vatools:4.1.0|
 |[vcf_sanitize.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vcf_sanitize.cwl)|Sanitize a VCF|mgibio/samtools-cwl:1.0.0|
-|[vep.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vep.cwl)|Ensembl Variant Effect Predictor|mgibio/vep_helper-cwl:vep_101.0_v1|
+|[vep.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vep.cwl)|Ensembl Variant Effect Predictor|mgibio/vep_helper-cwl:vep_101.0_v2|
 |[verify_bam_id.cwl](https://github.com/genome/analysis-workflows/wiki/tools_verify_bam_id.cwl)|verify BAM ID|mgibio/verify_bam_id-cwl:1.1.3|
 |[vt_decompose.cwl](https://github.com/genome/analysis-workflows/wiki/tools_vt_decompose.cwl)|run vt decompose|quay.io/biocontainers/vt:0.57721--hf74b74d_1|
 |[xenosplit.cwl](https://github.com/genome/analysis-workflows/wiki/tools_xenosplit.cwl)|Xenosplit|mgibio/xenosplit:0.5|

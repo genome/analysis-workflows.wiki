@@ -11,7 +11,7 @@ run pVACfuse
 # Docker Requirement
 
 
-griffithlab/pvactools:1.5.13
+griffithlab/pvactools:2.0.1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
@@ -20,15 +20,17 @@ griffithlab/pvactools:1.5.13
 |sample_name|||string||
 |alleles|||string[]||
 |prediction_algorithms|||string[]||
-|epitope_lengths|||int[]?||
+|epitope_lengths_class_i|||int[]?||
+|epitope_lengths_class_ii|||int[]?||
 |binding_threshold|||int?||
+|percentile_threshold|||int?||
 |iedb_retries|||int?||
 |keep_tmp_files|||boolean?||
-|peptide_sequence_length|||int?||
 |net_chop_method|||['null', {'type': 'enum', 'symbols': ['cterm', '20s']}]||
 |netmhc_stab|||boolean?||
 |top_score_metric|||['null', {'type': 'enum', 'symbols': ['lowest', 'median']}]||
 |net_chop_threshold|||float?||
+|run_reference_proteome_similarity|||boolean?||
 |additional_report_columns|||['null', {'type': 'enum', 'symbols': ['sample_name']}]||
 |fasta_size|||int?||
 |downstream_sequence_length|||string?||
@@ -40,11 +42,11 @@ griffithlab/pvactools:1.5.13
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |mhc_i_all_epitopes|||File?||
+|mhc_i_aggregated_report|||File?||
 |mhc_i_filtered_epitopes|||File?||
-|mhc_i_ranked_epitopes|||File?||
 |mhc_ii_all_epitopes|||File?||
+|mhc_ii_aggregated_report|||File?||
 |mhc_ii_filtered_epitopes|||File?||
-|mhc_ii_ranked_epitopes|||File?||
 |combined_all_epitopes|||File?||
+|combined_aggregated_report|||File?||
 |combined_filtered_epitopes|||File?||
-|combined_ranked_epitopes|||File?||

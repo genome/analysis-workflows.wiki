@@ -11,7 +11,7 @@ run pVACvector
 # Docker Requirement
 
 
-griffithlab/pvactools:1.5.13
+griffithlab/pvactools:2.0.1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
@@ -20,8 +20,10 @@ griffithlab/pvactools:1.5.13
 |sample_name|||string||
 |alleles|||string[]||
 |prediction_algorithms|||string[]||
-|epitope_lengths|||int[]?||
+|epitope_lengths_class_i|||int[]?||
+|epitope_lengths_class_ii|||int[]?||
 |binding_threshold|||int?||
+|percentile_threshold|||int?||
 |top_score_metric|||['null', {'type': 'enum', 'symbols': ['lowest', 'median']}]||
 |iedb_retries|||int?||
 |keep_tmp_files|||boolean?||
@@ -36,4 +38,5 @@ griffithlab/pvactools:1.5.13
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |vector_fasta|||File||
+|vector_dna_fasta|||File||
 |vector_jpg|||File?||
