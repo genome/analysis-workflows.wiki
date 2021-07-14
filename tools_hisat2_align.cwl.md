@@ -11,7 +11,7 @@ HISAT2: align
 # Docker Requirement
 
 
-mgibio/rnaseq:1.0.0
+mgibio/hisat2-sambamba:0.1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

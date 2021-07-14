@@ -11,8 +11,6 @@ List of subworkflows CWLs
 |[align.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_align.cwl)|Unaligned to aligned BAM|
 |[align_sort_markdup.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_align_sort_markdup.cwl)|Unaligned bam to sorted, markduped bam|
 |[bam_readcount.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_readcount.cwl)|bam_readcount workflow|
-|[bam_to_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_bqsr.cwl)|Unaligned BAM to BQSR|
-|[bam_to_bqsr_no_dup_marking.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_bqsr_no_dup_marking.cwl)|Unaligned BAM to BQSR and VCF|
 |[bam_to_trimmed_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq.cwl)|bam to trimmed fastqs|
 |[bam_to_trimmed_fastq_and_biscuit_alignments.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq_and_biscuit_alignments.cwl)|bam to trimmed fastqs and biscuit alignments|
 |[bam_to_trimmed_fastq_and_hisat_alignments.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq_and_hisat_alignments.cwl)|bam to trimmed fastqs and HISAT alignments|
@@ -24,9 +22,7 @@ List of subworkflows CWLs
 |[cram_to_cnvkit.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_cram_to_cnvkit.cwl)|Subworkflow to allow calling cnvkit with cram instead of bam files|
 |[docm_cle.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_docm_cle.cwl)|Detect Docm variants|
 |[docm_germline.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_docm_germline.cwl)|Detect DoCM variants|
-|[downsampled_alignment.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_downsampled_alignment.cwl)|downsample unaligned BAM and align|
 |[duplex_alignment.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_duplex_alignment.cwl)|umi duplex alignment workflow|
-|[fastq_to_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_fastq_to_bqsr.cwl)|FASTQ to BQSR|
 |[filter_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_filter_vcf.cwl)|Apply filters to VCF file|
 |[filter_vcf_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_filter_vcf_nonhuman.cwl)|Apply filters to VCF file|
 |[fp_filter.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_fp_filter.cwl)|fp_filter workflow|

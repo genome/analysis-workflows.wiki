@@ -64,6 +64,7 @@ Whole genome alignment and somatic variant detection
 |tumor_sample_name|||string||
 |normal_sample_name|||string||
 |validated_variants||An optional VCF with variants that will be flagged as 'VALIDATED' if found in this pipeline's main output VCF|File?|['.tbi']|
+|cnvkit_target_average_size||approximate size of split target bins for CNVkit; if not set a suitable window size will be set by CNVkit automatically|int?||
 
 # Outputs
 
@@ -134,6 +135,7 @@ Whole genome alignment and somatic variant detection
 |normal_alignment_and_qc|[pipelines/alignment_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_wgs.cwl)|
 |concordance|[tools/concordance.cwl](https://github.com/genome/analysis-workflows/wiki/tools_concordance.cwl)|
 |detect_variants|[pipelines/detect_variants_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_wgs.cwl)|
+|cnvkit|[tools/cnvkit_batch.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cnvkit_batch.cwl)|
 |manta|[tools/manta_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_manta_somatic.cwl)|
 |tumor_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
 |tumor_index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|

@@ -11,7 +11,7 @@ StringTie
 # Docker Requirement
 
 
-mgibio/rnaseq:1.0.0
+quay.io/biocontainers/stringtie:2.1.4--h7e0af3c_0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
@@ -19,7 +19,7 @@ mgibio/rnaseq:1.0.0
 |strand|||['null', {'type': 'enum', 'symbols': ['first', 'second', 'unstranded']}]||
 |reference_annotation|||File||
 |sample_name|||string||
-|bam|||File|['.bai', '^.bai']|
+|bam|||File||
 
 # Outputs
 

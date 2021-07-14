@@ -76,6 +76,7 @@ example input file = analysis_workflows/example_data/somatic_exome.yaml
 |tumor_sample_name|||string||
 |normal_sample_name|||string||
 |validated_variants||An optional VCF with variants that will be flagged as 'VALIDATED' if found in this pipeline's main output VCF|File?|['.tbi']|
+|cnvkit_target_average_size||approximate size of split target bins for CNVkit; if not set a suitable window size will be set by CNVkit automatically|int?||
 
 # Outputs
 

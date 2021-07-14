@@ -7,11 +7,11 @@ Documentation for smoove.cwl
 # Overview
 
 
-Run Smoove v0.1.6
+Run Smoove v0.2.7
 # Docker Requirement
 
 
-quay.io/biocontainers/smoove:0.2.6--0
+brentp/smoove:v0.2.7
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

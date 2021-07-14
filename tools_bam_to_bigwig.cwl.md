@@ -16,7 +16,7 @@ quay.io/biocontainers/cgpbigwig:1.4.0--h93d22ca_0
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|bam|||File|['^.bai', '.bai']|
+|bam|||File|['.bai']|
 |reference|||['string', 'File']|['.fai', '^.dict']|
 
 # Outputs

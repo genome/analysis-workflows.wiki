@@ -7,7 +7,7 @@ Documentation for filter_sv_vcf_depth.cwl
 # Docker Requirement
 
 
-mgibio/bcftools-cwl:1.9
+mgibio/bcftools-cwl:1.12
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

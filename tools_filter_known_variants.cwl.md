@@ -11,7 +11,7 @@ Adds an INFO tag (VALIDATED) flagging variants in the pipeline vcf present in a 
 # Docker Requirement
 
 
-mgibio/bcftools-cwl:1.9
+mgibio/bcftools-cwl:1.12
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

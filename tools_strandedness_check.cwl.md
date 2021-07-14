@@ -21,7 +21,7 @@ are aligned in relation to the transcript strand, and provides output with the l
 # Docker Requirement
 
 
-smk5g5/checkstranded:version1.0
+mgibio/checkstrandedness:v1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

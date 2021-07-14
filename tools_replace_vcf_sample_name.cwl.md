@@ -7,7 +7,7 @@ Documentation for replace_vcf_sample_name.cwl
 # Docker Requirement
 
 
-mgibio/bcftools-cwl:1.9
+mgibio/bcftools-cwl:1.12
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

@@ -51,6 +51,7 @@ exome alignment and somatic variant detection
 |vep_to_table_fields|||string[]||
 |tumor_sample_name|||string||
 |normal_sample_name|||string||
+|cnvkit_target_average_size||approximate size of split target bins for CNVkit; if not set a suitable window size will be set by CNVkit automatically|int?||
 
 # Outputs
 
@@ -103,6 +104,7 @@ exome alignment and somatic variant detection
 |normal_alignment_and_qc|[pipelines/alignment_exome_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_alignment_exome_nonhuman.cwl)|
 |pad_target_intervals|[tools/interval_list_expand.cwl](https://github.com/genome/analysis-workflows/wiki/tools_interval_list_expand.cwl)|
 |detect_variants|[pipelines/detect_variants_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_nonhuman.cwl)|
+|cnvkit|[tools/cnvkit_batch.cwl](https://github.com/genome/analysis-workflows/wiki/tools_cnvkit_batch.cwl)|
 |tumor_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
 |tumor_index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|
 |normal_bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|

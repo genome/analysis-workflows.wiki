@@ -11,7 +11,7 @@ vcf merge
 # Docker Requirement
 
 
-mgibio/bcftools-cwl:1.3.1
+mgibio/bcftools-cwl:1.12
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

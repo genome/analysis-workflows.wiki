@@ -11,7 +11,7 @@ Run Cell Ranger mkfastq
 # Docker Requirement
 
 
-registry.gsc.wustl.edu/alex.paul/cellranger:4.0.0
+registry.gsc.wustl.edu/alex.paul/cellranger:6.0.0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

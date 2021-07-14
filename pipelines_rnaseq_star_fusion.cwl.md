@@ -17,7 +17,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 |star_genome_dir|||Directory||
 |star_fusion_genome_dir|||Directory||
 |cdna_fasta|||File||
-|reference_fasta|||File|['.fai', '^.dict']|
+|reference|||File|['.fai', '^.dict']|
 |gtf_file|||File||
 |trimming_adapters|||File||
 |trimming_adapter_trim_end|||string||

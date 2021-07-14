@@ -23,7 +23,7 @@ not provided, cnvkit will automatically generate a flat reference file.
 # Docker Requirement
 
 
-etal/cnvkit:0.9.5
+etal/cnvkit:0.9.8
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
