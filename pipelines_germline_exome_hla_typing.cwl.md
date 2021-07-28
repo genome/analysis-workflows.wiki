@@ -24,7 +24,6 @@ exome alignment and germline variant detection, with optitype for HLA typing
 |summary_intervals|||../types/labelled_file.yml#labelled_file[]||
 |omni_vcf|||File|['.tbi']|
 |picard_metric_accumulation_level|||string||
-|emit_reference_confidence|||{'type': 'enum', 'symbols': ['NONE', 'BP_RESOLUTION', 'GVCF']}||
 |gvcf_gq_bands|||string[]||
 |intervals|||{'type': 'array', 'items': {'type': 'array', 'items': 'string'}}||
 |ploidy|||int?||
