@@ -5,11 +5,11 @@ If you just want to grab a pre-built blob containing all of these files, visit t
 
 To create them yourself, follow the links below, each labelled with key pipelines for which they're needed
 
-* <abbr title="Alignment"><abbr title="Alignment">![Alignment](/img/a_sm.png)</abbr></abbr> Alignment
-* <abbr title="Germline">![Germline](/img/g_sm.png)</abbr> - Germline variant calling
-* <abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr> - Somatic variant calling (exome/WGS)
-* <abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr> - RNAseq (bulk)
-* <abbr title="Bisulfite">![Bisulfite](/img/b_sm.png)</abbr> Bisulfite
+* <abbr title="Alignment"><abbr title="Alignment">![Alignment](img/a_sm.png)</abbr></abbr> Alignment
+* <abbr title="Germline">![Germline](img/g_sm.png)</abbr> - Germline variant calling
+* <abbr title="Somatic">![Somatic](img/s_sm.png)</abbr> - Somatic variant calling (exome/WGS)
+* <abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr> - RNAseq (bulk)
+* <abbr title="Bisulfite">![Bisulfite](img/b_sm.png)</abbr> Bisulfite
 
 Before running any snippets, make a directory where you'd like this cache to be stored, and set the `BASEDIR` variable to point to it:
 
@@ -18,7 +18,7 @@ BASEDIR=/path/to/annotation_data_grch38_ens95
 ```
 
 ## Reference genome 
-#### fasta <abbr title="Alignment">![Alignment](/img/a_sm.png)</abbr><abbr title="Germline">![Germline](/img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr><abbr title="Bisulfite">![Bisulfite](/img/b_sm.png)</abbr><abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr>
+#### fasta <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr><abbr title="Bisulfite">![Bisulfite](img/b_sm.png)</abbr><abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
 Note that we use a slightly modified version of the GRCh38 reference which N-masks a single contig. That contig contained a duplication of the U2AF1 gene locus, resulting in multi-mapping and loss of variant calls in that important cancer gene.  The coordinate system is preserved and alignments should be otherwise unaffected.
@@ -44,7 +44,7 @@ gunzip $BASEDIR/reference_genome/all_sequences.fa.gz
 </p>
 </details>
 
-#### fasta index <abbr title="Alignment">![Alignment](/img/a_sm.png)</abbr><abbr title="Germline">![Germline](/img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr><abbr title="Bisulfite">![Bisulfite](/img/b_sm.png)</abbr><abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr>
+#### fasta index <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr><abbr title="Bisulfite">![Bisulfite](img/b_sm.png)</abbr><abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr>
 <details><summary>human or mouse</summary>
 <p>
 From docker image `mgibio/samtools-cwl:1.0.0`
@@ -56,7 +56,7 @@ From docker image `mgibio/samtools-cwl:1.0.0`
 </p>
 </details>
 
-#### Sequence dictionary <abbr title="Alignment">![Alignment](/img/a_sm.png)</abbr><abbr title="Germline">![Germline](/img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr><abbr title="Bisulfite">![Bisulfite](/img/b_sm.png)</abbr><abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr>
+#### Sequence dictionary <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr><abbr title="Bisulfite">![Bisulfite](img/b_sm.png)</abbr><abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr>
 <details><summary>human or mouse</summary>
 <p>
 From docker image `mgibio/picard-cwl:2.18.1`
@@ -68,7 +68,7 @@ java -jar /opt/picard/picard.jar CreateSequenceDictionary R=$BASEDIR/reference_g
 </p>
 </details>
 
-#### Contig lengths <abbr title="Bisulfite">![Bisulfite](/img/b_sm.png)</abbr>
+#### Contig lengths <abbr title="Bisulfite">![Bisulfite](img/b_sm.png)</abbr>
 <details><summary>human or mouse</summary>
 <p>
 
@@ -81,7 +81,7 @@ java -jar /opt/picard/picard.jar CreateSequenceDictionary R=$BASEDIR/reference_g
 
 ## Ensembl/VEP annotation files
 
-#### VEP cache <abbr title="Germline">![Germline](/img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr><abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr>
+#### VEP cache <abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr><abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p>Select the most recent [docker image from your desired ensembl version](https://hub.docker.com/r/ensemblorg/ensembl-vep/tags).  Our current release uses `ensemblorg/ensembl-vep:release_95.0`
 Inside that container, run the following (mount the appropriate volumes if needed):
@@ -107,7 +107,7 @@ If for some reason the desired cache version and docker image version in use do 
 </p>
 </details>
 
-#### Genes/Transcripts GTF <abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr>
+#### Genes/Transcripts GTF <abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
 
@@ -142,7 +142,7 @@ gunzip $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gtf.gz
 </p>
 </details>
 
-#### Transcriptome cDNA reference <abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr>
+#### Transcriptome cDNA reference <abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
 Note that we're not going to convert these coordinates from [1,2,3] to [chr1,chr2,chr3], since Kallisto doesn't include coordinates in it's output.  If pseudobams from kallisto are desired, that conversion would need to be done.
@@ -166,7 +166,7 @@ wget -O $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.gz ftp://ftp
 
 ## Aligner indices 
 
-#### bwa mem index <abbr title="Alignment">![Alignment](/img/a_sm.png)</abbr><abbr title="Germline">![Germline](/img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr>
+#### bwa mem index <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
 
 <details><summary>human or mouse</summary>
 <p>From docker image: `mgibio/alignment_helper-cwl:1.0.0`
@@ -183,7 +183,7 @@ done
 </p>
 </details>
 
-#### STAR-fusion index <abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr>
+#### STAR-fusion index <abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p> In the `trinityctat/starfusion` docker container:
 
@@ -208,7 +208,7 @@ cd $BASEDIR/aligner_indices/star_fusion
 </p>
 </details>
 
-#### HISAT Index (for older pipeline versions only) <abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr>
+#### HISAT Index (for older pipeline versions only) <abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr>
 
 <details><summary>human or mouse</summary>
 <p> 
@@ -227,7 +227,7 @@ echo "This is a placeholder file to pass to CWL to refer to all the index files 
 </p>
 </details>
 
-#### biscuit index <abbr title="Bisulfite">![Bisulfite](/img/b_sm.png)</abbr>
+#### biscuit index <abbr title="Bisulfite">![Bisulfite](img/b_sm.png)</abbr>
 
 <details><summary>human or mouse</summary>
 <p>From docker image: `mgibio/biscuit:0.3.8`
@@ -246,11 +246,11 @@ done
 
 ## Known Variants (these are all human-only)
 
-#### Mills <abbr title="Alignment">![Alignment](/img/a_sm.png)</abbr><abbr title="Germline">![Germline](/img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr>
+#### Mills <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
 <p>The Mills input has been merged into the known indels input in the GATK resource bundle and will be removed as an input shortly</p>
 
 
-#### known_indels <abbr title="Alignment">![Alignment](/img/a_sm.png)</abbr><abbr title="Germline">![Germline](/img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr>
+#### known_indels <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
 
 <details><summary>human</summary>
 Known indels from the Mills/1000G datasets for use with GATK/Mutect
@@ -266,7 +266,7 @@ wget -O $BASEDIR/known_variants/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz
 </p>
 </details>
 
-#### dbSNP <abbr title="Alignment">![Alignment](/img/a_sm.png)</abbr><abbr title="Germline">![Germline](/img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr>
+#### dbSNP <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
 
 <details><summary>human</summary>
 <p>
@@ -280,7 +280,7 @@ wget -O $BASEDIR/known_variants/dbsnp_146.hg38.vcf.gz.tbi ftp://gsapubftp-anonym
 </p>
 </details>
 
-#### omni vcf <abbr title="Alignment">![Alignment](/img/a_sm.png)</abbr><abbr title="Germline">![Germline](/img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr>
+#### omni vcf <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
 
 <details><summary>human</summary>
 (description?)
@@ -295,7 +295,7 @@ wget -O $BASEDIR/known_variants/1000G_omni2.5.hg38.vcf.gz.tbi ftp://gsapubftp-an
 </p>
 </details>
 
-#### DoCM cancer variants <abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr>
+#### DoCM cancer variants <abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
 Variants from the [Database of Canonical Mutations](http://docm.info) used for hotspot checking in somatic pipelines
@@ -307,7 +307,7 @@ wget -O $BASEDIR/known_variants/docm.vcf https://xfer.genome.wustl.edu/gxfer1/pr
 </p>
 </details>
 
-#### Gnomad population frequencies <abbr title="Germline">![Germline](/img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr>
+#### Gnomad population frequencies <abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
 
 <details><summary>human</summary>
 <p>
@@ -331,7 +331,7 @@ bcftools annotate -x ^INFO/AF,INFO/AF_afr,INFO/AF_amr,INFO/AF_asj,INFO/AF_eas,IN
 </p>
 </details>
 
-#### Common SNPs for somalier concordance <abbr title="Somatic">![Somatic](/img/s_sm.png)</abbr>
+#### Common SNPs for somalier concordance <abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
 
@@ -345,7 +345,7 @@ wget -O $BASEDIR/known_variants/somalier_GRCh38.vcf.gz https://github.com/brentp
 ## Other Transcriptome files
 
 
-#### Kallisto transcriptome index <abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr>
+#### Kallisto transcriptome index <abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
 From docker image `mgibio/rnaseq`
@@ -368,7 +368,7 @@ kallisto index -i $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.cdna.all.fa.ka
 </p>
 </details>
 
-#### Kallisto gene translation table <abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr>
+#### Kallisto gene translation table <abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr>
 
 <details><summary>human</summary>
 <p>
@@ -394,7 +394,7 @@ Rscript -e 'library(biomaRt);mart <- useMart("ENSEMBL_MART_ENSEMBL", dataset = "
 </p>
 </details>
 
-#### Refflat genes for QC <abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr>
+#### Refflat genes for QC <abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr>
 
 <details><summary>human</summary>
 <p>In docker container: `quay.io/biocontainers/ucsc-gtftogenepred:377--h35c10e6_2`
@@ -416,7 +416,7 @@ gtfToGenePred -genePredExt -geneNameAsName2 -ignoreGroupsWithoutExons $BASEDIR/r
 </p>
 </details>
 
-#### Ribosomal genes for QC <abbr title="RNAseq">![RNAseq](/img/r_sm.png)</abbr>
+#### Ribosomal genes for QC <abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr>
 <details><summary>human</summary>
 <p>
 
@@ -442,7 +442,7 @@ grep 'gene_biotype "rRNA"' $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gt
 
 ## Other
 
-#### Illumina adapters <abbr title="Bisulfite">![Bisulfite](/img/b_sm.png)</abbr>
+#### Illumina adapters <abbr title="Bisulfite">![Bisulfite](img/b_sm.png)</abbr>
 
 <details><summary>human or mouse</summary>
 <p>
@@ -455,7 +455,7 @@ wget https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/illumina_multi
 </p>
 </details>
 
-#### QC annotation files <abbr title="Bisulfite">![Bisulfite](/img/b_sm.png)</abbr>
+#### QC annotation files <abbr title="Bisulfite">![Bisulfite](img/b_sm.png)</abbr>
 
 <details><summary>human</summary>
 <p>
