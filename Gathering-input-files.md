@@ -5,11 +5,11 @@ If you just want to grab a pre-built blob containing all of these files, visit t
 
 To create them yourself, follow the links below, each labelled with key pipelines for which they're needed
 
-* <abbr title="Alignment"><abbr title="Alignment">![Alignment](img/a_sm.png)</abbr></abbr> Alignment
+* <abbr title="Alignment"><abbr title="Alignment">![Alignment](img/a_sm.png)</abbr></abbr> - Alignment
 * <abbr title="Germline">![Germline](img/g_sm.png)</abbr> - Germline variant calling
 * <abbr title="Somatic">![Somatic](img/s_sm.png)</abbr> - Somatic variant calling (exome/WGS)
 * <abbr title="RNAseq">![RNAseq](img/r_sm.png)</abbr> - RNAseq (bulk)
-* <abbr title="Bisulfite">![Bisulfite](img/b_sm.png)</abbr> Bisulfite
+* <abbr title="Bisulfite">![Bisulfite](img/b_sm.png)</abbr> - Bisulfite
 
 Before running any snippets, make a directory where you'd like this cache to be stored, and set the `BASEDIR` variable to point to it:
 
