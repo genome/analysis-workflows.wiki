@@ -12,7 +12,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|instrument_data_bams|||File[]||
+|unaligned|||../types/sequence_data.yml#sequence_data[]||
 |outsam_attrrg_line|||string[]||
 |star_genome_dir|||Directory||
 |star_fusion_genome_dir|||Directory||
@@ -30,6 +30,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 |refFlat|||File||
 |ribosomal_intervals|||File||
 |sample_name|||string||
+|unzip_fastqs|||boolean?||
 
 # Outputs
 
@@ -56,7 +57,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 
 |Name|CWL Run|
 | :--- | :--- |
-|bam_to_trimmed_fastq|[subworkflows/bam_to_trimmed_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq.cwl)|
+|sequence_to_trimmed_fastq|[subworkflows/sequence_to_trimmed_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_trimmed_fastq.cwl)|
 |strandedness_check|[tools/strandedness_check.cwl](https://github.com/genome/analysis-workflows/wiki/tools_strandedness_check.cwl)|
 |star_align_fusion|[tools/star_align_fusion.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_align_fusion.cwl)|
 |star_fusion_detect|[tools/star_fusion_detect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_fusion_detect.cwl)|

@@ -15,7 +15,7 @@ RNA-Seq alignment and transcript/gene abundance workflow
 |reference|||['string', 'File']|['.fai', '^.dict']|
 |reference_index|||File|['.1.ht2', '.2.ht2', '.3.ht2', '.4.ht2', '.5.ht2', '.6.ht2', '.7.ht2', '.8.ht2']|
 |reference_annotation|||File||
-|instrument_data_bams|||File[]||
+|rna_sequence|||../types/sequence_data.yml#sequence_data[]||
 |read_group_id|||string[]||
 |read_group_fields|||{'type': 'array', 'items': {'type': 'array', 'items': 'string'}}||
 |sample_name|||string||
@@ -51,7 +51,7 @@ RNA-Seq alignment and transcript/gene abundance workflow
 
 |Name|CWL Run|
 | :--- | :--- |
-|bam_to_trimmed_fastq_and_hisat_alignments|[subworkflows/bam_to_trimmed_fastq_and_hisat_alignments.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq_and_hisat_alignments.cwl)|
+|sequence_to_trimmed_fastq_and_hisat_alignments|[subworkflows/sequence_to_trimmed_fastq_and_hisat_alignments.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_trimmed_fastq_and_hisat_alignments.cwl)|
 |kallisto|[tools/kallisto.cwl](https://github.com/genome/analysis-workflows/wiki/tools_kallisto.cwl)|
 |transcript_to_gene|[tools/transcript_to_gene.cwl](https://github.com/genome/analysis-workflows/wiki/tools_transcript_to_gene.cwl)|
 |merge|[tools/merge_bams.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams.cwl)|

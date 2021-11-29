@@ -13,7 +13,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow with Xenosplit
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |reference|||['string', 'File']|['.fai', '^.dict']|
-|instrument_data_bams|||File[]||
+|unaligned|||../types/sequence_data.yml#sequence_data[]||
 |outsam_attrrg_line|||string[]||
 |graft_star_genome_dir||Location of the STAR reference for the graft species (usually human)|Directory||
 |graft_outfile_name_prefix||Prefix name for the graft bam (often 'human')|string?||
@@ -33,6 +33,7 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow with Xenosplit
 |refFlat|||File||
 |ribosomal_intervals|||File||
 |sample_name|||string||
+|unzip_fastqs|||boolean?||
 
 # Outputs
 
@@ -59,11 +60,11 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow with Xenosplit
 
 |Name|CWL Run|
 | :--- | :--- |
-|bam_to_trimmed_fastq|[subworkflows/bam_to_trimmed_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq.cwl)|
+|sequence_to_trimmed_fastq|[subworkflows/sequence_to_trimmed_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_trimmed_fastq.cwl)|
 |graft_star_align_fusion|[tools/star_align_fusion.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_align_fusion.cwl)|
 |host_star_align_fusion|[tools/star_align_fusion.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_align_fusion.cwl)|
 |xenosplit|[tools/xenosplit.cwl](https://github.com/genome/analysis-workflows/wiki/tools_xenosplit.cwl)|
-|graftbam_to_fastq|[subworkflows/bam_to_trimmed_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq.cwl)|
+|graftbam_to_fastq|[subworkflows/sequence_to_trimmed_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_trimmed_fastq.cwl)|
 |graftbam_star_align_fusion|[tools/star_align_fusion.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_align_fusion.cwl)|
 |star_fusion_detect|[tools/star_fusion_detect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_star_fusion_detect.cwl)|
 |kallisto|[tools/kallisto.cwl](https://github.com/genome/analysis-workflows/wiki/tools_kallisto.cwl)|

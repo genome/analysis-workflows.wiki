@@ -14,7 +14,7 @@ Immunotherapy Workflow
 | :--- | :--- | :--- | :--- | :--- |
 |reference_index|||File|['.1.ht2', '.2.ht2', '.3.ht2', '.4.ht2', '.5.ht2', '.6.ht2', '.7.ht2', '.8.ht2']|
 |reference_annotation|||File||
-|rna_bams|||File[]||
+|rna_sequence|||../types/sequence_data.yml#sequence_data[]||
 |rna_readgroups|||string[]||
 |read_group_fields|||{'type': 'array', 'items': {'type': 'array', 'items': 'string'}}||
 |sample_name|||string||

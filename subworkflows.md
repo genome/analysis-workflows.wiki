@@ -11,9 +11,7 @@ List of subworkflows CWLs
 |[align.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_align.cwl)|Unaligned to aligned BAM|
 |[align_sort_markdup.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_align_sort_markdup.cwl)|Unaligned bam to sorted, markduped bam|
 |[bam_readcount.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_readcount.cwl)|bam_readcount workflow|
-|[bam_to_trimmed_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq.cwl)|bam to trimmed fastqs|
 |[bam_to_trimmed_fastq_and_biscuit_alignments.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq_and_biscuit_alignments.cwl)|bam to trimmed fastqs and biscuit alignments|
-|[bam_to_trimmed_fastq_and_hisat_alignments.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bam_to_trimmed_fastq_and_hisat_alignments.cwl)|bam to trimmed fastqs and HISAT alignments|
 |[bgzip_and_index.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bgzip_and_index.cwl)|bgzip and index VCF|
 |[bisulfite_qc.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_bisulfite_qc.cwl)|Bisulfite QC tools|
 |[cellranger_mkfastq_and_count.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_cellranger_mkfastq_and_count.cwl)|running cellranger mkfastq and count|
@@ -47,6 +45,8 @@ List of subworkflows CWLs
 |[sequence_align_and_tag_adapter.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_align_and_tag_adapter.cwl)|adapter for sequence_align_and_tag|
 |[sequence_to_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr.cwl)|Raw sequence data to BQSR|
 |[sequence_to_bqsr_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_bqsr_nonhuman.cwl)|Alignment without BQSR|
+|[sequence_to_trimmed_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_trimmed_fastq.cwl)|sequence (bam or fastqs) to trimmed fastqs|
+|[sequence_to_trimmed_fastq_and_hisat_alignments.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_sequence_to_trimmed_fastq_and_hisat_alignments.cwl)|sequence (bam or fastqs) to trimmed fastqs and HISAT alignments|
 |[single_cell_rnaseq.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_single_cell_rnaseq.cwl)|Running cellranger count and lineage inference|
 |[single_sample_sv_callers.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_single_sample_sv_callers.cwl)|Subworkflow to allow calling different SV callers which require bam files as inputs|
 |[strelka_and_post_processing.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_strelka_and_post_processing.cwl)|strelka workflow|
