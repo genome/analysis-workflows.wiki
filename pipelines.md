@@ -22,6 +22,7 @@ List of pipelines CWLs
 |[detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants.cwl)|Detect Variants workflow|
 |[detect_variants_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_nonhuman.cwl)|Detect Variants workflow|
 |[detect_variants_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_wgs.cwl)|Detect Variants workflow for WGS pipeline|
+|[detect_variants_wgs_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_detect_variants_wgs_nonhuman.cwl)|Detect Variants workflow for nonhuman WGS pipeline|
 |[downsample_and_recall.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_downsample_and_recall.cwl)|Downsample and HaplotypeCaller|
 |[gathered_downsample_and_recall.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_gathered_downsample_and_recall.cwl)|Gathered Downsample and HaplotypeCaller|
 |[germline_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_exome.cwl)|exome alignment and germline variant detection|
@@ -39,6 +40,7 @@ List of pipelines CWLs
 |[somatic_exome_gathered.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome_gathered.cwl)|gathered exome alignment and somatic variant detection|
 |[somatic_exome_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome_nonhuman.cwl)|exome alignment and somatic variant detection|
 |[somatic_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_wgs.cwl)|Whole genome alignment and somatic variant detection|
+|[somatic_wgs_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_wgs_nonhuman.cwl)|wgs alignment and somatic variant detection|
 |[tumor_only_detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_tumor_only_detect_variants.cwl)|Tumor-Only Detect Variants workflow|
 |[tumor_only_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_tumor_only_exome.cwl)|exome alignment and tumor-only variant detection|
 |[tumor_only_wgs.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_tumor_only_wgs.cwl)|wgs alignment and tumor-only variant detection|

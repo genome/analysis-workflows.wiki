@@ -16,7 +16,7 @@ mgibio/gatk-cwl:3.6.0
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|reference|||string||
+|reference|||['string', 'File']|['.fai']|
 |mutect_vcf|||File|['.tbi']|
 |varscan_vcf|||File|['.tbi']|
 |strelka_vcf|||File|['.tbi']|
