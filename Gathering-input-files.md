@@ -419,7 +419,8 @@ grep 'gene_biotype "rRNA"' $BASEDIR/rna_seq_annotation/Mus_musculus.GRCm38.95.gt
 <p>
 
 ```
-cd $BASEDIR
+mkdir $BASEDIR/miscellaneous
+cd $BASEDIR/miscellaneous
 wget https://xfer.genome.wustl.edu/gxfer1/project/cancer-genomics/illumina_multiplex.fa
 ```
 
