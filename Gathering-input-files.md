@@ -246,50 +246,21 @@ done
 
 ## Known Variants (these are all human-only)
 
-#### Mills <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
-<p>The Mills input has been merged into the known indels input in the GATK resource bundle and will be removed as an input shortly</p>
-
-
-#### known_indels <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
+#### known snps and indels <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
 
 <details><summary>human</summary>
-Known indels from the Mills/1000G datasets for use with GATK/Mutect
 <p>
-WARNING: The broad ftp server was disabled - need to update these - see https://gatk.broadinstitute.org/hc/en-us/articles/360035890811-Resource-bundle.  An example command would look like `gsutil -m cp -r gs://genomics-public-data/resources/broad/hg38/v0/Homo_sapiens_assembly38.dbsnp138.vcf .` from the `google/cloud-sdk` image
+dbSNP/indels from the Mills/1000G/etc datasets for use with GATK/Mutect
+from the `google/cloud-sdk` image:
 
 ```
 mkdir $BASEDIR/known_variants
-wget -O $BASEDIR/known_variants/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz
-wget -O $BASEDIR/known_variants/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz.tbi ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz.tbi
-```
-
-</p>
-</details>
-
-#### dbSNP <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
-
-<details><summary>human</summary>
-<p>
-WARNING: The broad ftp server was disabled - need to update these - see https://gatk.broadinstitute.org/hc/en-us/articles/360035890811-Resource-bundle
-
-```
-wget -O $BASEDIR/known_variants/dbsnp_146.hg38.vcf.gz ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/dbsnp_146.hg38.vcf.gz
-wget -O $BASEDIR/known_variants/dbsnp_146.hg38.vcf.gz.tbi ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/dbsnp_146.hg38.vcf.gz.tbi
-```
-
-</p>
-</details>
-
-#### omni vcf <abbr title="Alignment">![Alignment](img/a_sm.png)</abbr><abbr title="Germline">![Germline](img/g_sm.png)</abbr><abbr title="Somatic">![Somatic](img/s_sm.png)</abbr>
-
-<details><summary>human</summary>
-(description?)
-<p>
-WARNING: The broad ftp server was disabled - need to update these - see https://gatk.broadinstitute.org/hc/en-us/articles/360035890811-Resource-bundle
-
-```
-wget -O $BASEDIR/known_variants/1000G_omni2.5.hg38.vcf.gz ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/1000G_omni2.5.hg38.vcf.gz
-wget -O $BASEDIR/known_variants/1000G_omni2.5.hg38.vcf.gz.tbi ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/1000G_omni2.5.hg38.vcf.gz.tbi
+gsutil -m cp -r gs://genomics-public-data/resources/broad/hg38/v0/Homo_sapiens_assembly38.dbsnp138.vcf $BASEDIR/known_variants
+gsutil -m cp -r gs://genomics-public-data/resources/broad/hg38/v0/Homo_sapiens_assembly38.dbsnp138.vcf.idx $BASEDIR/known_variants
+gsutil -m cp -r gs://genomics-public-data/resources/broad/hg38/v0/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz $BASEDIR/known_variants
+gsutil -m cp -r gs://genomics-public-data/resources/broad/hg38/v0/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz.tbi $BASEDIR/known_variants
+gsutil -m cp -r gs://genomics-public-data/resources/broad/hg38/v0/Homo_sapiens_assembly38.known_indels.vcf.gz $BASEDIR/known_variants
+gsutil -m cp -r gs://genomics-public-data/resources/broad/hg38/v0/Homo_sapiens_assembly38.known_indels.vcf.gz.tbi $BASEDIR/known_variants
 ```
 
 </p>
