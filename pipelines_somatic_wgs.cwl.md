@@ -30,7 +30,7 @@ Whole genome alignment and somatic variant detection
 |qc_minimum_mapping_quality|||int?||
 |qc_minimum_base_quality|||int?||
 |strelka_cpu_reserved|||int?||
-|scatter_count||scatters each supported variant detector (varscan, pindel, mutect) into this many parallel jobs|int||
+|scatter_count||scatters each supported variant detector (varscan, mutect) into this many parallel jobs|int||
 |mutect_artifact_detection_mode|||boolean||
 |mutect_max_alt_allele_in_normal_fraction|||float?||
 |mutect_max_alt_alleles_in_normal_count|||int?||
@@ -39,7 +39,6 @@ Whole genome alignment and somatic variant detection
 |varscan_min_var_freq|||float?||
 |varscan_p_value|||float?||
 |varscan_max_normal_freq|||float?||
-|pindel_insert_size|||int||
 |docm_vcf|||File|['.tbi']|
 |filter_docm_variants|||boolean?||
 |filter_somatic_llr_threshold||Sets the stringency (log-likelihood ratio) used to filter out non-somatic variants.  Typical values are 10=high stringency, 5=normal, 3=low stringency. Low stringency may be desirable when read depths are low (as in WGS) or when tumor samples are impure.|float||
