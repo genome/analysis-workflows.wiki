@@ -112,7 +112,7 @@ List of tools CWLs
 |[merge_bams.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams.cwl)|Sambamba: merge|mgibio/bam-merge:0.1|
 |[merge_bams_samtools.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams_samtools.cwl)|Samtools: merge|quay.io/biocontainers/samtools:0.1.19--hfb9b9cc_8|
 |[merge_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_vcf.cwl)|vcf merge|mgibio/bcftools-cwl:1.12|
-|[mutect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mutect.cwl)|Mutect2 (GATK 4)|broadinstitute/gatk:4.1.8.1|
+|[mutect.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mutect.cwl)|Mutect2 (GATK 4)|broadinstitute/gatk:4.2.3.0|
 |[name_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_name_sort.cwl)|sort BAM by name|mgibio/sambamba-cwl:0.6.4|
 |[normalize_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_normalize_variants.cwl)|Normalize variants|broadinstitute/gatk:4.1.8.1|
 |[optitype_dna.cwl](https://github.com/genome/analysis-workflows/wiki/tools_optitype_dna.cwl)|Run optitype on dna samples|mgibio/immuno_tools-cwl:1.0.1|
