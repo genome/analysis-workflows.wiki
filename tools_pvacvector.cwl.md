@@ -11,7 +11,7 @@ run pVACvector
 # Docker Requirement
 
 
-griffithlab/pvactools:2.0.5
+griffithlab/pvactools:3.0.0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

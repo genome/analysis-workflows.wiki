@@ -11,7 +11,7 @@ STAR: align reads to transcriptome
 # Docker Requirement
 
 
-mgibio/star:2.7.0f
+trinityctat/starfusion:1.10.1
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
@@ -30,15 +30,15 @@ mgibio/star:2.7.0f
 |align_sjstitch_mismatch_nmax|||int[]||
 |outsam_strand_field|||string||
 |outsam_unmapped|||string||
-|outsam_attrrg_line|| string(s): SAM/BAM read group line. The first word contains the read group identifier and must start with ID:, e.g. –outSAMattrRGline ID:xxx CN:yy DS:z z z. xxx will be added as RG tag to each output alignment. Any spaces in the tag values have to be double quoted. Comma separated RG lines correspons to different (comma separated) input files in –readFilesIn |{'type': 'array', 'items': 'string'}||
+|outsam_attrrg_line|| string(s): SAM/BAM read group line. The first word contains the read group identifier and must start with ID:, e.g. --outSAMattrRGline ID:xxx CN:yy DS:z z z. xxx will be added as RG tag to each output alignment. Any spaces in the tag values have to be double quoted. Comma separated RG lines correspons to different (comma separated) input files in --readFilesIn |{'type': 'array', 'items': 'string'}||
 |chim_multimap_nmax|||int||
 |chim_nonchim_scoredrop_min|||int||
 |peoverlap_nbases_min|||int||
 |peoverlap_mmp|||float||
 |chimout_junction_format|||int||
-|star_genome_dir|| specifies path to the directory where the genome indices are stored |Directory||
+|star_genome_dir|| specifies path to the directory where the genome indices are stored |['string', 'Directory']||
 |twopass_mode|||string||
-|gtf_file|||File?||
+|reference_annotation||Annotated transcripts in GTF format; used as a source of splice junctions|File?||
 |outfile_name_prefix|||string||
 |read_files_command|||string?||
 |outsam_attributes|||string[]||

@@ -24,6 +24,7 @@ Workflow to run pVACseq from detect_variants and rnaseq pipeline outputs
 |expression_tool|||string?||
 |alleles|||string[]||
 |prediction_algorithms|||string[]||
+|blastp_db|||['null', {'type': 'enum', 'symbols': ['refseq_select_prot', 'refseq_protein']}]||
 |epitope_lengths_class_i|||int[]?||
 |epitope_lengths_class_ii|||int[]?||
 |binding_threshold|||int?||
@@ -53,6 +54,7 @@ Workflow to run pVACseq from detect_variants and rnaseq pipeline outputs
 |variants_to_table_fields|||string[]?||
 |variants_to_table_genotype_fields|||string[]?||
 |vep_to_table_fields|||string[]?||
+|tumor_purity|||float?||
 
 # Outputs
 

@@ -26,7 +26,7 @@ mgibio/checkstrandedness:v1
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|gtf_file|||File||
+|reference_annotation|||File||
 |kallisto_index|||File||
 |cdna_fasta|||File||
 |reads1|||File||

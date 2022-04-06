@@ -12,13 +12,12 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|unaligned|||../types/sequence_data.yml#sequence_data[]||
-|outsam_attrrg_line|||string[]||
-|star_genome_dir|||Directory||
-|star_fusion_genome_dir|||Directory||
+|unaligned||Raw data from rna sequencing; this custom type holds both the data file(s) and readgroup information. Data file(s) may be either a bam file, or paired fastqs. Readgroup information should be given as a series of key:value pairs, each separated by a space. This means that spaces within a value must be double quoted. The first key must be ID; consult the read group description in the header section of the SAM file specification for other, optional keys. Below is an example of an element of the input array: readgroup: "ID:xxx PU:xxx SM:xxx LB:xxx PL:ILLUMINA CN:WUGSC" sequence:     fastq1:         class: File         path: /path/to/reads1.fastq     fastq2:         class: File         path: /path/to/reads2.fastq     OR     bam:         class: File         path: /path/to/reads.bam |../types/sequence_data.yml#sequence_data[]||
+|star_genome_dir|||['string', 'Directory']||
+|star_fusion_genome_dir|||['string', 'Directory']||
 |cdna_fasta|||File||
-|reference|||File|['.fai', '^.dict']|
-|gtf_file|||File||
+|reference|||['string', 'File']|['.fai', '^.dict']|
+|reference_annotation|||File||
 |trimming_adapters|||File||
 |trimming_adapter_trim_end|||string||
 |trimming_adapter_min_overlap|||int||
@@ -31,6 +30,10 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 |ribosomal_intervals|||File||
 |sample_name|||string||
 |unzip_fastqs|||boolean?||
+|examine_coding_effect|||boolean?||
+|fusioninspector_mode|||['null', {'type': 'enum', 'symbols': ['inspect', 'validate']}]||
+|agfusion_database|||File||
+|agfusion_annotate_noncanonical|||boolean?||
 
 # Outputs
 
@@ -52,6 +55,10 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 |fusion_evidence|||File||
 |strand_info|||File[]||
 |bamcoverage_bigwig|||File||
+|final_bam|||File|['.bai']|
+|annotated_fusion_predictions|||Directory||
+|coding_region_effects|||File?||
+|fusioninspector_evidence|||File[]?||
 
 # Steps
 
@@ -71,3 +78,4 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow
 |bam_to_cram|[tools/bam_to_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_cram.cwl)|
 |index_cram|[tools/index_cram.cwl](https://github.com/genome/analysis-workflows/wiki/tools_index_cram.cwl)|
 |cgpbigwig_bamcoverage|[tools/bam_to_bigwig.cwl](https://github.com/genome/analysis-workflows/wiki/tools_bam_to_bigwig.cwl)|
+|agfusion|[tools/agfusion.cwl](https://github.com/genome/analysis-workflows/wiki/tools_agfusion.cwl)|

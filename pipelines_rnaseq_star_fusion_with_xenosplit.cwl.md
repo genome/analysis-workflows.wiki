@@ -34,6 +34,8 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow with Xenosplit
 |ribosomal_intervals|||File||
 |sample_name|||string||
 |unzip_fastqs|||boolean?||
+|examine_coding_effect|||boolean?||
+|fusioninspector_mode|||['null', {'type': 'enum', 'symbols': ['inspect', 'validate']}]||
 
 # Outputs
 
@@ -55,6 +57,8 @@ STAR-RNA-Seq alignment and transcript/gene abundance workflow with Xenosplit
 |fusion_evidence|||File||
 |xenosplit_statistics|||File||
 |bamcoverage_bigwig|||File||
+|coding_region_effects|||File?||
+|fusioninspector_evidence|||File[]?||
 
 # Steps
 

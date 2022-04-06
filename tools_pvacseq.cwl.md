@@ -11,7 +11,7 @@ run pVACseq
 # Docker Requirement
 
 
-griffithlab/pvactools:2.0.5
+griffithlab/pvactools:3.0.0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
@@ -31,6 +31,7 @@ griffithlab/pvactools:2.0.5
 |net_chop_method|||['null', {'type': 'enum', 'symbols': ['cterm', '20s']}]||
 |netmhc_stab|||boolean?||
 |run_reference_proteome_similarity|||boolean?||
+|blastp_db|||['null', {'type': 'enum', 'symbols': ['refseq_select_prot', 'refseq_protein']}]||
 |top_score_metric|||['null', {'type': 'enum', 'symbols': ['lowest', 'median']}]||
 |net_chop_threshold|||float?||
 |additional_report_columns|||['null', {'type': 'enum', 'symbols': ['sample_name']}]||
@@ -47,6 +48,7 @@ griffithlab/pvactools:2.0.5
 |trna_vaf|||float?||
 |expn_val|||float?||
 |maximum_transcript_support_level|||['null', {'type': 'enum', 'symbols': ['1', '2', '3', '4', '5']}]||
+|tumor_purity|||float?||
 |n_threads|||int?||
 
 # Outputs
@@ -55,11 +57,14 @@ griffithlab/pvactools:2.0.5
 | :--- | :--- | :--- | :--- | :--- |
 |mhc_i_all_epitopes|||File?||
 |mhc_i_aggregated_report|||File?||
+|mhc_i_aggregated_metrics_file|||File?||
 |mhc_i_filtered_epitopes|||File?||
 |mhc_ii_all_epitopes|||File?||
 |mhc_ii_aggregated_report|||File?||
+|mhc_ii_aggregated_metrics_file|||File?||
 |mhc_ii_filtered_epitopes|||File?||
 |combined_all_epitopes|||File?||
 |combined_aggregated_report|||File?||
+|combined_aggregated_metrics_file|||File?||
 |combined_filtered_epitopes|||File?||
 |pvacseq_predictions|||Directory||

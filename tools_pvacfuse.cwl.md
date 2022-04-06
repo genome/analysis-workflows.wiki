@@ -11,12 +11,12 @@ run pVACfuse
 # Docker Requirement
 
 
-griffithlab/pvactools:2.0.5
+griffithlab/pvactools:3.0.0
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
-|input_file|||['File', 'Directory']||
+|input_fusions|||['File', 'Directory']||
 |sample_name|||string||
 |alleles|||string[]||
 |prediction_algorithms|||string[]||
@@ -31,6 +31,7 @@ griffithlab/pvactools:2.0.5
 |top_score_metric|||['null', {'type': 'enum', 'symbols': ['lowest', 'median']}]||
 |net_chop_threshold|||float?||
 |run_reference_proteome_similarity|||boolean?||
+|blastp_db|||['null', {'type': 'enum', 'symbols': ['refseq_select_prot', 'refseq_protein']}]||
 |additional_report_columns|||['null', {'type': 'enum', 'symbols': ['sample_name']}]||
 |fasta_size|||int?||
 |downstream_sequence_length|||string?||
@@ -50,3 +51,4 @@ griffithlab/pvactools:2.0.5
 |combined_all_epitopes|||File?||
 |combined_aggregated_report|||File?||
 |combined_filtered_epitopes|||File?||
+|pvacfuse_predictions|||Directory||

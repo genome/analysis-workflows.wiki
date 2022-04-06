@@ -16,6 +16,7 @@ python:3.7.4-slim-buster
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
+|hla_source_mode|||{'type': 'enum', 'symbols': ['consensus', 'clinical_only']}||
 |optitype_hla_alleles|||string[]||
 |clinical_mhc_classI_alleles|||string[]?||
 |clinical_mhc_classII_alleles|||string[]?||
