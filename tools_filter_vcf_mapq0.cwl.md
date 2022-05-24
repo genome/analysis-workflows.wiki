@@ -11,15 +11,15 @@ filter vcf for variants with high percentage of mapq0 reads
 # Docker Requirement
 
 
-mgibio/mapq0-filter:v0.3.1
+mgibio/mapq0-filter:v0.5.2
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
 | :--- | :--- | :--- | :--- | :--- |
 |vcf|||File||
 |tumor_bam|||File|['.bai']|
-|reference|||['string', 'File']|['.fai', '^.dict']|
 |threshold|||float||
+|sample_name|||['string']||
 
 # Outputs
 

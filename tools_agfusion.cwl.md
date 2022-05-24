@@ -11,7 +11,7 @@ A tool that annotates STAR gene fusion predictions
 # Docker Requirement
 
 
-mgibio/agfusion:1.25-patch
+mgibio/agfusion:1.3.1-ensembl-95
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|

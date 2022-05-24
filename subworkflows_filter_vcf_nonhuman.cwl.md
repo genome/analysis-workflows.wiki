@@ -19,7 +19,6 @@ Apply filters to VCF file
 |filter_somatic_llr_threshold|||float||
 |filter_somatic_llr_tumor_purity|||float||
 |filter_somatic_llr_normal_contamination_rate|||float||
-|reference|||['string', 'File']|['.fai', '^.dict']|
 |filter_minimum_depth|||int||
 |tumor_sample_name|||string||
 |normal_sample_name|||string||

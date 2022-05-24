@@ -12,7 +12,7 @@ List of tools CWLs
 |[add_string_at_line.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line.cwl)|Insert an arbitrary string at a specific line of a file|ubuntu:xenial|
 |[add_string_at_line_bgzipped.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_string_at_line_bgzipped.cwl)|Insert an arbitrary string at a specific line of a gzipped file|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[add_vep_fields_to_table.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_vep_fields_to_table.cwl)|add VEP annotation to report|griffithlab/vatools:4.1.0|
-|[agfusion.cwl](https://github.com/genome/analysis-workflows/wiki/tools_agfusion.cwl)|A tool that annotates STAR gene fusion predictions|mgibio/agfusion:1.25-patch|
+|[agfusion.cwl](https://github.com/genome/analysis-workflows/wiki/tools_agfusion.cwl)|A tool that annotates STAR gene fusion predictions|mgibio/agfusion:1.3.1-ensembl-95|
 |[align_and_tag.cwl](https://github.com/genome/analysis-workflows/wiki/tools_align_and_tag.cwl)|align with bwa_mem and tag|mgibio/alignment_helper-cwl:1.0.0|
 |[annotsv.cwl](https://github.com/genome/analysis-workflows/wiki/tools_annotsv.cwl)||mgibio/annotsv-cwl:2.1|
 |[annotsv_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_annotsv_filter.cwl)|filter AnnotSV tsv output generated from a bcftools merged vcf|python:3|
@@ -84,7 +84,7 @@ List of tools CWLs
 |[filter_vcf_custom_allele_freq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_custom_allele_freq.cwl)|Custom allele frequency filter|mgibio/vep_helper-cwl:vep_101.0_v1|
 |[filter_vcf_depth.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_depth.cwl)|filter variants at sites below a given sequence depth in each sample|mgibio/depth-filter:0.1.2|
 |[filter_vcf_docm.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_docm.cwl)|Filter variants from the DoCM detector|mgibio/cle:v1.4.2|
-|[filter_vcf_mapq0.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_mapq0.cwl)|filter vcf for variants with high percentage of mapq0 reads|mgibio/mapq0-filter:v0.3.1|
+|[filter_vcf_mapq0.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_mapq0.cwl)|filter vcf for variants with high percentage of mapq0 reads|mgibio/mapq0-filter:v0.5.2|
 |[filter_vcf_somatic_llr.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_somatic_llr.cwl)|use the binomial/llr somatic filter to weed out low confidence variants|mgibio/somatic-llr-filter:v0.4.3|
 |[fix_vcf_header.cwl](https://github.com/genome/analysis-workflows/wiki/tools_fix_vcf_header.cwl)|fix vcf header|broadinstitute/picard:2.23.6|
 |[fp_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_fp_filter.cwl)|False Positive filter|mgibio/fp_filter-cwl:1.0.1|
