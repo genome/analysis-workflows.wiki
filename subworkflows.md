@@ -25,6 +25,7 @@ List of subworkflows CWLs
 |[filter_vcf_nonhuman.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_filter_vcf_nonhuman.cwl)|Apply filters to VCF file|
 |[fp_filter.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_fp_filter.cwl)|fp_filter workflow|
 |[gatk_haplotypecaller_iterator.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_gatk_haplotypecaller_iterator.cwl)|scatter GATK HaplotypeCaller over intervals|
+|[generate_fda_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_generate_fda_metrics.cwl)|Calculate FDA-requested metrics on all aligned and unaligned sequence files|
 |[germline_detect_variants.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_germline_detect_variants.cwl)|exome alignment and germline variant detection|
 |[germline_filter_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_germline_filter_vcf.cwl)|Apply filters to VCF file|
 |[hs_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_hs_metrics.cwl)|HS Metrics workflow|

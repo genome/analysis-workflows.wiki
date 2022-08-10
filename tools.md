@@ -14,6 +14,7 @@ List of tools CWLs
 |[add_vep_fields_to_table.cwl](https://github.com/genome/analysis-workflows/wiki/tools_add_vep_fields_to_table.cwl)|add VEP annotation to report|griffithlab/vatools:4.1.0|
 |[agfusion.cwl](https://github.com/genome/analysis-workflows/wiki/tools_agfusion.cwl)|A tool that annotates STAR gene fusion predictions|mgibio/agfusion:1.3.1-ensembl-95|
 |[align_and_tag.cwl](https://github.com/genome/analysis-workflows/wiki/tools_align_and_tag.cwl)|align with bwa_mem and tag|mgibio/alignment_helper-cwl:1.0.0|
+|[aligned_seq_fda_stats.cwl](https://github.com/genome/analysis-workflows/wiki/tools_aligned_seq_fda_stats.cwl)||mgibio/cle:v1.4.2|
 |[annotsv.cwl](https://github.com/genome/analysis-workflows/wiki/tools_annotsv.cwl)||mgibio/annotsv-cwl:2.1|
 |[annotsv_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_annotsv_filter.cwl)|filter AnnotSV tsv output generated from a bcftools merged vcf|python:3|
 |[apply_bqsr.cwl](https://github.com/genome/analysis-workflows/wiki/tools_apply_bqsr.cwl)|apply BQSR|broadinstitute/gatk:4.1.8.1|
@@ -73,6 +74,7 @@ List of tools CWLs
 |[extract_hla_alleles.cwl](https://github.com/genome/analysis-workflows/wiki/tools_extract_hla_alleles.cwl)||ubuntu:xenial|
 |[extract_umis.cwl](https://github.com/genome/analysis-workflows/wiki/tools_extract_umis.cwl)|extract umis from bam|quay.io/biocontainers/fgbio:1.3.0--0|
 |[fastq_to_bam.cwl](https://github.com/genome/analysis-workflows/wiki/tools_fastq_to_bam.cwl)|fastq to bam|mgibio/dna-alignment:1.0.0|
+|[fastqc.cwl](https://github.com/genome/analysis-workflows/wiki/tools_fastqc.cwl)|Report metrics on bam or fastq files using fastqc|mgibio/fastqc:0.11.9|
 |[filter_consensus.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_consensus.cwl)|filter consensus reads|quay.io/biocontainers/fgbio:1.3.0--0|
 |[filter_known_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_known_variants.cwl)|Adds an INFO tag (VALIDATED) flagging variants in the pipeline vcf present in a previously validated vcf file|mgibio/bcftools-cwl:1.12|
 |[filter_sv_vcf_blocklist_bedpe.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_sv_vcf_blocklist_bedpe.cwl)||mgibio/basespace_chromoseq:v12|
@@ -92,6 +94,7 @@ List of tools CWLs
 |[gatherer.cwl](https://github.com/genome/analysis-workflows/wiki/tools_gatherer.cwl)||ubuntu:xenial|
 |[gatk_genotypegvcfs.cwl](https://github.com/genome/analysis-workflows/wiki/tools_gatk_genotypegvcfs.cwl)|GATK GenotypeGVCFs|broadinstitute/gatk:4.1.8.1|
 |[gatk_haplotype_caller.cwl](https://github.com/genome/analysis-workflows/wiki/tools_gatk_haplotype_caller.cwl)|GATK HaplotypeCaller|broadinstitute/gatk:4.1.8.1|
+|[generate_fda_tables.cwl](https://github.com/genome/analysis-workflows/wiki/tools_generate_fda_tables.cwl)|Script to create FDA-requested summary tables|python:3.7.4-slim-buster|
 |[generate_qc_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/tools_generate_qc_metrics.cwl)|Picard: RNA Seq Metrics|mgibio/rnaseq:1.0.0|
 |[germline_combine_variants.cwl](https://github.com/genome/analysis-workflows/wiki/tools_germline_combine_variants.cwl)|CombineVariants (GATK 3.6)|mgibio/gatk-cwl:3.6.0|
 |[grolar.cwl](https://github.com/genome/analysis-workflows/wiki/tools_grolar.cwl)|grolar- pizzly gene fusion output parser|mgibio/grolar-cwl:1.0|
@@ -110,6 +113,7 @@ List of tools CWLs
 |[manta_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_manta_somatic.cwl)|Set up and execute manta|mgibio/manta_somatic-cwl:1.6.0|
 |[mark_duplicates_and_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_duplicates_and_sort.cwl)|Mark duplicates and Sort|mgibio/mark_duplicates-cwl:1.0.1|
 |[mark_illumina_adapters.cwl](https://github.com/genome/analysis-workflows/wiki/tools_mark_illumina_adapters.cwl)|fastq to bam|mgibio/dna-alignment:1.0.0|
+|[md5sum.cwl](https://github.com/genome/analysis-workflows/wiki/tools_md5sum.cwl)||ubuntu:bionic|
 |[merge_bams.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams.cwl)|Sambamba: merge|mgibio/bam-merge:0.1|
 |[merge_bams_samtools.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_bams_samtools.cwl)|Samtools: merge|quay.io/biocontainers/samtools:0.1.19--hfb9b9cc_8|
 |[merge_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/tools_merge_vcf.cwl)|vcf merge|mgibio/bcftools-cwl:1.12|
@@ -156,6 +160,7 @@ List of tools CWLs
 |[transcript_to_gene.cwl](https://github.com/genome/analysis-workflows/wiki/tools_transcript_to_gene.cwl)|Kallisto: TranscriptToGene|mgibio/rnaseq:1.0.0|
 |[trim_fastq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_trim_fastq.cwl)|Trim FASTQ (flexbar)|mgibio/bisulfite:v1.4|
 |[umi_align.cwl](https://github.com/genome/analysis-workflows/wiki/tools_umi_align.cwl)|umi alignment|mgibio/dna-alignment:1.0.0|
+|[unaligned_seq_fda_stats.cwl](https://github.com/genome/analysis-workflows/wiki/tools_unaligned_seq_fda_stats.cwl)||mgibio/cle:v1.4.2|
 |[variants_to_table.cwl](https://github.com/genome/analysis-workflows/wiki/tools_variants_to_table.cwl)|SelectVariants (GATK 4.1.8.1)|broadinstitute/gatk:4.1.8.1|
 |[varscan_germline.cwl](https://github.com/genome/analysis-workflows/wiki/tools_varscan_germline.cwl)|varscan v2.4.2 germline|mgibio/varscan_helper-cwl:1.0.0|
 |[varscan_process_somatic.cwl](https://github.com/genome/analysis-workflows/wiki/tools_varscan_process_somatic.cwl)|varscan v2.4.2 processSomatic|mgibio/cle:v1.3.1|

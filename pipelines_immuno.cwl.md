@@ -122,6 +122,26 @@ Immunotherapy Workflow
 |tumor_purity|||float?||
 |iedb_retries|||int?||
 |pvacfuse_keep_tmp_files|||boolean?||
+|reference_genome_name|||string?||
+|dna_sequencing_platform|||string?||
+|dna_sequencing_instrument|||string?||
+|dna_sequencing_kit|||string?||
+|dna_sequencing_type|||string?||
+|dna_single_or_paired_end|||string?||
+|normal_dna_spike_in_error_rate|||string?||
+|tumor_dna_spike_in_error_rate|||string?||
+|normal_dna_total_DNA|||string?||
+|tumor_dna_total_DNA|||string?||
+|rna_sequencing_platform|||string?||
+|rna_sequencing_instrument|||string?||
+|rna_sequencing_kit|||string?||
+|rna_sequencing_type|||string?||
+|rna_single_or_paired_end|||string?||
+|rna_spike_in_error_rate|||string?||
+|rna_total_RNA|||string?||
+|rna_RIN_score|||string?||
+|rna_freq_normalization_method|||string?||
+|rna_annotation_file|||string?||
 
 # Outputs
 
@@ -235,6 +255,30 @@ Immunotherapy Workflow
 |annotated_tsv|||File||
 |pvacseq_predictions|||Directory||
 |pvacfuse_predictions|||Directory||
+|unaligned_normal_dna_fastqc_data|||File[]||
+|unaligned_normal_dna_table_metrics|||File||
+|unaligned_normal_dna_md5sums|||File||
+|unaligned_normal_dna_table1|||File||
+|unaligned_tumor_dna_fastqc_data|||File[]||
+|unaligned_tumor_dna_table_metrics|||File||
+|unaligned_tumor_dna_md5sums|||File||
+|unaligned_tumor_dna_table1|||File||
+|unaligned_tumor_rna_fastqc_data|||File[]||
+|unaligned_tumor_rna_table_metrics|||File||
+|unaligned_tumor_rna_md5sums|||File||
+|unaligned_tumor_rna_table1|||File||
+|aligned_normal_dna_fastqc_data|||File[]||
+|aligned_normal_dna_table_metrics|||File||
+|aligned_normal_dna_md5sums|||File||
+|aligned_normal_dna_table2|||File||
+|aligned_tumor_dna_fastqc_data|||File[]||
+|aligned_tumor_dna_table_metrics|||File||
+|aligned_tumor_dna_md5sums|||File||
+|aligned_tumor_dna_table2|||File||
+|aligned_tumor_rna_fastqc_data|||File[]||
+|aligned_tumor_rna_table_metrics|||File||
+|aligned_tumor_rna_md5sums|||File||
+|aligned_tumor_rna_table3|||File||
 
 # Steps
 
@@ -243,6 +287,7 @@ Immunotherapy Workflow
 |rnaseq|[pipelines/rnaseq_star_fusion.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_rnaseq_star_fusion.cwl)|
 |somatic|[pipelines/somatic_exome.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_somatic_exome.cwl)|
 |germline|[pipelines/germline_exome_hla_typing.cwl](https://github.com/genome/analysis-workflows/wiki/pipelines_germline_exome_hla_typing.cwl)|
+|fda_metrics|[subworkflows/generate_fda_metrics.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_generate_fda_metrics.cwl)|
 |phase_vcf|[subworkflows/phase_vcf.cwl](https://github.com/genome/analysis-workflows/wiki/subworkflows_phase_vcf.cwl)|
 |extract_alleles|[tools/extract_hla_alleles.cwl](https://github.com/genome/analysis-workflows/wiki/tools_extract_hla_alleles.cwl)|
 |hla_consensus|[tools/hla_consensus.cwl](https://github.com/genome/analysis-workflows/wiki/tools_hla_consensus.cwl)|
