@@ -86,7 +86,7 @@ List of tools CWLs
 |[filter_vcf_custom_allele_freq.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_custom_allele_freq.cwl)|Custom allele frequency filter|mgibio/vep_helper-cwl:vep_101.0_v1|
 |[filter_vcf_depth.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_depth.cwl)|filter variants at sites below a given sequence depth in each sample|mgibio/depth-filter:0.1.2|
 |[filter_vcf_docm.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_docm.cwl)|Filter variants from the DoCM detector|mgibio/cle:v1.4.2|
-|[filter_vcf_mapq0.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_mapq0.cwl)|filter vcf for variants with high percentage of mapq0 reads|mgibio/mapq0-filter:v0.5.3|
+|[filter_vcf_mapq0.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_mapq0.cwl)|filter vcf for variants with high percentage of mapq0 reads|mgibio/mapq0-filter:v0.5.4|
 |[filter_vcf_somatic_llr.cwl](https://github.com/genome/analysis-workflows/wiki/tools_filter_vcf_somatic_llr.cwl)|use the binomial/llr somatic filter to weed out low confidence variants|mgibio/somatic-llr-filter:v0.4.3|
 |[fix_vcf_header.cwl](https://github.com/genome/analysis-workflows/wiki/tools_fix_vcf_header.cwl)|fix vcf header|broadinstitute/picard:2.23.6|
 |[fp_filter.cwl](https://github.com/genome/analysis-workflows/wiki/tools_fp_filter.cwl)|False Positive filter|mgibio/fp_filter-cwl:1.0.1|

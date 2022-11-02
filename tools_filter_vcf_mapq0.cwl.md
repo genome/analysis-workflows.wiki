@@ -11,7 +11,7 @@ filter vcf for variants with high percentage of mapq0 reads
 # Docker Requirement
 
 
-mgibio/mapq0-filter:v0.5.3
+mgibio/mapq0-filter:v0.5.4
 # Inputs
 
 |Name|Label|Description|Type|Secondary Files|
