@@ -21,13 +21,14 @@ python:3.7.4-slim-buster
 |md5sum_file|||File||
 |fastqc_zips|||File[]||
 |aligned_metrics|||File?||
-|unaligned_metrics|||File?||
+|unaligned_metrics|||File[]?||
 |alignment_summary_metrics|||File?||
 |duplication_metrics|||File?||
 |insert_size_metrics|||File?||
 |hs_metrics|||File?||
 |rna_metrics|||File?||
 |flagstat|||File?||
+|unaligned_rna_table|||File?||
 |sequencing_platform|||string?||
 |sequencing_instrument|||string?||
 |sequencing_kit|||string?||

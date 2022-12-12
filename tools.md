@@ -135,6 +135,7 @@ List of tools CWLs
 |[realign.cwl](https://github.com/genome/analysis-workflows/wiki/tools_realign.cwl)|umi realignment|mgibio/dna-alignment:1.0.0|
 |[remove_end_tags.cwl](https://github.com/genome/analysis-workflows/wiki/tools_remove_end_tags.cwl)|remove END INFO tags|mgibio/bcftools-cwl:1.12|
 |[rename.cwl](https://github.com/genome/analysis-workflows/wiki/tools_rename.cwl)|Renamer||
+|[rename_for_staging.cwl](https://github.com/genome/analysis-workflows/wiki/tools_rename_for_staging.cwl)|Rename file paths with identical basenames so that output staging works|python:3.7.4-slim-buster|
 |[replace_vcf_sample_name.cwl](https://github.com/genome/analysis-workflows/wiki/tools_replace_vcf_sample_name.cwl)||mgibio/bcftools-cwl:1.12|
 |[samtools_flagstat.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_flagstat.cwl)|samtools flagstat|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
 |[samtools_sort.cwl](https://github.com/genome/analysis-workflows/wiki/tools_samtools_sort.cwl)|samtools sort|quay.io/biocontainers/samtools:1.11--h6270b1f_0|
